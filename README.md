@@ -1,5 +1,9 @@
 # ReForge
 
+**ReForge: Refining Merged Models with Anchor-Regularized Regression** (ICLR 2027)
+
+Kaiyang Li, Shaobo Han, Qing Su, Shihao Ji
+
 ReForge refines a merged-model anchor through regularized module-wise regression and Bayesian optimization. This repository provides the vision and language experiments corresponding to **Table 1 and Table 2** of the paper.
 
 <p align="center">
@@ -104,10 +108,10 @@ Tests cover merge routines, activation collection, model reuse, sampling, watchd
 ## Citation
 
 ```bibtex
-@misc{reforge2027,
-  title  = {{ReForge}: Refining Merged Models with Anchor-Regularized Regression},
-  author = {Anonymous},
-  year   = {2027},
-  note   = {Under review as a conference paper at ICLR 2027}
+@inproceedings{li2027reforge,
+  title     = {{ReForge}: Refining Merged Models with Anchor-Regularized Regression},
+  author    = {Li, Kaiyang and Han, Shaobo and Su, Qing and Ji, Shihao},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027}
 }
 ```

@@ -9,7 +9,7 @@
     },
     {
       "destination": "README.md",
-      "packaged_sha256": "572371926ebe3ca4867afea21efebc502a99afcf6df058a4ae3693038c1d8a45",
+      "packaged_sha256": "120a80c26058c04f06bd97a164ddd601c977f91cd33a115ad1e537e3a6045e10",
       "source": "README.md",
       "source_sha256": "fbcfb90c0fb4da7b6ae0c517cbff59278b3670654ea28970f73a503713ee59d2",
       "revision_note": "Keep README focused on usage; split protocol is recorded in the data manifest"
