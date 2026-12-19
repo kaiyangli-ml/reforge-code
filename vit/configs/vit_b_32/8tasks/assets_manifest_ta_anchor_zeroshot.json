@@ -1,0 +1,20 @@
+{
+  "repo_id": "bmmv-9x2q7/bmm-vit-assets",
+  "repo_type": "model",
+  "uploaded_at_utc": "2026-05-06T00:42:57.860593+00:00",
+  "assets": [
+    {
+      "name": "anchor",
+      "path": "ViT-B-32/8tasks/anchors/ta_anchor_state_dict.pt",
+      "sha256": "8445121b26d06acde2d4e7cef4828cf92bbe8b72101e9e12181ac3c2d5d1e67b",
+      "bytes": 453860535,
+      "load_mode": "state_dict"
+    },
+    {
+      "name": "zeroshot",
+      "path": "checkpoints/ViT-B-32/MNISTVal/nonlinear_zeroshot.pt",
+      "sha256": "aea31c3429dd0b3007d4e2c1aaaf81980bcd5d9edf9e635e2b164c2efc53318a",
+      "bytes": 453856933
+    }
+  ]
+}

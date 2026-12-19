@@ -1,0 +1,28 @@
+name: reforge-llama-safety-code-eval
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip>=23
+  - setuptools<70
+  - wheel
+  - git
+  - numpy<2
+  - scipy
+  - pandas
+  - pyyaml
+  - tqdm
+  - requests
+  - pip:
+      - torch==2.4.0
+      - transformers==4.46.3
+      - datasets
+      - accelerate
+      - safetensors
+      - huggingface_hub<1.0
+      - protobuf==3.20.3
+      - sentencepiece
+      - peft==0.11.1
+      - vllm==0.6.3

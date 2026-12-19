@@ -1,0 +1,4610 @@
+[
+  {
+    "id": "t1_vit_b_32_8_pretrained_baseline",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "pretrained",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_b_32_8_ta_baseline",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "ta",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_b_32_8_ties_baseline",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "ties",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_b_32_8_regmean_baseline",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "regmean",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_b_32_8_tsv_baseline",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "tsv",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_b_32_8_wudi_baseline",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "wudi",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_b_32_8_iso_cts_baseline",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "iso_cts",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_b_32_8_individual_baseline",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "individual",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_b_32_8_pretrained_free_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_8_pretrained_free_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_8_pretrained_free_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_8_pretrained_free_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_8_pretrained_free_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_8_pretrained_assisted_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_8_pretrained_assisted_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_8_pretrained_assisted_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_8_pretrained_assisted_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_8_pretrained_assisted_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_8_ta_free_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_8_ta_free_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_8_ta_free_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_8_ta_free_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_8_ta_free_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_8_ta_assisted_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_8_ta_assisted_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_8_ta_assisted_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_8_ta_assisted_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_8_ta_assisted_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_8_ties_free_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_8_ties_free_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_8_ties_free_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_8_ties_free_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_8_ties_free_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_8_ties_assisted_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_8_ties_assisted_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_8_ties_assisted_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_8_ties_assisted_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_8_ties_assisted_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_8_regmean_free_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_8_regmean_free_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_8_regmean_free_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_8_regmean_free_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_8_regmean_free_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_8_regmean_assisted_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_8_regmean_assisted_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_8_regmean_assisted_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_8_regmean_assisted_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_8_regmean_assisted_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_8_tsv_free_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_8_tsv_free_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_8_tsv_free_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_8_tsv_free_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_8_tsv_free_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_8_tsv_assisted_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_8_tsv_assisted_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_8_tsv_assisted_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_8_tsv_assisted_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_8_tsv_assisted_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_8_wudi_free_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_8_wudi_free_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_8_wudi_free_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_8_wudi_free_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_8_wudi_free_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_8_wudi_assisted_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_8_wudi_assisted_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_8_wudi_assisted_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_8_wudi_assisted_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_8_wudi_assisted_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_8_iso_cts_free_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_8_iso_cts_free_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_8_iso_cts_free_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_8_iso_cts_free_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_8_iso_cts_free_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_8_iso_cts_assisted_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_8_iso_cts_assisted_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_8_iso_cts_assisted_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_8_iso_cts_assisted_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_8_iso_cts_assisted_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 8,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_14_pretrained_baseline",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "pretrained",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_b_32_14_ta_baseline",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "ta",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_b_32_14_ties_baseline",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "ties",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_b_32_14_regmean_baseline",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "regmean",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_b_32_14_tsv_baseline",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "tsv",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_b_32_14_wudi_baseline",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "wudi",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_b_32_14_iso_cts_baseline",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "iso_cts",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_b_32_14_individual_baseline",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "individual",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_b_32_14_pretrained_free_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_14_pretrained_free_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_14_pretrained_free_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_14_pretrained_free_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_14_pretrained_free_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_14_pretrained_assisted_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_14_pretrained_assisted_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_14_pretrained_assisted_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_14_pretrained_assisted_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_14_pretrained_assisted_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_14_ta_free_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_14_ta_free_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_14_ta_free_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_14_ta_free_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_14_ta_free_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_14_ta_assisted_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_14_ta_assisted_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_14_ta_assisted_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_14_ta_assisted_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_14_ta_assisted_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_14_ties_free_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_14_ties_free_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_14_ties_free_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_14_ties_free_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_14_ties_free_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_14_ties_assisted_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_14_ties_assisted_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_14_ties_assisted_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_14_ties_assisted_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_14_ties_assisted_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_14_regmean_free_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_14_regmean_free_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_14_regmean_free_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_14_regmean_free_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_14_regmean_free_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_14_regmean_assisted_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_14_regmean_assisted_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_14_regmean_assisted_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_14_regmean_assisted_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_14_regmean_assisted_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_14_tsv_free_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_14_tsv_free_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_14_tsv_free_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_14_tsv_free_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_14_tsv_free_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_14_tsv_assisted_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_14_tsv_assisted_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_14_tsv_assisted_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_14_tsv_assisted_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_14_tsv_assisted_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_14_wudi_free_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_14_wudi_free_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_14_wudi_free_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_14_wudi_free_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_14_wudi_free_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_14_wudi_assisted_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_14_wudi_assisted_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_14_wudi_assisted_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_14_wudi_assisted_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_14_wudi_assisted_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_14_iso_cts_free_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_14_iso_cts_free_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_14_iso_cts_free_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_14_iso_cts_free_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_14_iso_cts_free_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_14_iso_cts_assisted_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_14_iso_cts_assisted_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_14_iso_cts_assisted_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_14_iso_cts_assisted_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_14_iso_cts_assisted_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 14,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_20_pretrained_baseline",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "pretrained",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_b_32_20_ta_baseline",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "ta",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_b_32_20_ties_baseline",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "ties",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_b_32_20_regmean_baseline",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "regmean",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_b_32_20_tsv_baseline",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "tsv",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_b_32_20_wudi_baseline",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "wudi",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_b_32_20_iso_cts_baseline",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "iso_cts",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_b_32_20_individual_baseline",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "individual",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_b_32_20_pretrained_free_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_20_pretrained_free_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_20_pretrained_free_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_20_pretrained_free_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_20_pretrained_free_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_20_pretrained_assisted_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_20_pretrained_assisted_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_20_pretrained_assisted_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_20_pretrained_assisted_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_20_pretrained_assisted_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_20_ta_free_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_20_ta_free_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_20_ta_free_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_20_ta_free_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_20_ta_free_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_20_ta_assisted_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_20_ta_assisted_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_20_ta_assisted_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_20_ta_assisted_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_20_ta_assisted_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_20_ties_free_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_20_ties_free_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_20_ties_free_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_20_ties_free_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_20_ties_free_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_20_ties_assisted_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_20_ties_assisted_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_20_ties_assisted_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_20_ties_assisted_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_20_ties_assisted_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_20_regmean_free_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_20_regmean_free_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_20_regmean_free_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_20_regmean_free_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_20_regmean_free_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_20_regmean_assisted_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_20_regmean_assisted_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_20_regmean_assisted_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_20_regmean_assisted_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_20_regmean_assisted_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_20_tsv_free_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_20_tsv_free_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_20_tsv_free_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_20_tsv_free_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_20_tsv_free_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_20_tsv_assisted_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_20_tsv_assisted_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_20_tsv_assisted_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_20_tsv_assisted_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_20_tsv_assisted_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_20_wudi_free_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_20_wudi_free_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_20_wudi_free_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_20_wudi_free_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_20_wudi_free_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_20_wudi_assisted_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_20_wudi_assisted_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_20_wudi_assisted_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_20_wudi_assisted_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_20_wudi_assisted_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_20_iso_cts_free_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_20_iso_cts_free_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_20_iso_cts_free_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_20_iso_cts_free_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_20_iso_cts_free_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_b_32_20_iso_cts_assisted_s0",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_b_32_20_iso_cts_assisted_s1",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_b_32_20_iso_cts_assisted_s2",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_b_32_20_iso_cts_assisted_s3",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_b_32_20_iso_cts_assisted_s4",
+    "table": 1,
+    "model": "vit_b_32",
+    "tasks": 20,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_8_pretrained_baseline",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "pretrained",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_l_14_8_ta_baseline",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "ta",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_l_14_8_ties_baseline",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "ties",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_l_14_8_regmean_baseline",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "regmean",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_l_14_8_tsv_baseline",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "tsv",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_l_14_8_wudi_baseline",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "wudi",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_l_14_8_iso_cts_baseline",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "iso_cts",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_l_14_8_individual_baseline",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "individual",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_l_14_8_pretrained_free_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_8_pretrained_free_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_8_pretrained_free_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_8_pretrained_free_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_8_pretrained_free_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_8_pretrained_assisted_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_8_pretrained_assisted_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_8_pretrained_assisted_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_8_pretrained_assisted_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_8_pretrained_assisted_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_8_ta_free_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_8_ta_free_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_8_ta_free_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_8_ta_free_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_8_ta_free_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_8_ta_assisted_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_8_ta_assisted_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_8_ta_assisted_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_8_ta_assisted_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_8_ta_assisted_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_8_ties_free_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_8_ties_free_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_8_ties_free_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_8_ties_free_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_8_ties_free_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_8_ties_assisted_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_8_ties_assisted_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_8_ties_assisted_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_8_ties_assisted_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_8_ties_assisted_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_8_regmean_free_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_8_regmean_free_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_8_regmean_free_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_8_regmean_free_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_8_regmean_free_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_8_regmean_assisted_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_8_regmean_assisted_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_8_regmean_assisted_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_8_regmean_assisted_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_8_regmean_assisted_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_8_tsv_free_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_8_tsv_free_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_8_tsv_free_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_8_tsv_free_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_8_tsv_free_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_8_tsv_assisted_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_8_tsv_assisted_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_8_tsv_assisted_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_8_tsv_assisted_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_8_tsv_assisted_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_8_wudi_free_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_8_wudi_free_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_8_wudi_free_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_8_wudi_free_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_8_wudi_free_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_8_wudi_assisted_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_8_wudi_assisted_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_8_wudi_assisted_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_8_wudi_assisted_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_8_wudi_assisted_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_8_iso_cts_free_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_8_iso_cts_free_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_8_iso_cts_free_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_8_iso_cts_free_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_8_iso_cts_free_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_8_iso_cts_assisted_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_8_iso_cts_assisted_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_8_iso_cts_assisted_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_8_iso_cts_assisted_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_8_iso_cts_assisted_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 8,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_14_pretrained_baseline",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "pretrained",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_l_14_14_ta_baseline",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "ta",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_l_14_14_ties_baseline",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "ties",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_l_14_14_regmean_baseline",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "regmean",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_l_14_14_tsv_baseline",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "tsv",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_l_14_14_wudi_baseline",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "wudi",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_l_14_14_iso_cts_baseline",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "iso_cts",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_l_14_14_individual_baseline",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "individual",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_l_14_14_pretrained_free_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_14_pretrained_free_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_14_pretrained_free_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_14_pretrained_free_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_14_pretrained_free_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_14_pretrained_assisted_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_14_pretrained_assisted_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_14_pretrained_assisted_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_14_pretrained_assisted_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_14_pretrained_assisted_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_14_ta_free_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_14_ta_free_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_14_ta_free_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_14_ta_free_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_14_ta_free_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_14_ta_assisted_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_14_ta_assisted_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_14_ta_assisted_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_14_ta_assisted_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_14_ta_assisted_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_14_ties_free_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_14_ties_free_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_14_ties_free_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_14_ties_free_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_14_ties_free_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_14_ties_assisted_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_14_ties_assisted_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_14_ties_assisted_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_14_ties_assisted_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_14_ties_assisted_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_14_regmean_free_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_14_regmean_free_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_14_regmean_free_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_14_regmean_free_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_14_regmean_free_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_14_regmean_assisted_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_14_regmean_assisted_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_14_regmean_assisted_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_14_regmean_assisted_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_14_regmean_assisted_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_14_tsv_free_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_14_tsv_free_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_14_tsv_free_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_14_tsv_free_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_14_tsv_free_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_14_tsv_assisted_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_14_tsv_assisted_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_14_tsv_assisted_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_14_tsv_assisted_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_14_tsv_assisted_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_14_wudi_free_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_14_wudi_free_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_14_wudi_free_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_14_wudi_free_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_14_wudi_free_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_14_wudi_assisted_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_14_wudi_assisted_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_14_wudi_assisted_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_14_wudi_assisted_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_14_wudi_assisted_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_14_iso_cts_free_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_14_iso_cts_free_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_14_iso_cts_free_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_14_iso_cts_free_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_14_iso_cts_free_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_14_iso_cts_assisted_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_14_iso_cts_assisted_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_14_iso_cts_assisted_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_14_iso_cts_assisted_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_14_iso_cts_assisted_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 14,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_20_pretrained_baseline",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "pretrained",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_l_14_20_ta_baseline",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "ta",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_l_14_20_ties_baseline",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "ties",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_l_14_20_regmean_baseline",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "regmean",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_l_14_20_tsv_baseline",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "tsv",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_l_14_20_wudi_baseline",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "wudi",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_l_14_20_iso_cts_baseline",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "iso_cts",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_l_14_20_individual_baseline",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "individual",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t1_vit_l_14_20_pretrained_free_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_20_pretrained_free_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_20_pretrained_free_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_20_pretrained_free_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_20_pretrained_free_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_20_pretrained_assisted_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_20_pretrained_assisted_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_20_pretrained_assisted_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_20_pretrained_assisted_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_20_pretrained_assisted_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_20_ta_free_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_20_ta_free_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_20_ta_free_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_20_ta_free_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_20_ta_free_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_20_ta_assisted_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_20_ta_assisted_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_20_ta_assisted_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_20_ta_assisted_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_20_ta_assisted_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_20_ties_free_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_20_ties_free_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_20_ties_free_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_20_ties_free_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_20_ties_free_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_20_ties_assisted_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_20_ties_assisted_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_20_ties_assisted_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_20_ties_assisted_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_20_ties_assisted_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_20_regmean_free_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_20_regmean_free_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_20_regmean_free_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_20_regmean_free_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_20_regmean_free_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_20_regmean_assisted_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_20_regmean_assisted_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_20_regmean_assisted_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_20_regmean_assisted_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_20_regmean_assisted_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_20_tsv_free_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_20_tsv_free_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_20_tsv_free_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_20_tsv_free_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_20_tsv_free_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_20_tsv_assisted_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_20_tsv_assisted_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_20_tsv_assisted_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_20_tsv_assisted_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_20_tsv_assisted_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_20_wudi_free_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_20_wudi_free_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_20_wudi_free_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_20_wudi_free_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_20_wudi_free_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_20_wudi_assisted_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_20_wudi_assisted_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_20_wudi_assisted_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_20_wudi_assisted_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_20_wudi_assisted_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_20_iso_cts_free_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_20_iso_cts_free_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_20_iso_cts_free_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_20_iso_cts_free_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_20_iso_cts_free_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 4
+  },
+  {
+    "id": "t1_vit_l_14_20_iso_cts_assisted_s0",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t1_vit_l_14_20_iso_cts_assisted_s1",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 1
+  },
+  {
+    "id": "t1_vit_l_14_20_iso_cts_assisted_s2",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 2
+  },
+  {
+    "id": "t1_vit_l_14_20_iso_cts_assisted_s3",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 3
+  },
+  {
+    "id": "t1_vit_l_14_20_iso_cts_assisted_s4",
+    "table": 1,
+    "model": "vit_l_14",
+    "tasks": 20,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 4
+  },
+  {
+    "id": "t2_llama32_3b_5_pretrained_baseline",
+    "table": 2,
+    "model": "llama32_3b",
+    "tasks": 5,
+    "anchor": "pretrained",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t2_llama32_3b_5_ta_baseline",
+    "table": 2,
+    "model": "llama32_3b",
+    "tasks": 5,
+    "anchor": "ta",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t2_llama32_3b_5_ties_baseline",
+    "table": 2,
+    "model": "llama32_3b",
+    "tasks": 5,
+    "anchor": "ties",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t2_llama32_3b_5_regmean_baseline",
+    "table": 2,
+    "model": "llama32_3b",
+    "tasks": 5,
+    "anchor": "regmean",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t2_llama32_3b_5_tsv_baseline",
+    "table": 2,
+    "model": "llama32_3b",
+    "tasks": 5,
+    "anchor": "tsv",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t2_llama32_3b_5_wudi_baseline",
+    "table": 2,
+    "model": "llama32_3b",
+    "tasks": 5,
+    "anchor": "wudi",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t2_llama32_3b_5_iso_cts_baseline",
+    "table": 2,
+    "model": "llama32_3b",
+    "tasks": 5,
+    "anchor": "iso_cts",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t2_llama32_3b_5_individual_baseline",
+    "table": 2,
+    "model": "llama32_3b",
+    "tasks": 5,
+    "anchor": "individual",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t2_llama32_3b_5_pretrained_free_s0",
+    "table": 2,
+    "model": "llama32_3b",
+    "tasks": 5,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t2_llama32_3b_5_pretrained_assisted_s0",
+    "table": 2,
+    "model": "llama32_3b",
+    "tasks": 5,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t2_llama32_3b_5_ta_free_s0",
+    "table": 2,
+    "model": "llama32_3b",
+    "tasks": 5,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t2_llama32_3b_5_ta_assisted_s0",
+    "table": 2,
+    "model": "llama32_3b",
+    "tasks": 5,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t2_llama32_3b_5_ties_free_s0",
+    "table": 2,
+    "model": "llama32_3b",
+    "tasks": 5,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t2_llama32_3b_5_ties_assisted_s0",
+    "table": 2,
+    "model": "llama32_3b",
+    "tasks": 5,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t2_llama32_3b_5_regmean_free_s0",
+    "table": 2,
+    "model": "llama32_3b",
+    "tasks": 5,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t2_llama32_3b_5_regmean_assisted_s0",
+    "table": 2,
+    "model": "llama32_3b",
+    "tasks": 5,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t2_llama32_3b_5_tsv_free_s0",
+    "table": 2,
+    "model": "llama32_3b",
+    "tasks": 5,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t2_llama32_3b_5_tsv_assisted_s0",
+    "table": 2,
+    "model": "llama32_3b",
+    "tasks": 5,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t2_llama32_3b_5_wudi_free_s0",
+    "table": 2,
+    "model": "llama32_3b",
+    "tasks": 5,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t2_llama32_3b_5_wudi_assisted_s0",
+    "table": 2,
+    "model": "llama32_3b",
+    "tasks": 5,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t2_llama32_3b_5_iso_cts_free_s0",
+    "table": 2,
+    "model": "llama32_3b",
+    "tasks": 5,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t2_llama32_3b_5_iso_cts_assisted_s0",
+    "table": 2,
+    "model": "llama32_3b",
+    "tasks": 5,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t2_llama31_8b_5_pretrained_baseline",
+    "table": 2,
+    "model": "llama31_8b",
+    "tasks": 5,
+    "anchor": "pretrained",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t2_llama31_8b_5_ta_baseline",
+    "table": 2,
+    "model": "llama31_8b",
+    "tasks": 5,
+    "anchor": "ta",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t2_llama31_8b_5_ties_baseline",
+    "table": 2,
+    "model": "llama31_8b",
+    "tasks": 5,
+    "anchor": "ties",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t2_llama31_8b_5_regmean_baseline",
+    "table": 2,
+    "model": "llama31_8b",
+    "tasks": 5,
+    "anchor": "regmean",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t2_llama31_8b_5_tsv_baseline",
+    "table": 2,
+    "model": "llama31_8b",
+    "tasks": 5,
+    "anchor": "tsv",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t2_llama31_8b_5_wudi_baseline",
+    "table": 2,
+    "model": "llama31_8b",
+    "tasks": 5,
+    "anchor": "wudi",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t2_llama31_8b_5_iso_cts_baseline",
+    "table": 2,
+    "model": "llama31_8b",
+    "tasks": 5,
+    "anchor": "iso_cts",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t2_llama31_8b_5_individual_baseline",
+    "table": 2,
+    "model": "llama31_8b",
+    "tasks": 5,
+    "anchor": "individual",
+    "setting": "baseline",
+    "seed": null
+  },
+  {
+    "id": "t2_llama31_8b_5_pretrained_free_s0",
+    "table": 2,
+    "model": "llama31_8b",
+    "tasks": 5,
+    "anchor": "pretrained",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t2_llama31_8b_5_pretrained_assisted_s0",
+    "table": 2,
+    "model": "llama31_8b",
+    "tasks": 5,
+    "anchor": "pretrained",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t2_llama31_8b_5_ta_free_s0",
+    "table": 2,
+    "model": "llama31_8b",
+    "tasks": 5,
+    "anchor": "ta",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t2_llama31_8b_5_ta_assisted_s0",
+    "table": 2,
+    "model": "llama31_8b",
+    "tasks": 5,
+    "anchor": "ta",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t2_llama31_8b_5_ties_free_s0",
+    "table": 2,
+    "model": "llama31_8b",
+    "tasks": 5,
+    "anchor": "ties",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t2_llama31_8b_5_ties_assisted_s0",
+    "table": 2,
+    "model": "llama31_8b",
+    "tasks": 5,
+    "anchor": "ties",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t2_llama31_8b_5_regmean_free_s0",
+    "table": 2,
+    "model": "llama31_8b",
+    "tasks": 5,
+    "anchor": "regmean",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t2_llama31_8b_5_regmean_assisted_s0",
+    "table": 2,
+    "model": "llama31_8b",
+    "tasks": 5,
+    "anchor": "regmean",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t2_llama31_8b_5_tsv_free_s0",
+    "table": 2,
+    "model": "llama31_8b",
+    "tasks": 5,
+    "anchor": "tsv",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t2_llama31_8b_5_tsv_assisted_s0",
+    "table": 2,
+    "model": "llama31_8b",
+    "tasks": 5,
+    "anchor": "tsv",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t2_llama31_8b_5_wudi_free_s0",
+    "table": 2,
+    "model": "llama31_8b",
+    "tasks": 5,
+    "anchor": "wudi",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t2_llama31_8b_5_wudi_assisted_s0",
+    "table": 2,
+    "model": "llama31_8b",
+    "tasks": 5,
+    "anchor": "wudi",
+    "setting": "assisted",
+    "seed": 0
+  },
+  {
+    "id": "t2_llama31_8b_5_iso_cts_free_s0",
+    "table": 2,
+    "model": "llama31_8b",
+    "tasks": 5,
+    "anchor": "iso_cts",
+    "setting": "free",
+    "seed": 0
+  },
+  {
+    "id": "t2_llama31_8b_5_iso_cts_assisted_s0",
+    "table": 2,
+    "model": "llama31_8b",
+    "tasks": 5,
+    "anchor": "iso_cts",
+    "setting": "assisted",
+    "seed": 0
+  }
+]

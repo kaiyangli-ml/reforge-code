@@ -1,0 +1,86 @@
+experiment:
+  name: reforge_assisted_iso_cts
+  setting: reforge_assisted
+  method: iso_cts
+  seed: 0
+
+model:
+  family: llama
+  key: llama32_3b
+  name: Llama-3.2-3B
+  base_model: meta-llama/Llama-3.2-3B
+
+tasks:
+  suite: 5tasks
+  count: 5
+  task_names_arg: instruction-math-coding-safety-multilingual
+  names:
+    - instruction
+    - math
+    - coding
+    - safety
+    - multilingual
+  eval_groups:
+    instruction: ifeval
+    math: gsm8k_math
+    coding: mbpp_humaneval
+    safety: safety_eval
+    multilingual: mmlu_multilingual
+
+merge:
+  method: iso_cts
+  algorithm: ISO_CTS
+
+assets:
+  hf_repo: bmmv-9x2q7/bmm-llama-3.2-3b-5tasks-assets
+  hf_repo_type: dataset
+  hf_contents: anchors_only
+  prefix: llama32_3b/5tasks
+  base_model:
+    source: meta-llama/Llama-3.2-3B
+    required: true
+  anchor:
+    name: iso_cts
+    path: llama32_3b/5tasks/anchors/iso_cts
+    load_mode: model_dir
+    required: true
+  finetuned_models:
+    instruction: MergeBench/Llama-3.2-3B_instruction
+    math: MergeBench/Llama-3.2-3B_math
+    coding: MergeBench/Llama-3.2-3B_coding
+    safety: MergeBench/Llama-3.2-3B_safety
+    multilingual: MergeBench/Llama-3.2-3B_multilingual
+
+paths:
+  data_root_env: REFORGE_LLAMA_DATA_ROOT
+  asset_root_env: REFORGE_LLAMA_ASSET_ROOT
+  output_root_env: REFORGE_LLAMA_OUTPUT_ROOT
+  cache_root_env: REFORGE_LLAMA_CACHE_ROOT
+  default_data_root: data
+  default_asset_root: assets
+  default_output_root: outputs
+  default_cache_root: artifacts/cache
+
+search:
+  enabled: true
+  setting: reforge_assisted
+  target_complete_trials: 100
+  lambda_structure: layerwise
+  parameterization: layerwise
+  coarse_scaling_min: 1.0
+  coarse_scaling_max: 1.3
+  coarse_lambda_min: 1.0e-3
+  coarse_lambda_max: 100.0
+
+assisted:
+  enabled: true
+  shot: 1000
+  cache_subdir: llama32_3b/5tasks/reforge_assisted_iso_cts/seed0
+
+runner:
+  entrypoint_module: reforge_llama.bo.main_reforge_assisted
+  target_complete_trials: 100
+  smoke_target_complete_trials: 1
+  python_env: PYTHON_BIN
+  final_test_gpu_list: "0,1,2,3,4,5,6,7"
+  output_subdir: llama32_3b/5tasks/reforge_assisted_iso_cts

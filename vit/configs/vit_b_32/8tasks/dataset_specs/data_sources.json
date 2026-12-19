@@ -1,0 +1,37 @@
+{
+  "contains_raw_images": false,
+  "datasets": {
+    "Cars": {
+      "source": "tanganke/stanford_cars fallback or original Stanford Cars archives",
+      "processing": "The runtime loader tries local Stanford Cars first and falls back to the public Hugging Face mirror."
+    },
+    "DTD": {
+      "source": "https://www.robots.ox.ac.uk/~vgg/data/dtd/download/dtd-r1.0.1.tar.gz",
+      "processing": "Official split1 is used: train1+val1 are materialized as train, test1 is materialized as val."
+    },
+    "EuroSAT": {
+      "source": "https://madm.dfki.de/files/sentinel/EuroSAT.zip with https://huggingface.co/datasets/torchgeo/eurosat as archive fallback",
+      "processing": "eurosat_split.csv materializes the expected 80/10/10 ImageFolder split."
+    },
+    "GTSRB": {
+      "source": "https://sid.erda.dk/public/archives/daaeac0d7ce1152aea9b61d9f1e19370/",
+      "processing": "TorchVision-compatible training/test archives are downloaded and extracted."
+    },
+    "MNIST": {
+      "source": "TorchVision MNIST resources",
+      "processing": "TorchVision downloads the raw train/test files."
+    },
+    "RESISC45": {
+      "source": "timm/resisc45",
+      "processing": "The train/test splits are sorted by class and original image_id, then materialized as ImageFolder images plus resisc45-train.txt and resisc45-test.txt to match the paper protocol."
+    },
+    "SVHN": {
+      "source": "TorchVision SVHN resources",
+      "processing": "TorchVision downloads train_32x32.mat and test_32x32.mat."
+    },
+    "SUN397": {
+      "source": "tanganke/sun397",
+      "processing": "Official partition 1 is materialized as sun397_partition1/train and sun397_partition1/val ImageFolder trees, with 19,850 images per split."
+    }
+  }
+}

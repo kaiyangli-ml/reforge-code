@@ -1,0 +1,32 @@
+name: reforge-llama-lm-eval
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip>=23
+  - setuptools<70
+  - wheel
+  - git
+  - numpy<2
+  - scipy
+  - pandas
+  - pyyaml
+  - tqdm
+  - requests
+  - pip:
+      - torch==2.4.0
+      - transformers==4.46.3
+      - datasets
+      - accelerate
+      - safetensors
+      - huggingface_hub<1.0
+      - protobuf==3.20.3
+      - sentencepiece
+      - numexpr
+      - pybind11>=2.6.2
+      - tqdm-multiprocess
+      - vllm==0.5.5
+      - lm_eval==0.4.11
+      - peft==0.13.2

@@ -1,0 +1,37 @@
+# @package _global_
+defaults:
+  - _self_
+  - method: sum
+
+model: ViT-B-32
+num_tasks: 8
+specify_lambda: None
+
+DATASETS: ''
+DATASETS_VAL: ''
+
+cache_dir: None
+world_size: 1
+port: 12355
+device: cuda
+batch_size: 32
+data_location: datasets
+model_location: assets/checkpoints
+masks_location: assets/masks
+save_subfolder: ''
+
+n_eval_points: 31
+early_stopping: true
+early_stopping_patience: 3
+
+wandb:
+  project: reforge-vit
+  mode: disabled
+  group: ${model}
+
+hydra:
+  run:
+    dir: ./outputs/hydra/${model}/${method.name}/${now:%Y-%m-%d}/${now:%H-%M-%S}
+  sweep:
+    dir: ./outputs/hydra/multirun/${now:%Y-%m-%d}/${now:%H-%M-%S}
+    subdir: ${hydra.job.num}

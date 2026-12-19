@@ -1,0 +1,34 @@
+{
+  "checked_at": "2026-12-19T18:52:38.659571+00:00",
+  "refinement_configurations": 112,
+  "baseline_entries": 64,
+  "entrypoint_dry_runs_passed": 176,
+  "table1_search_runs": 420,
+  "table2_search_runs": 28,
+  "matrix_total_runs": 512,
+  "regression_tests_passed": 23,
+  "python_syntax_files": 131,
+  "shell_syntax": "passed",
+  "internal_import_references": "passed",
+  "collector_empty_input": "passed; 0/512, no fabricated results",
+  "full_experiment_rerun": false,
+  "fresh_environment_install": false,
+  "language_split_protocol": "mbpp_ce_v1",
+  "language_split_counts": {
+    "ifeval": [
+      150,
+      391
+    ],
+    "harmbench": [
+      80,
+      320
+    ],
+    "xstest": [
+      225,
+      225
+    ]
+  },
+  "language_population_preserved": true,
+  "language_validation_test_disjoint": true,
+  "language_study_protocol_guard": true
+}

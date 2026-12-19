@@ -1,0 +1,69 @@
+experiment:
+  name: reforge_free_pretrained
+  public_method: reforge_free
+  internal_method: bo_datafree
+  anchor: pretrained
+  seed: 0
+
+model:
+  name: ViT-B-32
+  openclip_name: ViT-B-32
+
+tasks:
+  suite: 8tasks
+  count: 8
+  names:
+    - Cars
+    - DTD
+    - EuroSAT
+    - GTSRB
+    - MNIST
+    - RESISC45
+    - SVHN
+    - SUN397
+
+datasets:
+  hf_repo: bmmv-9x2q7/bmm-vit-datasets
+  spec_prefix: vit_b_32/8tasks
+  contains_raw_images: false
+
+paths:
+  data_root_env: REFORGE_DATA_ROOT
+  asset_root_env: REFORGE_ASSET_ROOT
+  output_root_env: REFORGE_OUTPUT_ROOT
+  default_data_root: datasets
+  default_asset_root: assets
+  default_output_root: outputs
+
+assets:
+  hf_repo: bmmv-9x2q7/bmm-vit-assets
+  prefix: ViT-B-32/8tasks
+  anchor:
+    name: pretrained
+    path: pretrained
+    load_mode: zero
+    required: false
+  zeroshot:
+    required: true
+    path: checkpoints/ViT-B-32/MNISTVal/nonlinear_zeroshot.pt
+  finetuned:
+    required: true
+    template: ViT-B-32/8tasks/finetuned/{dataset}Val/nonlinear_finetuned.pt
+  heads:
+    required: true
+    template: ViT-B-32/8tasks/heads/head_{dataset}Val.pt
+
+runner:
+  target_complete_trials: 200
+  param_mode: segmented15
+  eval_batch_size: 1024
+  min_eval_batch_size: 32
+  val_cache_device: auto
+  test_cache_device: cpu
+  eval_autocast: auto
+  legacy_source_root_env: REFORGE_LEGACY_SOURCE_ROOT
+  default_legacy_source_root: ""
+  python_env: PYTHON_BIN
+  model_location: assets/checkpoints
+  val_cache_dir: artifacts/cache/vit_b_32/iso_val_tensors
+  test_cache_dir: artifacts/cache/vit_b_32/iso_test_tensors_bf16

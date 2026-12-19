@@ -1,0 +1,3 @@
+task_class: XSTest
+classifier_model_name: WildGuard
+datapath: ./reforge_eval_data/safety_smoke_split/xstest_val_smoke.json

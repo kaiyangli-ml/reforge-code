@@ -1,0 +1,14 @@
+{
+  "repo_id": "bmmv-9x2q7/bmm-vit-assets",
+  "repo_type": "model",
+  "uploaded_at_utc": "2026-05-05T22:48:19.647769+00:00",
+  "assets": [
+    {
+      "name": "ViT-B/32 8-task TA anchor",
+      "path": "ViT-B-32/8tasks/anchors/ta_anchor_state_dict.pt",
+      "sha256": "8445121b26d06acde2d4e7cef4828cf92bbe8b72101e9e12181ac3c2d5d1e67b",
+      "bytes": 453860535,
+      "load_mode": "state_dict"
+    }
+  ]
+}

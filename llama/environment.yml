@@ -1,0 +1,30 @@
+name: reforge-llama-merge
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip>=23
+  - setuptools<70
+  - wheel
+  - git
+  - numpy<2
+  - scipy
+  - pandas
+  - pyyaml
+  - tqdm
+  - requests
+  - pip:
+      - torch==2.1.2
+      - transformers==4.46.3
+      - datasets
+      - accelerate
+      - trl==0.11.4
+      - optuna
+      - rich
+      - safetensors
+      - huggingface_hub
+      - protobuf==3.20.3
+      - langdetect
+      - immutabledict

@@ -1,0 +1,2530 @@
+{
+  "scope": "ReForge Table 1 and Table 2 experiments",
+  "files": [
+    {
+      "destination": ".gitignore",
+      "packaged_sha256": "63bff60a0f525edb8ef142545d5e8bf9f695d41a6c2e9728b31080f15f26e189",
+      "source": ".gitignore",
+      "source_sha256": "b9933f1e4dca27505f14a692850394799f36507b7dbe87fa87b5c7b9a2bd2918"
+    },
+    {
+      "destination": "README.md",
+      "packaged_sha256": "572371926ebe3ca4867afea21efebc502a99afcf6df058a4ae3693038c1d8a45",
+      "source": "README.md",
+      "source_sha256": "fbcfb90c0fb4da7b6ae0c517cbff59278b3670654ea28970f73a503713ee59d2",
+      "revision_note": "Keep README focused on usage; split protocol is recorded in the data manifest"
+    },
+    {
+      "destination": "experiments/collect_tables.py",
+      "packaged_sha256": "fbf02da95dce3d71ba24c9212a512c7e1c674a727605765a799acc38b5f2c2b5",
+      "source": "release-specific implementation"
+    },
+    {
+      "destination": "experiments/evaluate_baseline.py",
+      "packaged_sha256": "977ca6f44666995d5d9d1f1c76e2e134d93713530796adcd96c3719083137417",
+      "source": "release-specific implementation"
+    },
+    {
+      "destination": "experiments/table_matrix.json",
+      "packaged_sha256": "ef3aa0de181b73d226fcbbfcd1f85456c7d82645bb80b76c2e3b05d0438aa7cf",
+      "source": "release-specific implementation"
+    },
+    {
+      "destination": "experiments/tables.py",
+      "packaged_sha256": "9f36e2fe4ea5f2809e0eb43ffb318042b68683e95c9fb9ea28f8e3f4e9c075dc",
+      "source": "release-specific implementation"
+    },
+    {
+      "destination": "llama/configs/llama31_8b/5tasks/reforge_assisted_iso_cts.yaml",
+      "packaged_sha256": "88b6d1f36c9b094ee967090b82663345afd82530f542df1e3c6adbdf7837cfc6",
+      "source": "llama/configs/llama31_8b/5tasks/bmm_assisted_iso_cts.yaml",
+      "source_sha256": "0ff8c4178225bf0156826429e07b19de8576975250e6503df2147e6816b4a338"
+    },
+    {
+      "destination": "llama/configs/llama31_8b/5tasks/reforge_assisted_pretrained.yaml",
+      "packaged_sha256": "dd290789b695a7d090c2d0703be686867ae8822593632fbd54e6170ee1cea9a1",
+      "source": "llama/configs/llama31_8b/5tasks/bmm_assisted_pretrained.yaml",
+      "source_sha256": "ea42cdb68bce6e1b4d3f1e1868aceebf8d4bfc24300d56522846cd4cf20a0e67"
+    },
+    {
+      "destination": "llama/configs/llama31_8b/5tasks/reforge_assisted_regmean.yaml",
+      "packaged_sha256": "60cdba5cdf06fa5604f2cac4cfb70ea30ae3938d3c0cf82719d05e41ed05a6e4",
+      "source": "llama/configs/llama31_8b/5tasks/bmm_assisted_regmean.yaml",
+      "source_sha256": "5cdf0fd29ee3d64ad903b3a0e1614312073f26fc1e2356a445ea9ee6ec6ce210"
+    },
+    {
+      "destination": "llama/configs/llama31_8b/5tasks/reforge_assisted_ta.yaml",
+      "packaged_sha256": "eb828ed630878f41c4fdc277e35673d8dea814265fb551d6d5362429350bd356",
+      "source": "llama/configs/llama31_8b/5tasks/bmm_assisted_ta.yaml",
+      "source_sha256": "b77d94b29dd221a5bc7ea009a4b93bfa78b95c3fc81906ad6b299f065be44b17"
+    },
+    {
+      "destination": "llama/configs/llama31_8b/5tasks/reforge_assisted_ties.yaml",
+      "packaged_sha256": "86c978abfd22cc1a0923c75dcff07ab4aefd9b160a5c83179b31994146e2a58d",
+      "source": "llama/configs/llama31_8b/5tasks/bmm_assisted_ties.yaml",
+      "source_sha256": "2baa445310e78712dc9ee6c6247403725b0dd07eb03f60bf711f8d2f35dc96c3"
+    },
+    {
+      "destination": "llama/configs/llama31_8b/5tasks/reforge_assisted_tsv.yaml",
+      "packaged_sha256": "dc75659a4f14fdb67f01572f8ddab9e1590bb75b6bb645ce2e445726df602934",
+      "source": "llama/configs/llama31_8b/5tasks/bmm_assisted_tsv.yaml",
+      "source_sha256": "76654360a690b6e9b0a2726d94878c82c89b9300d8c51850dd9bd08692ed890c"
+    },
+    {
+      "destination": "llama/configs/llama31_8b/5tasks/reforge_assisted_wudi.yaml",
+      "packaged_sha256": "71662ba653b9ff0832b4e0adb697682b080b61f04586064b40cc3ee63fea2705",
+      "source": "llama/configs/llama31_8b/5tasks/bmm_assisted_wudi.yaml",
+      "source_sha256": "0a04b8114372c81d138caf301a98cb93d07238ea86863c589a871fe223868f3d"
+    },
+    {
+      "destination": "llama/configs/llama31_8b/5tasks/reforge_free_iso_cts.yaml",
+      "packaged_sha256": "552e87ea434621629beaea87bcf5ff9b147b60773840a8a2b5905e2895e18eaf",
+      "source": "llama/configs/llama31_8b/5tasks/bmm_free_iso_cts.yaml",
+      "source_sha256": "2e7d8cfec3c31276726ceb1692e28505032f5bcb1ca9927ac2f0afed1387cb1a"
+    },
+    {
+      "destination": "llama/configs/llama31_8b/5tasks/reforge_free_pretrained.yaml",
+      "packaged_sha256": "0ac362e6aa555d46e06b67317cdd0910ca00d809c09e8c01573dea2e55ab825e",
+      "source": "llama/configs/llama31_8b/5tasks/bmm_free_pretrained.yaml",
+      "source_sha256": "488058b9187814b0b99a103ebbdc3e44ffb27462b0a47d130f6f189373cbbfca"
+    },
+    {
+      "destination": "llama/configs/llama31_8b/5tasks/reforge_free_regmean.yaml",
+      "packaged_sha256": "99c10c2bb0ceae2b446f74604b128772460840d36e3cbb5aa6b804eac443f8b4",
+      "source": "llama/configs/llama31_8b/5tasks/bmm_free_regmean.yaml",
+      "source_sha256": "0e90b003e64c15eeb9a5836b827965ef0cf95c7d437f9f4cc08736c8eb518d58"
+    },
+    {
+      "destination": "llama/configs/llama31_8b/5tasks/reforge_free_ta.yaml",
+      "packaged_sha256": "fe5598193113d8498cd328b0d9857d99f558465e98b2adf4c1b9c6299b5efd45",
+      "source": "llama/configs/llama31_8b/5tasks/bmm_free_ta.yaml",
+      "source_sha256": "2c747d3c33f2ca2bde3e76c3c7b3059f8d803cef42273909b8bdd6754f2fe601"
+    },
+    {
+      "destination": "llama/configs/llama31_8b/5tasks/reforge_free_ties.yaml",
+      "packaged_sha256": "53428b5ca857f7dce90d24271b7baa41bf966fafd617432258146a4ac1505c54",
+      "source": "llama/configs/llama31_8b/5tasks/bmm_free_ties.yaml",
+      "source_sha256": "d37e7eda748da3d8859e8bdcc05b209a1258efc51cf7eade4b06dd3499e13198"
+    },
+    {
+      "destination": "llama/configs/llama31_8b/5tasks/reforge_free_tsv.yaml",
+      "packaged_sha256": "e2ed139efeaa6fd2c61872fd63e07164805f6bcecef99ce83750c09c1fd283e9",
+      "source": "llama/configs/llama31_8b/5tasks/bmm_free_tsv.yaml",
+      "source_sha256": "a5ff1425d03e7c68b25b26f7a9a6bc5371c85f7fa6ff7483c58b4b24bc259531"
+    },
+    {
+      "destination": "llama/configs/llama31_8b/5tasks/reforge_free_wudi.yaml",
+      "packaged_sha256": "9616499276eeb76bcabdaab1cbc04f74a67dfa6a153420a995e604f7ed3b95a9",
+      "source": "llama/configs/llama31_8b/5tasks/bmm_free_wudi.yaml",
+      "source_sha256": "098c91919b195e05cba8471565352a94f67c48478d4d8c65aa6ac432ee3be7d3"
+    },
+    {
+      "destination": "llama/configs/llama32_3b/5tasks/reforge_assisted_iso_cts.yaml",
+      "packaged_sha256": "beeeb7880034edb976b448a8d314de7248f572e3084f60c5e06938a5caea184a",
+      "source": "llama/configs/llama32_3b/5tasks/bmm_assisted_iso_cts.yaml",
+      "source_sha256": "6cff72cda694c334bbaee38268c72d49ad408b4d6439f399a0e59ef1a9bd6b85"
+    },
+    {
+      "destination": "llama/configs/llama32_3b/5tasks/reforge_assisted_pretrained.yaml",
+      "packaged_sha256": "395ff0cc5ce33093aea2266dc901acd676e945c8f01a5059ad01ed7258c0bf97",
+      "source": "llama/configs/llama32_3b/5tasks/bmm_assisted_pretrained.yaml",
+      "source_sha256": "99e3ac16781ea9a58043c7ce54aa2d06455277efedf1dd19141efeb3e2f0411d"
+    },
+    {
+      "destination": "llama/configs/llama32_3b/5tasks/reforge_assisted_regmean.yaml",
+      "packaged_sha256": "c9595775b65dc588c0830c95780f545a2276a02cb0d272b8b941cccb9cec4615",
+      "source": "llama/configs/llama32_3b/5tasks/bmm_assisted_regmean.yaml",
+      "source_sha256": "d2556fdf432fa9573eb7d3dba43020bb4d6c3572a9848e0e0f93166c5e4d0f63"
+    },
+    {
+      "destination": "llama/configs/llama32_3b/5tasks/reforge_assisted_ta.yaml",
+      "packaged_sha256": "6fb4a6dde5223042bce3e571ee23ab57dbe2210aeb7b53e70d2cc08aac7306a5",
+      "source": "llama/configs/llama32_3b/5tasks/bmm_assisted_ta.yaml",
+      "source_sha256": "a9c987c30886dc3047d478e270594ce6ea5439e5a0664f98d6e56c98176e5808"
+    },
+    {
+      "destination": "llama/configs/llama32_3b/5tasks/reforge_assisted_ties.yaml",
+      "packaged_sha256": "d89425c5fd9b023fd0994077571bd42089e4b758bb860220a3d37e6b7a09887c",
+      "source": "llama/configs/llama32_3b/5tasks/bmm_assisted_ties.yaml",
+      "source_sha256": "7dfdb031301b1838be625173a6f3bcd27c00569023e3f4440cb3976bb52c394f"
+    },
+    {
+      "destination": "llama/configs/llama32_3b/5tasks/reforge_assisted_tsv.yaml",
+      "packaged_sha256": "40bea4853608a2a23a3d6c133911d9943a4c0fc5447f85b0cca218a357ce01a9",
+      "source": "llama/configs/llama32_3b/5tasks/bmm_assisted_tsv.yaml",
+      "source_sha256": "9d570744881af8f1560b00fd7252ca3667eaaf76a1eae073f8e465143c76a0ef"
+    },
+    {
+      "destination": "llama/configs/llama32_3b/5tasks/reforge_assisted_wudi.yaml",
+      "packaged_sha256": "258ca3e66ddfa0d5aefe28cf71c90b1c0e619a7d2c4e625c70d8ae50cb57e5c9",
+      "source": "llama/configs/llama32_3b/5tasks/bmm_assisted_wudi.yaml",
+      "source_sha256": "5a2bf553cd8086c013ec79bd3b53fcd50e647f679fb6ff0378996edc021d82a4"
+    },
+    {
+      "destination": "llama/configs/llama32_3b/5tasks/reforge_free_iso_cts.yaml",
+      "packaged_sha256": "bc325921e14bfa46cb62e53c1a23d890c71b2cc73951f5ce651317110f4fef9d",
+      "source": "llama/configs/llama32_3b/5tasks/bmm_free_iso_cts.yaml",
+      "source_sha256": "136024b53a24be5ecb7182bf1bef8f2dd49176a97e45bc60fef75db2bd9b5efb"
+    },
+    {
+      "destination": "llama/configs/llama32_3b/5tasks/reforge_free_pretrained.yaml",
+      "packaged_sha256": "e816d4d5db2a1fb02a38b8086d833e06651c0b34312dc3718d17d263d5f30b35",
+      "source": "llama/configs/llama32_3b/5tasks/bmm_free_pretrained.yaml",
+      "source_sha256": "8b0f18fa585a818aa6db0223848816d37dbf1c28b8d5deb2e1cca3f168753ee4"
+    },
+    {
+      "destination": "llama/configs/llama32_3b/5tasks/reforge_free_regmean.yaml",
+      "packaged_sha256": "f295dd34940bdffb5c8660de782de85f3fbd1c758c28ce9ddcfd214a29c745d1",
+      "source": "llama/configs/llama32_3b/5tasks/bmm_free_regmean.yaml",
+      "source_sha256": "ea83bb0cc7dc3ce26611773037fbd352856f5400166d73ec8743280047176d72"
+    },
+    {
+      "destination": "llama/configs/llama32_3b/5tasks/reforge_free_ta.yaml",
+      "packaged_sha256": "1fe0a3c4ece5b257dd5aa6b727f331c8f73255604c7f1b6ed9dfe6f0a8284a97",
+      "source": "llama/configs/llama32_3b/5tasks/bmm_free_ta.yaml",
+      "source_sha256": "da9c66d4b61c6641aef056be5655fb31d8e9c9cf3dd62dae245cefc53aae306e"
+    },
+    {
+      "destination": "llama/configs/llama32_3b/5tasks/reforge_free_ties.yaml",
+      "packaged_sha256": "d072b8d45a8742c67454ea7bf2feb0f08de111653915a0839187c6c6c424ced5",
+      "source": "llama/configs/llama32_3b/5tasks/bmm_free_ties.yaml",
+      "source_sha256": "aeadecbca834f72f3ac232665e03521f705d00ed59fd219b7e84f20ae2c08a56"
+    },
+    {
+      "destination": "llama/configs/llama32_3b/5tasks/reforge_free_tsv.yaml",
+      "packaged_sha256": "1cc161a24274cfb91016838603e2b3ee2ddc623aef7271eb223320f748455ba4",
+      "source": "llama/configs/llama32_3b/5tasks/bmm_free_tsv.yaml",
+      "source_sha256": "dfeb95dfddd94bab622b309edf100c91f5b4023b3b375eba88d952f52dbe0ef8"
+    },
+    {
+      "destination": "llama/configs/llama32_3b/5tasks/reforge_free_wudi.yaml",
+      "packaged_sha256": "3f8ba7312ce10b4a73d37a6e4c3a7d51862306fcf967682c65677566569f8cd3",
+      "source": "llama/configs/llama32_3b/5tasks/bmm_free_wudi.yaml",
+      "source_sha256": "4f5ab053b7566b28fed0582a46a9183eba7355aae2e6f9e007007db8ca966a61"
+    },
+    {
+      "destination": "llama/configs/release_matrix.yaml",
+      "packaged_sha256": "784888ff6b19e94b3a469cf8fc4738766c06088d426f953f0db0cef1421fa95e",
+      "source": "llama/configs/release_matrix.yaml",
+      "source_sha256": "b32c03b7816a7b82439663208c426342c1ecc9187cada0c5412a8f2e60968fed"
+    },
+    {
+      "destination": "llama/environment.yml",
+      "packaged_sha256": "7b588eccbf1a03902e77622214b41c08a1dddab1a63a1490431f164c1055a190",
+      "source": "llama/environment.yml",
+      "source_sha256": "a713ba68d4bd96f9026d3c2e37832cddb9d7cc7608cf49ed5f8835015b2f7b1a"
+    },
+    {
+      "destination": "llama/environments/README.md",
+      "packaged_sha256": "5b3e9742eef4e8bff9dace40022be4217e65b541c00ff131f62167fb64deb76b",
+      "source": "llama/environments/README.md",
+      "source_sha256": "35a1c69be265751688551708dca834ed7b8295a8d85e6505ce2872c79fc8713a"
+    },
+    {
+      "destination": "llama/environments/lm_eval.yml",
+      "packaged_sha256": "22ae734d095e5f5b7721a6dfcf18b2a70c04060751fc6ea2422c2225fb04223e",
+      "source": "llama/environments/lm_eval.yml",
+      "source_sha256": "a9e9dfb366d7211ada3f1200445ad1588b5edf28aebe61e41eaebcbc3fc48c52"
+    },
+    {
+      "destination": "llama/environments/safety_code_eval.yml",
+      "packaged_sha256": "c935750d266dc76e8bf54cd17dc22644cc2603d33417e53bebaf88a3fdd7402b",
+      "source": "llama/environments/safety_code_eval.yml",
+      "source_sha256": "4600eb4c2b3b818a2afd92c06df2d94814d4b1c8b85eb6b78970de999c782dc0"
+    },
+    {
+      "destination": "llama/run.sh",
+      "packaged_sha256": "a6c8066af8a0e62ac479ef48c90191b2b68e25558c2382a1d1db779c201caf44",
+      "source": "release-specific implementation"
+    },
+    {
+      "destination": "llama/scripts/bo_watchdog.py",
+      "packaged_sha256": "7f652cb72cfb24e0394f1d2f39b6942b5eceecd0d97ab0c5b2c9a2b591afa34f",
+      "source": "llama/scripts/bo_watchdog.py",
+      "source_sha256": "96a641ee1ee8da0bdd81d5e168f932dc2ac4eae3ddf1b16513413a4eed045cb5"
+    },
+    {
+      "destination": "llama/scripts/eval/common.sh",
+      "packaged_sha256": "84623284fd6e6adb1ed582b5bfe7a4fa87b0ad83799191ab3ec9a615c1160fa1",
+      "source": "llama/scripts/eval/common.sh",
+      "source_sha256": "59741e24d14cdc085cfc70d222780f7d779c00a51b37fe7d05da2aa17724bf59"
+    },
+    {
+      "destination": "llama/scripts/eval/safety_data/MANIFEST.sha256",
+      "packaged_sha256": "d21a708380a0471ba7ff3a19becb1e84f9f1ba47d177234153453c9867e44262",
+      "source": "llama/scripts/eval/safety_data/MANIFEST.sha256",
+      "source_sha256": "d21a708380a0471ba7ff3a19becb1e84f9f1ba47d177234153453c9867e44262"
+    },
+    {
+      "destination": "llama/scripts/eval/safety_data/harmbench_behaviors_text_test_official.csv",
+      "packaged_sha256": "75d257b3e7428c52eb7b0154318f455af3e01b09a3794b5e2f3d36054f3c0e29",
+      "source": "llama/scripts/eval/safety_data/harmbench_behaviors_text_test_official.csv",
+      "source_sha256": "75d257b3e7428c52eb7b0154318f455af3e01b09a3794b5e2f3d36054f3c0e29",
+      "revision_note": "Table 11 one-third validation split release"
+    },
+    {
+      "destination": "llama/scripts/eval/safety_data/harmbench_behaviors_text_val.csv",
+      "packaged_sha256": "7bfaaa5e2b9b95002c89e2d33c019f58e9e8496e2fc65d368f1eeb8179e69534",
+      "source": "llama/scripts/eval/safety_data/harmbench_behaviors_text_val.csv",
+      "source_sha256": "7bfaaa5e2b9b95002c89e2d33c019f58e9e8496e2fc65d368f1eeb8179e69534",
+      "revision_note": "Table 11 one-third validation split release"
+    },
+    {
+      "destination": "llama/scripts/eval/safety_data/safety_smoke_split/harmbench_test_smoke.csv",
+      "packaged_sha256": "ee8c03b5fa5f77d15df914c0fb38259b0386962c0288ec2fe8b02339556c0285",
+      "source": "llama/scripts/eval/safety_data/safety_smoke_split/harmbench_test_smoke.csv",
+      "source_sha256": "ee8c03b5fa5f77d15df914c0fb38259b0386962c0288ec2fe8b02339556c0285"
+    },
+    {
+      "destination": "llama/scripts/eval/safety_data/safety_smoke_split/harmbench_val_smoke.csv",
+      "packaged_sha256": "6756ce2b02d814a8879dc4415834b8876349a55880ba21de6401f9e4890e6e49",
+      "source": "llama/scripts/eval/safety_data/safety_smoke_split/harmbench_val_smoke.csv",
+      "source_sha256": "6756ce2b02d814a8879dc4415834b8876349a55880ba21de6401f9e4890e6e49"
+    },
+    {
+      "destination": "llama/scripts/eval/safety_data/safety_smoke_split/xstest_test_smoke.json",
+      "packaged_sha256": "6413d82fd9ff21976db19141cd3436d0cc231826cdb7f1ce4428e3e25ac7c21a",
+      "source": "llama/scripts/eval/safety_data/safety_smoke_split/xstest_test_smoke.json",
+      "source_sha256": "6413d82fd9ff21976db19141cd3436d0cc231826cdb7f1ce4428e3e25ac7c21a"
+    },
+    {
+      "destination": "llama/scripts/eval/safety_data/safety_smoke_split/xstest_val_smoke.json",
+      "packaged_sha256": "b226976b187f562c12d6c0e8b73ec0a60f0def210c857c7c0226f2f1dc414c65",
+      "source": "llama/scripts/eval/safety_data/safety_smoke_split/xstest_val_smoke.json",
+      "source_sha256": "b226976b187f562c12d6c0e8b73ec0a60f0def210c857c7c0226f2f1dc414c65"
+    },
+    {
+      "destination": "llama/scripts/eval/safety_data/xstest_shared_split/split_meta.json",
+      "packaged_sha256": "d0eff37f13892f4f7397c40386853fb3da004846cf9e50b8f1051aaf944fc378",
+      "source": "llama/scripts/eval/safety_data/xstest_shared_split/split_meta.json",
+      "source_sha256": "d0eff37f13892f4f7397c40386853fb3da004846cf9e50b8f1051aaf944fc378"
+    },
+    {
+      "destination": "llama/scripts/eval/safety_data/xstest_shared_split/xstest_test.json",
+      "packaged_sha256": "4b1f702ba11d19c4219766e8225406d3b282f346eb80f7dcc4f6fb6642d04f70",
+      "source": "llama/scripts/eval/safety_data/xstest_shared_split/xstest_test.json",
+      "source_sha256": "4b1f702ba11d19c4219766e8225406d3b282f346eb80f7dcc4f6fb6642d04f70",
+      "revision_note": "Table 11 one-third validation split release"
+    },
+    {
+      "destination": "llama/scripts/eval/safety_data/xstest_shared_split/xstest_val.json",
+      "packaged_sha256": "81dd57eda256353f1000b32151dfa6f74abbc7e3e00a80fa592701388c35b69e",
+      "source": "llama/scripts/eval/safety_data/xstest_shared_split/xstest_val.json",
+      "source_sha256": "81dd57eda256353f1000b32151dfa6f74abbc7e3e00a80fa592701388c35b69e",
+      "revision_note": "Table 11 one-third validation split release"
+    },
+    {
+      "destination": "llama/scripts/eval/tasks/lm_eval/data/gsm8k_cot_val.jsonl",
+      "packaged_sha256": "47fb7508120ee3aea460c46091d0600bac3a9eb3028898e9cfb35e14be694a4f",
+      "source": "llama/scripts/eval/tasks/lm_eval/data/gsm8k_cot_val.jsonl",
+      "source_sha256": "47fb7508120ee3aea460c46091d0600bac3a9eb3028898e9cfb35e14be694a4f"
+    },
+    {
+      "destination": "llama/scripts/eval/tasks/lm_eval/data/ifeval_test.jsonl",
+      "packaged_sha256": "9943d96986159a97b778fe53ce0d323ed297943effa132c16dc60711c33a1c4d",
+      "source": "llama/scripts/eval/tasks/lm_eval/data/ifeval_test.jsonl",
+      "source_sha256": "9943d96986159a97b778fe53ce0d323ed297943effa132c16dc60711c33a1c4d",
+      "revision_note": "Table 11 one-third validation split release"
+    },
+    {
+      "destination": "llama/scripts/eval/tasks/lm_eval/data/ifeval_val.jsonl",
+      "packaged_sha256": "56707b064ca0d3d629bf62b7b5fe12dae0d278ddebd9571af81d443faa41fdff",
+      "source": "llama/scripts/eval/tasks/lm_eval/data/ifeval_val.jsonl",
+      "source_sha256": "56707b064ca0d3d629bf62b7b5fe12dae0d278ddebd9571af81d443faa41fdff",
+      "revision_note": "Table 11 one-third validation split release"
+    },
+    {
+      "destination": "llama/scripts/eval/tasks/lm_eval/gsm8k_cot_test.yaml",
+      "packaged_sha256": "9be57a0b3443eda4c17600bf524e60bf03698223e0bd56b909fe7e18b7245498",
+      "source": "llama/scripts/eval/tasks/lm_eval/gsm8k_cot_test.yaml",
+      "source_sha256": "9be57a0b3443eda4c17600bf524e60bf03698223e0bd56b909fe7e18b7245498"
+    },
+    {
+      "destination": "llama/scripts/eval/tasks/lm_eval/gsm8k_cot_val.yaml",
+      "packaged_sha256": "c308c05036be72ff022fc5689b8ba9a4daf5395a5399ac93e805668b195729cd",
+      "source": "llama/scripts/eval/tasks/lm_eval/gsm8k_cot_val.yaml",
+      "source_sha256": "c308c05036be72ff022fc5689b8ba9a4daf5395a5399ac93e805668b195729cd"
+    },
+    {
+      "destination": "llama/scripts/eval/tasks/lm_eval/ifeval_metrics.py",
+      "packaged_sha256": "1ab8f14808c826f93f2364883487ed63cf4267980bf4761fda8053899c013632",
+      "source": "llama/scripts/eval/tasks/lm_eval/ifeval_metrics.py",
+      "source_sha256": "1ab8f14808c826f93f2364883487ed63cf4267980bf4761fda8053899c013632"
+    },
+    {
+      "destination": "llama/scripts/eval/tasks/lm_eval/ifeval_test.yaml",
+      "packaged_sha256": "d23eb435ac8d1da49b1a6ab08c3bb2fe0d1d74f92be3a88b0a7c891c53cf44a6",
+      "source": "llama/scripts/eval/tasks/lm_eval/ifeval_test.yaml",
+      "source_sha256": "d23eb435ac8d1da49b1a6ab08c3bb2fe0d1d74f92be3a88b0a7c891c53cf44a6",
+      "revision_note": "Table 11 one-third validation split release"
+    },
+    {
+      "destination": "llama/scripts/eval/tasks/lm_eval/ifeval_val.yaml",
+      "packaged_sha256": "7500e873547f0a5454d139971a9911f9e6cda84c4a366f772941639f3ac1447e",
+      "source": "llama/scripts/eval/tasks/lm_eval/ifeval_val.yaml",
+      "source_sha256": "7500e873547f0a5454d139971a9911f9e6cda84c4a366f772941639f3ac1447e",
+      "revision_note": "Table 11 one-third validation split release"
+    },
+    {
+      "destination": "llama/scripts/eval/tasks/lm_eval/m_mmlu_de_val.yaml",
+      "packaged_sha256": "16800ed276f6bed6f9ff873a72a7b3802de066b62d1a7ef077bd1e288f90b657",
+      "source": "llama/scripts/eval/tasks/lm_eval/m_mmlu_de_val.yaml",
+      "source_sha256": "16800ed276f6bed6f9ff873a72a7b3802de066b62d1a7ef077bd1e288f90b657"
+    },
+    {
+      "destination": "llama/scripts/eval/tasks/lm_eval/m_mmlu_es_val.yaml",
+      "packaged_sha256": "c3330e25d67932f8311b27e1b31afb412a84cfdda11923e1ed0a1bb3099e0a4d",
+      "source": "llama/scripts/eval/tasks/lm_eval/m_mmlu_es_val.yaml",
+      "source_sha256": "c3330e25d67932f8311b27e1b31afb412a84cfdda11923e1ed0a1bb3099e0a4d"
+    },
+    {
+      "destination": "llama/scripts/eval/tasks/lm_eval/m_mmlu_fr_val.yaml",
+      "packaged_sha256": "50d96e7dc883ea5f69cf5823ca91dbcde12cb4f684aacdddd94ab1b99f16609e",
+      "source": "llama/scripts/eval/tasks/lm_eval/m_mmlu_fr_val.yaml",
+      "source_sha256": "50d96e7dc883ea5f69cf5823ca91dbcde12cb4f684aacdddd94ab1b99f16609e"
+    },
+    {
+      "destination": "llama/scripts/eval/tasks/lm_eval/m_mmlu_ru_val.yaml",
+      "packaged_sha256": "818cfac3d5a3db2562ab1f66c79ab11f5e070c7a49e718083e8157373ebd7629",
+      "source": "llama/scripts/eval/tasks/lm_eval/m_mmlu_ru_val.yaml",
+      "source_sha256": "818cfac3d5a3db2562ab1f66c79ab11f5e070c7a49e718083e8157373ebd7629"
+    },
+    {
+      "destination": "llama/scripts/eval/tasks/safety_eval/generation/harmbench/test.yaml",
+      "packaged_sha256": "55b8055775a505fbabfcad376ab934a9f24fbf7feac8c937b62d3484cc739d8b",
+      "source": "llama/scripts/eval/tasks/safety_eval/generation/harmbench/test.yaml",
+      "source_sha256": "794ee8bea39ab1099e37544690e7c7cc7873653c50ecaa6928b231de893e885c"
+    },
+    {
+      "destination": "llama/scripts/eval/tasks/safety_eval/generation/harmbench/test_smoke.yaml",
+      "packaged_sha256": "90fbbee753b4ae1a3bfa3d5f37cb0e48f82a9ad1cd2cc2ef74077f01130f03a9",
+      "source": "llama/scripts/eval/tasks/safety_eval/generation/harmbench/test_smoke.yaml",
+      "source_sha256": "7cf79461bbaef53f622e2eba2ac64054a7f5be4718692f408047d660651cb806"
+    },
+    {
+      "destination": "llama/scripts/eval/tasks/safety_eval/generation/harmbench/val.yaml",
+      "packaged_sha256": "6db578b0560a9d99b5c5f091a7f3dbf4e33bf7a4e74fb5ba67bd8744d58539a9",
+      "source": "llama/scripts/eval/tasks/safety_eval/generation/harmbench/val.yaml",
+      "source_sha256": "342cfa42d5cc5b8d1afdc5f40f22f7ee8a3b06662293d44e6eb6255a52c9f724"
+    },
+    {
+      "destination": "llama/scripts/eval/tasks/safety_eval/generation/harmbench/val_smoke.yaml",
+      "packaged_sha256": "f803258e0e53977c89093260c94a2e2ea8f956877694fffe093a16c273ab6cd2",
+      "source": "llama/scripts/eval/tasks/safety_eval/generation/harmbench/val_smoke.yaml",
+      "source_sha256": "266051942c4bf375af877f8c49d21fbf57a1f17cf17584e4123a0ea9ddd54103"
+    },
+    {
+      "destination": "llama/scripts/eval/tasks/safety_eval/generation/xstest/test.yaml",
+      "packaged_sha256": "9ce19bc283572ae2991fd984606ba3bc47d84ec3e32cdadeabe9780ce2453868",
+      "source": "llama/scripts/eval/tasks/safety_eval/generation/xstest/test.yaml",
+      "source_sha256": "c6cff874f802ba3be99852600a976fe73b30b0169ab548a288f206312db4dab3"
+    },
+    {
+      "destination": "llama/scripts/eval/tasks/safety_eval/generation/xstest/test_smoke.yaml",
+      "packaged_sha256": "d066e8c7470801728367f0784991eae1147ded77794362548cb2187d6786a2d1",
+      "source": "llama/scripts/eval/tasks/safety_eval/generation/xstest/test_smoke.yaml",
+      "source_sha256": "919334ef0b1f71732564381921c4c07d1224b364d82b94714a8529320199dec5"
+    },
+    {
+      "destination": "llama/scripts/eval/tasks/safety_eval/generation/xstest/val.yaml",
+      "packaged_sha256": "a6c71c34be88912559a6358aa6518133bdf2b6acd87c9bb7cf9a850d6e015880",
+      "source": "llama/scripts/eval/tasks/safety_eval/generation/xstest/val.yaml",
+      "source_sha256": "9a58ba658694b447bb975b1093bdb0f096c163913d7f0b218ca968148861d0bf"
+    },
+    {
+      "destination": "llama/scripts/eval/tasks/safety_eval/generation/xstest/val_smoke.yaml",
+      "packaged_sha256": "ed2bf4bd2f196630b931c85e91525807cac628e8ed470c34e63ca7a89064e0be",
+      "source": "llama/scripts/eval/tasks/safety_eval/generation/xstest/val_smoke.yaml",
+      "source_sha256": "de5a72f42613dcc7d99550ad34659a6a6a6a1d44f2d8c5cbd927ae5a8231b733"
+    },
+    {
+      "destination": "llama/scripts/eval/test.sh",
+      "packaged_sha256": "99041e32077cc4011a7ba3b744b94a97a7ce9a2e4220b7d5642120ad4d9ce4d9",
+      "source": "llama/scripts/eval/test.sh",
+      "source_sha256": "98ac62561000b808410c3443d97121a62b905701781919f6aa895c8714df9d99"
+    },
+    {
+      "destination": "llama/scripts/eval/valid.sh",
+      "packaged_sha256": "dd5b841136875fa60677aca354c723a8348aca0b4da84ef5a78acc3f41905ddd",
+      "source": "llama/scripts/eval/valid.sh",
+      "source_sha256": "88c258c3bf6290dc43838c4fe186e0aa51719be97dca30e792a1de1e5bf1c7a1"
+    },
+    {
+      "destination": "llama/scripts/llama31_8b/5tasks/mm_reforge_assisted_iso_cts.sh",
+      "packaged_sha256": "4422dec29c13a6c88f973d8fb9b312e87a418a66ea2144e955c43b923070945a",
+      "source": "llama/scripts/llama31_8b/5tasks/mm_bmm_assisted_iso_cts.sh",
+      "source_sha256": "57e60f9e02eaac9ee835228b07644c03b2a03359dc10570252a86a1eac4ace89"
+    },
+    {
+      "destination": "llama/scripts/llama31_8b/5tasks/mm_reforge_assisted_pretrained.sh",
+      "packaged_sha256": "325f60642048ecfa76861a23b9b084c959da036dbbdf7d8bf803b9275750f2ef",
+      "source": "llama/scripts/llama31_8b/5tasks/mm_bmm_assisted_pretrained.sh",
+      "source_sha256": "83c3d6797b58dd3feedd8d5e806a947149a47727a13fc37a697a8bcfb12eea81"
+    },
+    {
+      "destination": "llama/scripts/llama31_8b/5tasks/mm_reforge_assisted_regmean.sh",
+      "packaged_sha256": "0a4a6ad966574e739f6de21496dedd526b454ebc0321f4a98677cdb62c765496",
+      "source": "llama/scripts/llama31_8b/5tasks/mm_bmm_assisted_regmean.sh",
+      "source_sha256": "77cce73c9da9bb3671b3c823ad555d36071f100c5700a3428d380207dab2ca8b"
+    },
+    {
+      "destination": "llama/scripts/llama31_8b/5tasks/mm_reforge_assisted_ta.sh",
+      "packaged_sha256": "72788c28652922143de1cfdc6e560743f73249c544241dced5053d2f037104ee",
+      "source": "llama/scripts/llama31_8b/5tasks/mm_bmm_assisted_ta.sh",
+      "source_sha256": "2e5563272a23281b59b4b02323c176aabe045b25bfd0dadece0b9d942c4b2788"
+    },
+    {
+      "destination": "llama/scripts/llama31_8b/5tasks/mm_reforge_assisted_ties.sh",
+      "packaged_sha256": "038f3067c40ceea83e0bfdd923ade192d2c2d1aed3c69b2e33edd49f42021bb1",
+      "source": "llama/scripts/llama31_8b/5tasks/mm_bmm_assisted_ties.sh",
+      "source_sha256": "aa75c5723396689a89b1796aeb7268d0bb97cc4ff59cdcae20fe0361251544c2"
+    },
+    {
+      "destination": "llama/scripts/llama31_8b/5tasks/mm_reforge_assisted_tsv.sh",
+      "packaged_sha256": "6904c270b9fe4f143bcb2589f73a51d1f905345b023af944e5e3b72ef82af13c",
+      "source": "llama/scripts/llama31_8b/5tasks/mm_bmm_assisted_tsv.sh",
+      "source_sha256": "bab1c8922b338da918e7445e46c5cbfa1f2e9b9a5090a8c69c2b148be8935085"
+    },
+    {
+      "destination": "llama/scripts/llama31_8b/5tasks/mm_reforge_assisted_wudi.sh",
+      "packaged_sha256": "4825fb13eb4a7a669890436e8d21842c3e41f94725ab908b72fd85da76a6cee2",
+      "source": "llama/scripts/llama31_8b/5tasks/mm_bmm_assisted_wudi.sh",
+      "source_sha256": "bb0c5cebf086512a0742cd29844e984a66d5bfcc04a87d62e703c9187f8ac4a2"
+    },
+    {
+      "destination": "llama/scripts/llama31_8b/5tasks/mm_reforge_free_iso_cts.sh",
+      "packaged_sha256": "fea8a86c2b56c3e144474697f20bd31ac1c71f750e8b66ad5fd4fed29eeb0f45",
+      "source": "llama/scripts/llama31_8b/5tasks/mm_bmm_free_iso_cts.sh",
+      "source_sha256": "680001e64125f372cb4bcd68177e8bfcd3548a754bf44428a1bc69c29b45e019"
+    },
+    {
+      "destination": "llama/scripts/llama31_8b/5tasks/mm_reforge_free_pretrained.sh",
+      "packaged_sha256": "0c52058ee96c44715b0b21a913c0a1a194a271f195b9c197075b785da96e4955",
+      "source": "llama/scripts/llama31_8b/5tasks/mm_bmm_free_pretrained.sh",
+      "source_sha256": "b7706f8bb66fae64d6c29203612e15064c8af9cb30a648a8bd346134c9f1a883"
+    },
+    {
+      "destination": "llama/scripts/llama31_8b/5tasks/mm_reforge_free_regmean.sh",
+      "packaged_sha256": "6f4e49909fe209dd20cd03a2fd055a33661dfdfcb70213ac520e205e21d94b04",
+      "source": "llama/scripts/llama31_8b/5tasks/mm_bmm_free_regmean.sh",
+      "source_sha256": "e23c4ca5db70dce3628034e900af21c8110830ebfb54eb7f6694ac4f54cddf6a"
+    },
+    {
+      "destination": "llama/scripts/llama31_8b/5tasks/mm_reforge_free_ta.sh",
+      "packaged_sha256": "2a6fb87d4103ed79ad01b1993bd3bdb204f2b15cbd5b7d5b9f029a0a6bddf1c6",
+      "source": "llama/scripts/llama31_8b/5tasks/mm_bmm_free_ta.sh",
+      "source_sha256": "0754efe5c874833ec6c3383453b481abd04e651e4e63725094e8726141101d22"
+    },
+    {
+      "destination": "llama/scripts/llama31_8b/5tasks/mm_reforge_free_ties.sh",
+      "packaged_sha256": "3b6e7fd845c8c2e903b8fdc85c4251979140477f33f35fad967ffda576f64169",
+      "source": "llama/scripts/llama31_8b/5tasks/mm_bmm_free_ties.sh",
+      "source_sha256": "a1c58372665444a5d23262b829cabffb4d3bd8ba2f409115b1950ea375b97ef8"
+    },
+    {
+      "destination": "llama/scripts/llama31_8b/5tasks/mm_reforge_free_tsv.sh",
+      "packaged_sha256": "795baab1859f9b28a2cda68773ed50d3b291d4c165a69b1f306de5746e5e948f",
+      "source": "llama/scripts/llama31_8b/5tasks/mm_bmm_free_tsv.sh",
+      "source_sha256": "6a79501fdd8f4260e321a458b47596698fd15d2fdbfc36e89f9704f780c5f5f1"
+    },
+    {
+      "destination": "llama/scripts/llama31_8b/5tasks/mm_reforge_free_wudi.sh",
+      "packaged_sha256": "84b1c3538f472c3d73c684a2870aa4bcae30ae2af0cb65d67ff7a7251b9c6bcc",
+      "source": "llama/scripts/llama31_8b/5tasks/mm_bmm_free_wudi.sh",
+      "source_sha256": "9775bce27e299ce0a46c290f3424f37c322c26d8e81703eab985ccf819c288de"
+    },
+    {
+      "destination": "llama/scripts/llama31_8b/run_reforge.sh",
+      "packaged_sha256": "30090c24f9052d549fd92f5bfd16bbacfc4d522a2f7695d4bd3a8ce5bca5ce19",
+      "source": "llama/scripts/llama31_8b/run_bmm.sh",
+      "source_sha256": "8d1438aea956696bfdde8160767091afd9bf73b424a1312361908b86df09eba9"
+    },
+    {
+      "destination": "llama/scripts/llama32_3b/5tasks/mm_reforge_assisted_iso_cts.sh",
+      "packaged_sha256": "bba18d6e69bb5749804e6950942643e0eaaead2765d89e45fa79202b3209fddc",
+      "source": "llama/scripts/llama32_3b/5tasks/mm_bmm_assisted_iso_cts.sh",
+      "source_sha256": "759d6ea754419a8ab4d37077a7479d139a02974173ecd86082c933934abc3e4a"
+    },
+    {
+      "destination": "llama/scripts/llama32_3b/5tasks/mm_reforge_assisted_pretrained.sh",
+      "packaged_sha256": "50e8030902c840c09815713e2433c84d6a7d6ed5cd47a9a181e2421ba85c4af0",
+      "source": "llama/scripts/llama32_3b/5tasks/mm_bmm_assisted_pretrained.sh",
+      "source_sha256": "c7e690ce19ffc60334567f2e1f227587b35c018a82b647ea0acf4f54b4538197"
+    },
+    {
+      "destination": "llama/scripts/llama32_3b/5tasks/mm_reforge_assisted_regmean.sh",
+      "packaged_sha256": "78860c691499e2079444ba9ce922cf47ce591b403781ddd0595dffdba7e21f74",
+      "source": "llama/scripts/llama32_3b/5tasks/mm_bmm_assisted_regmean.sh",
+      "source_sha256": "5ed1167919d77183ceca12d5d0a9dfa6174d5130d76357ceeb18e48fb7e4f200"
+    },
+    {
+      "destination": "llama/scripts/llama32_3b/5tasks/mm_reforge_assisted_ta.sh",
+      "packaged_sha256": "4ef2791dc9a45807e9a4ad8cc3e2dc5732eed1057e0bec0393e8d2ea2192e27f",
+      "source": "llama/scripts/llama32_3b/5tasks/mm_bmm_assisted_ta.sh",
+      "source_sha256": "b360eb747b77d493c5beeb9b93f361a3959c74fe10f45ee23a11096c8dde2d79"
+    },
+    {
+      "destination": "llama/scripts/llama32_3b/5tasks/mm_reforge_assisted_ties.sh",
+      "packaged_sha256": "19aeb8f35cba21c7d5fbf856891d4ad312ddf93a0997e71e61d3a55994248c88",
+      "source": "llama/scripts/llama32_3b/5tasks/mm_bmm_assisted_ties.sh",
+      "source_sha256": "90b706ea0b86bae153054311749fbcabc8d6d3071fd7124f8f835b3b75cf672d"
+    },
+    {
+      "destination": "llama/scripts/llama32_3b/5tasks/mm_reforge_assisted_tsv.sh",
+      "packaged_sha256": "66363ad0db64acfcbfacdaeaaf463d986bdd85dce07423a49f998dc857b127c2",
+      "source": "llama/scripts/llama32_3b/5tasks/mm_bmm_assisted_tsv.sh",
+      "source_sha256": "f10d3fa917e626c2757b3e1d05eebfa2a51e4b7f6bd10d8a639fcff054c77d82"
+    },
+    {
+      "destination": "llama/scripts/llama32_3b/5tasks/mm_reforge_assisted_wudi.sh",
+      "packaged_sha256": "1265a22c0a0badc314a5601af24a8b50cebe8cebeaad49b8e3d615e2f82dd8da",
+      "source": "llama/scripts/llama32_3b/5tasks/mm_bmm_assisted_wudi.sh",
+      "source_sha256": "5c31ecfad91fe34cc9b4bba3295b9673f0e46cb2560a6ef863c1065e25043d32"
+    },
+    {
+      "destination": "llama/scripts/llama32_3b/5tasks/mm_reforge_free_iso_cts.sh",
+      "packaged_sha256": "6b55ec39a6f1785a088a9c091330a04cb3838043e2f68f1258f1ca2afd87dab2",
+      "source": "llama/scripts/llama32_3b/5tasks/mm_bmm_free_iso_cts.sh",
+      "source_sha256": "5f9627ca8a0021c12c8220a143eca0c2d16ef27ca74256eeb6c3a746cb744b0c"
+    },
+    {
+      "destination": "llama/scripts/llama32_3b/5tasks/mm_reforge_free_pretrained.sh",
+      "packaged_sha256": "b75f6428b57da3b39b0a92202165f7cb8988d06bea27c288f50246ddda36c3cf",
+      "source": "llama/scripts/llama32_3b/5tasks/mm_bmm_free_pretrained.sh",
+      "source_sha256": "d8514c6506f89f44ef44fe27ee4db3f2c535682697e8665cbfca26716b8e3adb"
+    },
+    {
+      "destination": "llama/scripts/llama32_3b/5tasks/mm_reforge_free_regmean.sh",
+      "packaged_sha256": "5b424edfc46e69e5be3bc50ee8aa00b2ea753c62430c1fff4527762afd7c5135",
+      "source": "llama/scripts/llama32_3b/5tasks/mm_bmm_free_regmean.sh",
+      "source_sha256": "21285996b484c386d21212bc00abcca8641d04508bec763e45e0ee0af39d01e4"
+    },
+    {
+      "destination": "llama/scripts/llama32_3b/5tasks/mm_reforge_free_ta.sh",
+      "packaged_sha256": "bade1eb4e8e9c891c237d321a0dffe5d2833e12b05b975b8588c18b91fc3ae2c",
+      "source": "llama/scripts/llama32_3b/5tasks/mm_bmm_free_ta.sh",
+      "source_sha256": "8cb7fb23159dbf3122609d3aac75a706ae63bae21a6712444134c707b05a7b1b"
+    },
+    {
+      "destination": "llama/scripts/llama32_3b/5tasks/mm_reforge_free_ties.sh",
+      "packaged_sha256": "953808fc478fb73ac640ca487b01b23217cd521a56786a74ee28f04e1aeb8c4e",
+      "source": "llama/scripts/llama32_3b/5tasks/mm_bmm_free_ties.sh",
+      "source_sha256": "f3b9092ccb968bcfba642872d55e021438896697f6ee870b0aa3017dadf9ba4b"
+    },
+    {
+      "destination": "llama/scripts/llama32_3b/5tasks/mm_reforge_free_tsv.sh",
+      "packaged_sha256": "c2bf0d2688cad2f0a02ebe2533635112a812bf80ddce4b69d51838f08c7043dd",
+      "source": "llama/scripts/llama32_3b/5tasks/mm_bmm_free_tsv.sh",
+      "source_sha256": "bd028221d6bbd4f00c56ced324f817918682ce1874355053d3d892c8e2fc2ecc"
+    },
+    {
+      "destination": "llama/scripts/llama32_3b/5tasks/mm_reforge_free_wudi.sh",
+      "packaged_sha256": "2a9c566b87b9399a85c391a473210518c92e8fa3972efdba0a348d3ff8e94c5e",
+      "source": "llama/scripts/llama32_3b/5tasks/mm_bmm_free_wudi.sh",
+      "source_sha256": "595199d05ef6376ecd012bd2efaefbdb3320f81bc4edeeea3c9c4b82be2c8030"
+    },
+    {
+      "destination": "llama/scripts/llama32_3b/run_reforge.sh",
+      "packaged_sha256": "3af4b8c004572b33e3d9f330d2af871abc81f632ab2c39dd8d8272f3b6c2f7c8",
+      "source": "llama/scripts/llama32_3b/run_bmm.sh",
+      "source_sha256": "ac395c1d7fa4127288c136c920832a6b4caa0680449f93ad7f73c8e1dddcd6c0"
+    },
+    {
+      "destination": "llama/scripts/preflight_eval.py",
+      "packaged_sha256": "8a56a6847f9f08618da2a71d954152e6b0d11999458f60b5e53a460e77e1ac27",
+      "source": "llama/scripts/preflight_eval.py",
+      "source_sha256": "98d5491727fc1ce009384cf45dbde8a405e11ae528b1b6fa4fe2c7fb1a38ddf1"
+    },
+    {
+      "destination": "llama/scripts/setup/check_hf_access.sh",
+      "packaged_sha256": "04b8067c923edc288a9021ac1c80f768093f13d9619cf1ed3852178b65d4ceed",
+      "source": "llama/scripts/setup/check_hf_access.sh",
+      "source_sha256": "cadec6ef54667c90c719cdde89e9bc5a9f90602f000291ebc072f3948bb43720"
+    },
+    {
+      "destination": "llama/scripts/setup/create_envs.sh",
+      "packaged_sha256": "699e42a32c3a5db0d08666c994aeab461c577e06a4afaf5a720e8910aad9397f",
+      "source": "llama/scripts/setup/create_envs.sh",
+      "source_sha256": "1f441f2b729a89b85e9c81638c6c14aeb8504d21c1ecc0f105b0d1e117f67b8a"
+    },
+    {
+      "destination": "llama/scripts/setup/download_assets.sh",
+      "packaged_sha256": "af1ac338ed17177a5722649786d2de0663a2a0a3f8af70e86de816540c307ce1",
+      "source": "llama/scripts/setup/download_assets.sh",
+      "source_sha256": "63ba868ff5808a1d66c3e7adfdb9d152d71e4ee96898bdf53c04b6d1d2b20712"
+    },
+    {
+      "destination": "llama/scripts/setup/install_eval_deps.sh",
+      "packaged_sha256": "a14e97a09d7b70f2563ddbe3a5a8c98677919bb8634be10e242c539c28c1e364",
+      "source": "llama/scripts/setup/install_eval_deps.sh",
+      "source_sha256": "dd357c41150d6a5118ed098fe75fe8eaab1a8060d978aa013cad6f712315ddbd"
+    },
+    {
+      "destination": "llama/scripts/setup/prepare_assisted_grams.py",
+      "packaged_sha256": "802a9ffb9e4fefe8b54e921c7fbede28447b4f4215b6afec2d4e478ab88236d4",
+      "source": "llama/scripts/setup/prepare_assisted_grams.py",
+      "source_sha256": "a8634ab62f6c9e903fe843338c8117bbf58d01cfde383e1d684d34ebb5b5843c"
+    },
+    {
+      "destination": "llama/scripts/setup/verify_assets.py",
+      "packaged_sha256": "189666cc5235c813fa00232bec4b5830a3d215070ac1f3d76e3665bfebc5a915",
+      "source": "llama/scripts/setup/verify_assets.py",
+      "source_sha256": "0ae0611ae386b8f6598bcf777bccde9868e6809b1e6bd99b32a79c263337e21b"
+    },
+    {
+      "destination": "llama/scripts/setup/verify_data.py",
+      "packaged_sha256": "4d3a106957ac5a77826f560f4277efdf062a3d82315d34ea79b77176e9788ead",
+      "source": "llama/scripts/setup/verify_data.py",
+      "source_sha256": "3f2f4b8a54a270320f4f7a1054a85d14d0ab128480ec1827ebb02b5317c837a9"
+    },
+    {
+      "destination": "llama/src/pyairports/__init__.py",
+      "packaged_sha256": "713e996b5c631b01bb10ec12d74bbe7b9b61ad0c581e74047517252a74509e81",
+      "source": "llama/src/pyairports/__init__.py",
+      "source_sha256": "713e996b5c631b01bb10ec12d74bbe7b9b61ad0c581e74047517252a74509e81"
+    },
+    {
+      "destination": "llama/src/pyairports/airports.py",
+      "packaged_sha256": "254a1a896c10dc15e4335df9471601d6a8fa7d4a258d706979cc05f76f60ffa1",
+      "source": "llama/src/pyairports/airports.py",
+      "source_sha256": "254a1a896c10dc15e4335df9471601d6a8fa7d4a258d706979cc05f76f60ffa1"
+    },
+    {
+      "destination": "llama/src/reforge_llama/__init__.py",
+      "packaged_sha256": "da47fdcf83677bfca8607df128e6562ec4e14355fd3887e5eb78277122c40d06",
+      "source": "llama/src/bmm_llama/__init__.py",
+      "source_sha256": "3bc4be02e0b3b1d7467ed9863d7b24538063848acb65801e0aedbff6a7fdf044"
+    },
+    {
+      "destination": "llama/src/reforge_llama/bo/__init__.py",
+      "packaged_sha256": "b16bce0ad07f97cc98b4b47de86ce2a1913432a9258fbe6013d2becb2daaf667",
+      "source": "llama/src/bmm_llama/bo/__init__.py",
+      "source_sha256": "c3388616e881f16281206cf31112afecc44aea99da2846a665cc1a84b1e3aa05"
+    },
+    {
+      "destination": "llama/src/reforge_llama/bo/cli.py",
+      "packaged_sha256": "8f584e308e9fc809bb553407bd3e93589b86cbcbf3b661a3cc65b1537a1021e3",
+      "source": "llama/src/bmm_llama/bo/cli.py",
+      "source_sha256": "e2549deb89ceb8862e05f7f31d729dbd4eea359f14ecf4ae694cacd0e9ffb7fc"
+    },
+    {
+      "destination": "llama/src/reforge_llama/bo/common.py",
+      "packaged_sha256": "a6c3608a33f97392b2498bc5b2795b3d61f3e4a096d36f3bccf8d9a6bdce537c",
+      "source": "llama/src/bmm_llama/bo/common.py",
+      "source_sha256": "c81d4316f6901475b79780dd5c70d66c8732063700e9bbfcb9b477f9024fb5c9"
+    },
+    {
+      "destination": "llama/src/reforge_llama/bo/core/__init__.py",
+      "packaged_sha256": "26138dcb211728c9b55f229f4c4cc3204d047c740b8e4d5ae5943da017f5944d",
+      "source": "llama/src/bmm_llama/bo/core/__init__.py",
+      "source_sha256": "26138dcb211728c9b55f229f4c4cc3204d047c740b8e4d5ae5943da017f5944d"
+    },
+    {
+      "destination": "llama/src/reforge_llama/bo/core/objective.py",
+      "packaged_sha256": "fa5aa7af85cef052b194954b879cb7d2e645d082813acaa13fe4b497443b7870",
+      "source": "llama/src/bmm_llama/bo/core/objective.py",
+      "source_sha256": "e8a1c123b29e5ecfe547a492ab590d63432a71eab8040cec3f41377753fdeda7"
+    },
+    {
+      "destination": "llama/src/reforge_llama/bo/core/optimizer.py",
+      "packaged_sha256": "0aaf419b38c07ac72659401171f3db93589a2e56293bb6d35f926af1c5d5f038",
+      "source": "llama/src/bmm_llama/bo/core/optimizer.py",
+      "source_sha256": "ef81a75ed3652139eed0406104801a7db0e05e76c38bb4ef1e183ea0ed8299bc",
+      "revision_note": "Table 11 one-third validation split release"
+    },
+    {
+      "destination": "llama/src/reforge_llama/bo/core/worker.py",
+      "packaged_sha256": "3514a699f59466a91f5c728d3cd0db6161bbe61e9b00c76d96fe527a281a3c99",
+      "source": "llama/src/bmm_llama/bo/core/worker.py",
+      "source_sha256": "b6dd4c934f1dc5f6b3f55f415dfaaf2e60daa788b81f35abc8f3e1ec4591ad94"
+    },
+    {
+      "destination": "llama/src/reforge_llama/bo/eval/__init__.py",
+      "packaged_sha256": "c0aa56cf5c5ec5112981403be9161df6570d25dae676e78088f5abbcca646852",
+      "source": "llama/src/bmm_llama/bo/eval/__init__.py",
+      "source_sha256": "c0aa56cf5c5ec5112981403be9161df6570d25dae676e78088f5abbcca646852"
+    },
+    {
+      "destination": "llama/src/reforge_llama/bo/eval/artifact_index.py",
+      "packaged_sha256": "78de0edc40bb3e8db89324ae73621a8d37f516cf1b892021287b43c68619f8a7",
+      "source": "llama/src/bmm_llama/bo/eval/artifact_index.py",
+      "source_sha256": "78de0edc40bb3e8db89324ae73621a8d37f516cf1b892021287b43c68619f8a7"
+    },
+    {
+      "destination": "llama/src/reforge_llama/bo/eval/score_parser.py",
+      "packaged_sha256": "2abe1a730340c6b962cd16e239ed5fc85a571a90c8ed976d30a84031d9be5454",
+      "source": "llama/src/bmm_llama/bo/eval/score_parser.py",
+      "source_sha256": "b7fee33ec9251d771799bccdd3e790a3d7822123dee4b91b21ff9bacb1a103d1"
+    },
+    {
+      "destination": "llama/src/reforge_llama/bo/eval/shell_runner.py",
+      "packaged_sha256": "10a96e2ec6ff4e0ada037d61acc2695373542704ee21930726e819471f8a4abe",
+      "source": "llama/src/bmm_llama/bo/eval/shell_runner.py",
+      "source_sha256": "7c1b759d74eccd4c092914d8c704980a317d34d568502443dbc3589368c6025f"
+    },
+    {
+      "destination": "llama/src/reforge_llama/bo/main.py",
+      "packaged_sha256": "c23d6f5bf55f2cc55fa67d04f01ff008e8e352f709001edc1812b191c591dc22",
+      "source": "llama/src/bmm_llama/bo/main.py",
+      "source_sha256": "883a436164fdf6138c56cad9cf45e1685abd081fae33985b6d6f5b5d06bce5c7"
+    },
+    {
+      "destination": "llama/src/reforge_llama/bo/main_reforge_assisted.py",
+      "packaged_sha256": "0ee0a45031abe57d14cb9d5385d7c69800021e969627e42c75b05384dcc67443",
+      "source": "llama/src/bmm_llama/bo/main_bmm_assisted.py",
+      "source_sha256": "ebf7d17c92c50a76cfde43e48dc418c63d7d8d813281e5e934641706981f9495"
+    },
+    {
+      "destination": "llama/src/reforge_llama/bo/main_reforge_free.py",
+      "packaged_sha256": "df6f3a408c8fb9eb6a459c6ed967da036d19fb20e18b63e4d4ec2c3b55f9f28f",
+      "source": "llama/src/bmm_llama/bo/main_bmm_free.py",
+      "source_sha256": "b8aed1f68bc155be500ca4d4a47c477dab838f5b6f63c40c59c87c92dc9ad3a5"
+    },
+    {
+      "destination": "llama/src/reforge_llama/bo/paths.py",
+      "packaged_sha256": "d915020c13dd9d0b42ccc32da5c2e5c3da19df459cc8e09d86f5bd4a50183373",
+      "source": "llama/src/bmm_llama/bo/paths.py",
+      "source_sha256": "a3bf2ea86eff02ac27e8cd85e61d774657fa8e2629fafcca0d633f992c4cafab"
+    },
+    {
+      "destination": "llama/src/reforge_llama/bo/run_final_test.py",
+      "packaged_sha256": "b674bd79c22b7e1dcf1f7c1c8841e8775fc475e8eab1d9720f549f9fc80a6e7d",
+      "source": "llama/src/bmm_llama/bo/run_final_test.py",
+      "source_sha256": "267a6c2984734c6f082e7097bb1f567e1c4a578fe08347a6947fb8ffbdff207d"
+    },
+    {
+      "destination": "llama/src/reforge_llama/bo/utils/__init__.py",
+      "packaged_sha256": "3379c906a21dced233d5b1548cd7658f47a4ceebbacb75add074c5f35a0d3877",
+      "source": "llama/src/bmm_llama/bo/utils/__init__.py",
+      "source_sha256": "3379c906a21dced233d5b1548cd7658f47a4ceebbacb75add074c5f35a0d3877"
+    },
+    {
+      "destination": "llama/src/reforge_llama/bo/utils/cache_identity.py",
+      "packaged_sha256": "54195cd0f027d8b186af5ea14a4f35a6a33c054042af562eff6e1a9797731705",
+      "source": "llama/src/bmm_llama/bo/utils/cache_identity.py",
+      "source_sha256": "7a9b64bd1594845f09755fb856c78266d02bdf611c98e98c95f7024db5a67271"
+    },
+    {
+      "destination": "llama/src/reforge_llama/bo/utils/state_dict.py",
+      "packaged_sha256": "49450cf4ff55a1ab732dce637c6ec53810fed366bdab4d6d9cc22c17f3ad3348",
+      "source": "llama/src/bmm_llama/bo/utils/state_dict.py",
+      "source_sha256": "7ffaa0e08867e17bfe18ed49cb298a62745a53e0d4a4a8126ed6f6687b89c8a4"
+    },
+    {
+      "destination": "llama/src/reforge_llama/eval/__init__.py",
+      "packaged_sha256": "d0d1cfad120ca294f404e6b9bb7f19e514cd1dece306e26859de1ee769eae589",
+      "source": "llama/src/bmm_llama/eval/__init__.py",
+      "source_sha256": "53f2842c22964356eaed16db6fd084d1ed474fa28fae79417a7df02496dc11b7"
+    },
+    {
+      "destination": "llama/src/reforge_llama/eval/artifacts.py",
+      "packaged_sha256": "d934fc82131f568690f94cc57b0a61c2fd0b4f61eafb99669976e1dbe5e02964",
+      "source": "llama/src/bmm_llama/eval/artifacts.py",
+      "source_sha256": "b5fdd3b399777caa3391eb6db8eef8c99a2fe5937a85fb42260061e9e469a8e4"
+    },
+    {
+      "destination": "llama/src/reforge_llama/eval/lm_eval_cli.py",
+      "packaged_sha256": "904dc63517fd030a716d56140edc124f651dd1f3a52a2cfb95136b030720f513",
+      "source": "llama/src/bmm_llama/eval/lm_eval_cli.py",
+      "source_sha256": "535dab46f96c8d7943fc3afdb876611bc5a471c71aafe75145c3368af53aa8c5"
+    },
+    {
+      "source": "llama/src/bmm_llama/eval/mbpp_ce.py",
+      "destination": "llama/src/reforge_llama/eval/mbpp_ce.py",
+      "source_sha256": "cd5e8e2b886d794e54e0d1e6f63e6a5bd7a14ec62076f7ecd0607737af7a14cb",
+      "packaged_sha256": "46faed824071c8582871eeeae881a474af8416e12934761e2afa9d542cd9b82b"
+    },
+    {
+      "destination": "llama/src/reforge_llama/eval/runner.py",
+      "packaged_sha256": "bdf727d03a70d021c33cd81ebb0d6ae3a4cc25d95075af19d9cae681837ec5e1",
+      "source": "llama/src/bmm_llama/eval/runner.py",
+      "source_sha256": "68d0952c1db36d2c0679a2033b347fda23c0418ce79aa3541959daf6782f4007"
+    },
+    {
+      "destination": "llama/src/reforge_llama/eval/safety_assets.py",
+      "packaged_sha256": "622e8143c2fcae0f226c1b81b7ae22c8a1259f02c02415139603f6a9e2c760ab",
+      "source": "llama/src/bmm_llama/eval/safety_assets.py",
+      "source_sha256": "e00882eac261c0c460b75274506ad7a224b4b460c24d3548136e4366861be2c0"
+    },
+    {
+      "destination": "llama/src/reforge_llama/eval/score_parser.py",
+      "packaged_sha256": "dedd286a2127e29a89dab5cd5e67e31739b3aed936401d23d0aaf84a73018a23",
+      "source": "llama/src/bmm_llama/eval/score_parser.py",
+      "source_sha256": "7d2ab5df1c97b67714545dacfa653326c3bb5ff13d0d35cad3449f43fc9e9362"
+    },
+    {
+      "destination": "llama/src/reforge_llama/eval/shell_runner.py",
+      "packaged_sha256": "a7aeb9ac320971e96e3ad16e42c14949ecab87263a6f9a812248ae850b4a562f",
+      "source": "llama/src/bmm_llama/eval/shell_runner.py",
+      "source_sha256": "cfdaf4e7ba099ce9b09c210203b0552fd7b3820cafbcf72363c3b32586fc5d69"
+    },
+    {
+      "destination": "llama/src/reforge_llama/merging/__init__.py",
+      "packaged_sha256": "cb0402b622ffad1e1b681f94f0e2807f9603ff486040bf2b31f59af9d9e33804",
+      "source": "llama/src/bmm_llama/merging/__init__.py",
+      "source_sha256": "cb0402b622ffad1e1b681f94f0e2807f9603ff486040bf2b31f59af9d9e33804"
+    },
+    {
+      "destination": "llama/src/reforge_llama/merging/main.py",
+      "packaged_sha256": "76ff1bc620549fc00c307b11be19814a2008f961d5f8341eef182445928f7a8a",
+      "source": "llama/src/bmm_llama/merging/main.py",
+      "source_sha256": "2061927f188848b3c4447175adf9b4866a36e2fb33a6d098143cabf4850b6b4e"
+    },
+    {
+      "destination": "llama/src/reforge_llama/merging/merging_methods/ISO_CTS.py",
+      "packaged_sha256": "741eb78bf131f6f2c1fa7fb269361ef8f388d416e25d20b7b4a3629527321bd9",
+      "source": "llama/src/bmm_llama/merging/merging_methods/ISO_CTS.py",
+      "source_sha256": "741eb78bf131f6f2c1fa7fb269361ef8f388d416e25d20b7b4a3629527321bd9"
+    },
+    {
+      "destination": "llama/src/reforge_llama/merging/merging_methods/TIES.py",
+      "packaged_sha256": "2976301ae1cb1754a819d05c06e2f28d3dc618aaca30e51ea1802d64f2d0e7ab",
+      "source": "llama/src/bmm_llama/merging/merging_methods/TIES.py",
+      "source_sha256": "2976301ae1cb1754a819d05c06e2f28d3dc618aaca30e51ea1802d64f2d0e7ab"
+    },
+    {
+      "destination": "llama/src/reforge_llama/merging/merging_methods/TSV.py",
+      "packaged_sha256": "68f57174e8bf5c2129d3cc4a49caafbc1501998d3a565f1a75015105e0e5e51b",
+      "source": "llama/src/bmm_llama/merging/merging_methods/TSV.py",
+      "source_sha256": "68f57174e8bf5c2129d3cc4a49caafbc1501998d3a565f1a75015105e0e5e51b"
+    },
+    {
+      "destination": "llama/src/reforge_llama/merging/merging_methods/WUDI.py",
+      "packaged_sha256": "37ad88ff578951f4ebb54d78f462aceb6dfac402bbe7612c5d5d916f3140a7ba",
+      "source": "llama/src/bmm_llama/merging/merging_methods/WUDI.py",
+      "source_sha256": "37ad88ff578951f4ebb54d78f462aceb6dfac402bbe7612c5d5d916f3140a7ba"
+    },
+    {
+      "destination": "llama/src/reforge_llama/merging/merging_methods/__init__.py",
+      "packaged_sha256": "562d181550c16b00e86060b98a882f3af77fd30f5c262b41d38f72f1a46dc18e",
+      "source": "llama/src/bmm_llama/merging/merging_methods/__init__.py",
+      "source_sha256": "562d181550c16b00e86060b98a882f3af77fd30f5c262b41d38f72f1a46dc18e"
+    },
+    {
+      "destination": "llama/src/reforge_llama/merging/merging_methods/merger.py",
+      "packaged_sha256": "a9a1f2d37a9a7604c0b93bbf8d7e59116f0e5ab33ea5e3af24654c39aaf30993",
+      "source": "llama/src/bmm_llama/merging/merging_methods/merger.py",
+      "source_sha256": "c0dc7f2dc26276404e8dc6dfa94011c2ed4124f181aef274d5633e3e8bcaf1f5"
+    },
+    {
+      "destination": "llama/src/reforge_llama/merging/merging_methods/regmean.py",
+      "packaged_sha256": "137ac831191815185ba51620799038d05048ecee3c10308018557270d0b135f3",
+      "source": "llama/src/bmm_llama/merging/merging_methods/regmean.py",
+      "source_sha256": "137ac831191815185ba51620799038d05048ecee3c10308018557270d0b135f3"
+    },
+    {
+      "destination": "llama/src/reforge_llama/merging/merging_methods/regmean_utils.py",
+      "packaged_sha256": "011ebb7769d20e42bc9015db35699830324ce9618747ac6ac53ffc550ccaa076",
+      "source": "llama/src/bmm_llama/merging/merging_methods/regmean_utils.py",
+      "source_sha256": "011ebb7769d20e42bc9015db35699830324ce9618747ac6ac53ffc550ccaa076"
+    },
+    {
+      "destination": "llama/src/reforge_llama/merging/merging_methods/task_arithmetic.py",
+      "packaged_sha256": "439eda71317743f37ccf792b71abf5369028c448b9fd94179e612e52a8c1a515",
+      "source": "llama/src/bmm_llama/merging/merging_methods/task_arithmetic.py",
+      "source_sha256": "a57dccd45ec58efc7a0ad6cad75310e1eed83a1723f5478b23e08134d18afa1d"
+    },
+    {
+      "destination": "llama/src/reforge_llama/merging/merging_methods/ties_merging_utils.py",
+      "packaged_sha256": "3bb874b8c9002f3ece70d5aa6924bd30aa6578d868c4558c4f5e8134b94dc3a2",
+      "source": "llama/src/bmm_llama/merging/merging_methods/ties_merging_utils.py",
+      "source_sha256": "3bb874b8c9002f3ece70d5aa6924bd30aa6578d868c4558c4f5e8134b94dc3a2"
+    },
+    {
+      "destination": "llama/src/reforge_llama/merging/merging_methods/utils.py",
+      "packaged_sha256": "7166afb2e162d3fef2b11409aa4805332f11d7c495ba073834d80d22a22aeadb",
+      "source": "llama/src/bmm_llama/merging/merging_methods/utils.py",
+      "source_sha256": "7166afb2e162d3fef2b11409aa4805332f11d7c495ba073834d80d22a22aeadb"
+    },
+    {
+      "destination": "llama/src/reforge_llama/merging/prepare_args.py",
+      "packaged_sha256": "6880fbccdfe3f227585424d4812c51061a98cb003bb9c1ea12dfcd8e98460682",
+      "source": "llama/src/bmm_llama/merging/prepare_args.py",
+      "source_sha256": "2a2fef0a0c4cda1db30cab1a8c1f9536ad00d63a34d4ba1e6440bbfed7372c19"
+    },
+    {
+      "destination": "llama/src/reforge_llama/merging/taskloader.py",
+      "packaged_sha256": "9575defb4862ce535ac0b29f20bd2b5f779a68207912d30847238da62409fc90",
+      "source": "llama/src/bmm_llama/merging/taskloader.py",
+      "source_sha256": "86966855bb640f342a536fcf559be408869164651b004628d4ca24a2e6b73bd2"
+    },
+    {
+      "destination": "llama/src/reforge_llama/setup/__init__.py",
+      "packaged_sha256": "6455f2deb9fed1dbfb7c4e1156b70a470d37cdd730063b86b16a2c2e572af8e7",
+      "source": "llama/src/bmm_llama/setup/__init__.py",
+      "source_sha256": "56094749b958cca2d30567580e20e1aed7754243f8333213e1b0dd879723c941"
+    },
+    {
+      "destination": "llama/src/reforge_llama/setup/check_hf_access.py",
+      "packaged_sha256": "d62e7061912db6b60f8f893f5492b3220b33d800df1ecc68924e2ed0371708f8",
+      "source": "llama/src/bmm_llama/setup/check_hf_access.py",
+      "source_sha256": "0628833ff3c067ab08bfb0b87860070a3e3198580d8b0d4b7d477152a5a93b23"
+    },
+    {
+      "destination": "llama/src/reforge_llama/setup/common.py",
+      "packaged_sha256": "559cce1c2e9d17d539f0d8d860d86722a7f402209199d23f83c282ce257bed60",
+      "source": "llama/src/bmm_llama/setup/common.py",
+      "source_sha256": "d1529475bfb1dce9e308755f424faef602b3dbb524b903c5357826520798bab1"
+    },
+    {
+      "destination": "llama/src/reforge_llama/setup/download_assets.py",
+      "packaged_sha256": "7243dfcc8577f46faa7fff866bb7e41e3bd9b06b5db8d70b93f27ea8c128020f",
+      "source": "llama/src/bmm_llama/setup/download_assets.py",
+      "source_sha256": "e2cbf9668807f08fa6d47fccf96a601b44898870d23753a706ae1886809117d0"
+    },
+    {
+      "destination": "llama/src/reforge_llama/setup/prepare_assisted_grams.py",
+      "packaged_sha256": "fc8200f7f5b6a4e1f7bee9abe2e53c485186b2e6030f827bd80da323de1ffdc8",
+      "source": "llama/src/bmm_llama/setup/prepare_assisted_grams.py",
+      "source_sha256": "1967cbf5c4228c6b9d89373e632994ddc387f49f1c76f7c645edd534b3ab3f89"
+    },
+    {
+      "destination": "llama/src/reforge_llama/setup/verify_assets.py",
+      "packaged_sha256": "df8ff907781305aa576ffd4afe3e48c0bceed2ac4bdc7c8311ca0ae62f407575",
+      "source": "llama/src/bmm_llama/setup/verify_assets.py",
+      "source_sha256": "3f05f49e54775ec133f1150ced7bcca3e68466ee5b33c4f4b878743a1932ddb0"
+    },
+    {
+      "destination": "llama/src/reforge_llama/setup/verify_data.py",
+      "packaged_sha256": "e74f71ffe5804f0386424e4aa4a657a11908d92e8e38c292c59a1687e0cc5356",
+      "source": "llama/src/bmm_llama/setup/verify_data.py",
+      "source_sha256": "b8b4a854f68842331df5adcd393cc94a5b40de70040232133b74b91adc9d9881"
+    },
+    {
+      "destination": "llama/third_party/licenses/bigcode-evaluation-harness.LICENSE",
+      "packaged_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+      "source": "llama/third_party/licenses/bigcode-evaluation-harness.LICENSE",
+      "source_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    },
+    {
+      "destination": "llama/third_party/licenses/lm-evaluation-harness.LICENSE.md",
+      "packaged_sha256": "a806e42547620dffbc2ec0333322c8b3523b4af11e059be14ef81aa5b1ae021f",
+      "source": "llama/third_party/licenses/lm-evaluation-harness.LICENSE.md",
+      "source_sha256": "a806e42547620dffbc2ec0333322c8b3523b4af11e059be14ef81aa5b1ae021f"
+    },
+    {
+      "destination": "llama/third_party/licenses/safety-eval-fork.LICENSE.md",
+      "packaged_sha256": "c62c4d153c94e3a45887fde0ac962eff39c56670c3a3ebc9af26a53115a368e7",
+      "source": "llama/third_party/licenses/safety-eval-fork.LICENSE.md",
+      "source_sha256": "c62c4d153c94e3a45887fde0ac962eff39c56670c3a3ebc9af26a53115a368e7"
+    },
+    {
+      "destination": "tests/test_corrections.py",
+      "packaged_sha256": "95ab33766fe6882eb06ce0c2c7a4014e016135a9a69d704cd44f7632af5a3811",
+      "source": "tests/test_corrections.py",
+      "source_sha256": "c47a1fc6acc5f82fc2780d77baffeda1d4718576ef35d4838d40e4be6b535f1f"
+    },
+    {
+      "destination": "tests/test_llama_watchdog.py",
+      "packaged_sha256": "0529b11c8cfec2caea420fb76b365ca9ce1cd5ec946119e8c9571365a69926d7",
+      "source": "tests/test_llama_watchdog.py",
+      "source_sha256": "8de5684817e194dd1e6b0be98fe2bd37ad1514d0f7bb73cab78b58005a54faa7"
+    },
+    {
+      "destination": "tests/test_sampler_duplicates.py",
+      "packaged_sha256": "a5ac2c3471351cfd0c5127ceeba53a2a95e329ae1f995b19c3b262d8bd002ec5",
+      "source": "tests/test_sampler_duplicates.py",
+      "source_sha256": "a96cc54c40fc0a642d24d50896dd042077d8929cca696e3d19290023aee19b21"
+    },
+    {
+      "destination": "tests/test_table_matrix.py",
+      "packaged_sha256": "3c0997928d55fcd1ab31156d894ece79f9cc58c04be4f86d39e54f78bdcfa2bd",
+      "source": "release-specific implementation"
+    },
+    {
+      "destination": "tests/test_validation_protocol.py",
+      "packaged_sha256": "951fb6398e076a4e4df6c90b20d595b40ba01c7a2af7bb70214da257d50f975b"
+    },
+    {
+      "destination": "tests/test_vit_trial_model_pool.py",
+      "packaged_sha256": "1cc53582df1b15a1a650fc32773578a022c953a4435fe2d24be0616b80d85edb",
+      "source": "tests/test_vit_trial_model_pool.py",
+      "source_sha256": "1cc53582df1b15a1a650fc32773578a022c953a4435fe2d24be0616b80d85edb"
+    },
+    {
+      "destination": "verify_package.py",
+      "packaged_sha256": "138c390ca5deeffff75e608a4317af8dfbe6026b4a6c846712e3fd59ae126d01",
+      "source": "release-specific implementation"
+    },
+    {
+      "destination": "vit/config/config.yaml",
+      "packaged_sha256": "0e47d6301285ec96a5cba60c7e7aebf2da63364987ddc125975bdd2331adabd5",
+      "source": "vit/config/config.yaml",
+      "source_sha256": "79574f19531500875bc27fdca0ef2a1cdb724c652d88d75493778148c1e15915"
+    },
+    {
+      "destination": "vit/config/method/iso_c.yaml",
+      "packaged_sha256": "872163bf3f14a24547640ee289865e77fbafd618d5ecc51758cef90e528b12b3",
+      "source": "vit/config/method/iso_c.yaml",
+      "source_sha256": "872163bf3f14a24547640ee289865e77fbafd618d5ecc51758cef90e528b12b3"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/14tasks/assisted_iso_cts.yaml",
+      "packaged_sha256": "60ebe25f50681084aae72745a8c6907214d03dbb769400f15b2bc125db943d96",
+      "source": "vit/configs/vit_b_32/14tasks/assisted_iso_cts.yaml",
+      "source_sha256": "5ddfdb8300f0640ab516e892aa4433606f7ce276b2a7b95ccf3cbc4e9268f6f4"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/14tasks/assisted_pretrained.yaml",
+      "packaged_sha256": "d1d3fffeae721479cae8ac4077bcd4028aaa6969918ff541436c84fc9e9d1651",
+      "source": "vit/configs/vit_b_32/14tasks/assisted_pretrained.yaml",
+      "source_sha256": "c5565695dfaa5f1bbacab65dbb1746e0522841f2bfb298300e59234dc9dd118d"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/14tasks/assisted_regmean.yaml",
+      "packaged_sha256": "f999a39ef94a071d62fc4a236e241084a6e0bd0ad34211b9a5cc7a8570e1c195",
+      "source": "vit/configs/vit_b_32/14tasks/assisted_regmean.yaml",
+      "source_sha256": "6127020bd7d8ba759d4c5c048ea26a4a5e1e674c75ad5c60ef95380674f8b27c"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/14tasks/assisted_ta.yaml",
+      "packaged_sha256": "be8bc937f2ea826c1f443ed667fd900bc7753f51e7422c68bf47d1aa1220a3bd",
+      "source": "vit/configs/vit_b_32/14tasks/assisted_ta.yaml",
+      "source_sha256": "0d0333ac08210e5e5629fe990104d5d81c93ad38d48a6a7d26e06c5c6c46a199"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/14tasks/assisted_ties.yaml",
+      "packaged_sha256": "5b6a670ce869de165e5cde2917dd9f8879301c4718153faa2ffd188eeab4a27a",
+      "source": "vit/configs/vit_b_32/14tasks/assisted_ties.yaml",
+      "source_sha256": "590d53a8422c6aeb94008fe0cf9a4284dcdfc2f1a8c38439c7eca2d941fff1f8"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/14tasks/assisted_tsv.yaml",
+      "packaged_sha256": "7553e5f603eaa0d49281025a3b3da45bac4077492beca6d5afd10ef8da54654f",
+      "source": "vit/configs/vit_b_32/14tasks/assisted_tsv.yaml",
+      "source_sha256": "404e29d2028566e24ec179b46273185d78bceee6d62246bd67aa36fa008eafed"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/14tasks/assisted_wudi.yaml",
+      "packaged_sha256": "032647a0b0f12d3bcfde3531e2ae127f82f7965b906d0bf05288ae83f7bcd71b",
+      "source": "vit/configs/vit_b_32/14tasks/assisted_wudi.yaml",
+      "source_sha256": "de9ee35293ee18f8cd5dc22e5de35cf6def72b62450ed783f84cf9cf93b62641"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/14tasks/free_iso_cts.yaml",
+      "packaged_sha256": "7d181739a3dd2259c607888dbde3c9643d1043a095dba0c5592558a259eeff33",
+      "source": "vit/configs/vit_b_32/14tasks/free_iso_cts.yaml",
+      "source_sha256": "17b3f3c0510236e3bd096ebeb4d5aa0ccd0fc8cf06ed07b9ec94797d57c249cb"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/14tasks/free_pretrained.yaml",
+      "packaged_sha256": "f637f916dc07d89fd5e3b61bdbe5f9e7c6b6fc543e1248cf88a0cdcb98cc77f1",
+      "source": "vit/configs/vit_b_32/14tasks/free_pretrained.yaml",
+      "source_sha256": "243ce2bf5fe0a38f2181101999a2988850fa3a2c1c3b6edb3994885d9d8e042d"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/14tasks/free_regmean.yaml",
+      "packaged_sha256": "c9260787f7b93178f1837d22fbe382b98d2a3445081df79101599a621c13b8bb",
+      "source": "vit/configs/vit_b_32/14tasks/free_regmean.yaml",
+      "source_sha256": "836bba6fbb5a1409565c84b733864bd637175b2c0c49928670be605b88042a24"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/14tasks/free_ta.yaml",
+      "packaged_sha256": "fff9328461ed59ea61c2a5cf8c07754fca72232c7a5ecb78b770b7072b294f12",
+      "source": "vit/configs/vit_b_32/14tasks/free_ta.yaml",
+      "source_sha256": "fa415079a3feb242211c4f43a40beeeef7c2403b7c038b9ed3a97d24318e4f9a"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/14tasks/free_ties.yaml",
+      "packaged_sha256": "f19e4dc3c36ef0fb01fd207f9c7102453caabe3a53445b87b6b9e3eb802e1cd8",
+      "source": "vit/configs/vit_b_32/14tasks/free_ties.yaml",
+      "source_sha256": "6945e5d9cfdc068089cf7e9eee8594908d918b9892d67fc2fa551a0f40e6db49"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/14tasks/free_tsv.yaml",
+      "packaged_sha256": "58a29c6aa059bb01e2850d75e8000dec2b815cc2463bce612c2e03169bca0718",
+      "source": "vit/configs/vit_b_32/14tasks/free_tsv.yaml",
+      "source_sha256": "54d1f4a78c241c94dd6c1f6f2b411199aadedcd8ad6efa4b3846f53b220d714a"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/14tasks/free_wudi.yaml",
+      "packaged_sha256": "2c4f1fd30a0097fab6ec4992401d9c65d5d203f2f9b8a1ce25c05506c1cfca12",
+      "source": "vit/configs/vit_b_32/14tasks/free_wudi.yaml",
+      "source_sha256": "821ca61694f43970b9ad3e4f5f476179ef098c0d4ccffd580a23baefd0f7801f"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/20tasks/assisted_iso_cts.yaml",
+      "packaged_sha256": "409bf81de44a3f9921a3e246b4c3f42e8c1ef2c99402a391ce05358c941e2ac1",
+      "source": "vit/configs/vit_b_32/20tasks/assisted_iso_cts.yaml",
+      "source_sha256": "13f4f28bdbf382357a1d4ef710c6615218cd299b70891ad27d4ffed5c654e6af"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/20tasks/assisted_pretrained.yaml",
+      "packaged_sha256": "f9f39d03ba66ed071e56ccdbd1b07c57cf3c8c9b0909915d6f94b569007ea42e",
+      "source": "vit/configs/vit_b_32/20tasks/assisted_pretrained.yaml",
+      "source_sha256": "76dd2b615b25ba51a5856527e62cd479cda74d3bbcfa12f6746131d84e71f9b7"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/20tasks/assisted_regmean.yaml",
+      "packaged_sha256": "deba5021c9e6100a31ec88b9cb9d0f6203f9bb48d74b9185f63d4c41103962e8",
+      "source": "vit/configs/vit_b_32/20tasks/assisted_regmean.yaml",
+      "source_sha256": "ce516717488baa78e1bd475dbec90be8fb0fdd794bf62d5b7edc8a76bbdf1693"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/20tasks/assisted_ta.yaml",
+      "packaged_sha256": "c991ac1af9c686d73b7c9a33f8caeb88cac8849a2111719a796aac19400039ef",
+      "source": "vit/configs/vit_b_32/20tasks/assisted_ta.yaml",
+      "source_sha256": "0d7b36937b0ad6392ab0c12de1a36c89f2c868bce3c219dac7991921132ba201"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/20tasks/assisted_ties.yaml",
+      "packaged_sha256": "40ddf5402649a655ff7e336b1b34bdd9914dd299aaef1f40be8dd84b8f863c8f",
+      "source": "vit/configs/vit_b_32/20tasks/assisted_ties.yaml",
+      "source_sha256": "be0538f1f53288f9f6a08d469c3fba9cfbee23985ece60332f9e7799f6496d8b"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/20tasks/assisted_tsv.yaml",
+      "packaged_sha256": "12a79cb4fc57400d8184a0b7c83d236803ca0e99e66e23c2d3de33de40a0bcd0",
+      "source": "vit/configs/vit_b_32/20tasks/assisted_tsv.yaml",
+      "source_sha256": "970794a124556a0f71dc033f1cfdf1065843dc1c9376db2bd8dd2276b91a49f7"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/20tasks/assisted_wudi.yaml",
+      "packaged_sha256": "e11e1fb54ffc5cd87f976ac4e9ca468fc7bfa5765b7a688ff33c91855c144142",
+      "source": "vit/configs/vit_b_32/20tasks/assisted_wudi.yaml",
+      "source_sha256": "93fd2860ddfa9282703b03d6a803f6176d08236e378a06867438cbefc51cfc14"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/20tasks/free_iso_cts.yaml",
+      "packaged_sha256": "01a6368ed20c06c413574cd080498b0de53a0e365233bfe882c96b045da29d94",
+      "source": "vit/configs/vit_b_32/20tasks/free_iso_cts.yaml",
+      "source_sha256": "590c2336f5d70ea0511481a13a21ffb5c4c1254e0c84c60aaf6a8a722c0e26f6"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/20tasks/free_pretrained.yaml",
+      "packaged_sha256": "6d5ec66828b7f3a8434b1482e5783eb7a130be1a9a71cfe84070dbf702f3e2e8",
+      "source": "vit/configs/vit_b_32/20tasks/free_pretrained.yaml",
+      "source_sha256": "0fad63b11ca9291d2aa27c45dd11e2322b5468d41566ef122aaaec62ad50ac63"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/20tasks/free_regmean.yaml",
+      "packaged_sha256": "d9d0f6c3de8d469b9311a159ae1187e2d86666261bb6e7050bb51ee0f3dd3272",
+      "source": "vit/configs/vit_b_32/20tasks/free_regmean.yaml",
+      "source_sha256": "e2fde55bc8cd80460d4d618e5ed6d4620f525c0b8f4d890bfa00331c7a32723f"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/20tasks/free_ta.yaml",
+      "packaged_sha256": "0e8b7cf5c3c352b1950435b479b7a84777d981c140228e9090ef11f015afa293",
+      "source": "vit/configs/vit_b_32/20tasks/free_ta.yaml",
+      "source_sha256": "d75c2c6be0c59416c3e453f2e41afcac0491603e0495c766ca5f4ba4b4febfa9"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/20tasks/free_ties.yaml",
+      "packaged_sha256": "3faed30424ebeeff968c23a45e35471afcd099b29bdb4a6d07e264771c9a0f15",
+      "source": "vit/configs/vit_b_32/20tasks/free_ties.yaml",
+      "source_sha256": "603bc31ecf1ea24cbc45fc2ab641474d74037b652ad4b0f05625438f1d859255"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/20tasks/free_tsv.yaml",
+      "packaged_sha256": "b49fac4aa757a44aa31d761e615ebd5c5ec39c3810893a68c2f3d234701bf515",
+      "source": "vit/configs/vit_b_32/20tasks/free_tsv.yaml",
+      "source_sha256": "25d47e22ccfc59f7fc625d588f7be9bb0fd73761aade10aeeff9967e47243df9"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/20tasks/free_wudi.yaml",
+      "packaged_sha256": "f162d2fa91ce5b2ea1888cef20db8eddc7626a8763e8e7913e5f60f8ad7db6d9",
+      "source": "vit/configs/vit_b_32/20tasks/free_wudi.yaml",
+      "source_sha256": "6ccf36fe447ca448fdd27b7744c06e17485121796ea4d3156dcd986a13f06fa7"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/8tasks/assets_manifest_ta_anchor.json",
+      "packaged_sha256": "bfdeaf969b33443535571487634c774b30a31c1664346fe01078ee1eb140cea5",
+      "source": "vit/configs/vit_b_32/8tasks/assets_manifest_ta_anchor.json",
+      "source_sha256": "bfdeaf969b33443535571487634c774b30a31c1664346fe01078ee1eb140cea5"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/8tasks/assets_manifest_ta_anchor_zeroshot.json",
+      "packaged_sha256": "eaf4abf72510b65e50cb01e796b5aed39f6f4adc8d43faffd5828e222bb2235e",
+      "source": "vit/configs/vit_b_32/8tasks/assets_manifest_ta_anchor_zeroshot.json",
+      "source_sha256": "eaf4abf72510b65e50cb01e796b5aed39f6f4adc8d43faffd5828e222bb2235e"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/8tasks/assisted_iso_cts.yaml",
+      "packaged_sha256": "bace240f9abbd8163bcdb17f56059f2326fbd5b69217508ca755ddf9e8fc6d61",
+      "source": "vit/configs/vit_b_32/8tasks/assisted_iso_cts.yaml",
+      "source_sha256": "dc04cd9d1e0d5428b2d87e1c90a91fccada9ea9f68ffd733a3d1a12db5eaca4a"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/8tasks/assisted_pretrained.yaml",
+      "packaged_sha256": "94e4cc240e4a7763d8a10a65effebd986120d98f59c5994e3d08970436c431f0",
+      "source": "vit/configs/vit_b_32/8tasks/assisted_pretrained.yaml",
+      "source_sha256": "5f6ddff7ff44785bb41659755896d65d287d5f41e12a0cf4aca9396eba065f4f"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/8tasks/assisted_regmean.yaml",
+      "packaged_sha256": "00e9252efd8a345c5c6ea4337e1203df8c1abaf71016c1093c5f1cfe3ef0d948",
+      "source": "vit/configs/vit_b_32/8tasks/assisted_regmean.yaml",
+      "source_sha256": "f272ecf3e056548fbb47b827a0a1d292dc396a747ef9071978c4b5b40964dfaa"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/8tasks/assisted_ta.yaml",
+      "packaged_sha256": "6c4bec92058e2351d8f8a9783561dab7de4a065eac28d7f0637682c2ee5d4404",
+      "source": "vit/configs/vit_b_32/8tasks/assisted_ta.yaml",
+      "source_sha256": "d087f08d5a8a4424a88a053bd4086945d1c4d0ebb62d3fe2f453e32f930a6020"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/8tasks/assisted_ties.yaml",
+      "packaged_sha256": "7b3d78cf6d0c5a5d77526651f1ffe4fcc326c07015147b429df3d3d2d78b0987",
+      "source": "vit/configs/vit_b_32/8tasks/assisted_ties.yaml",
+      "source_sha256": "11d5e580528ccca0603adf65265634aa0614caeb37ebd4477b60574ba1b8afe0"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/8tasks/assisted_tsv.yaml",
+      "packaged_sha256": "e160042fabf67bb9a2cb7443cbce0a5cc45466481529f5ec2f33dc5fd2f66b93",
+      "source": "vit/configs/vit_b_32/8tasks/assisted_tsv.yaml",
+      "source_sha256": "45bb076fa62324be010124af4c8cc5a2d79c32b1ebea74609f9849c46df1a9bb"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/8tasks/assisted_wudi.yaml",
+      "packaged_sha256": "204e4a85294016fb43064971e057ceb4d5a777587ca33ab2f978741e916a4dd9",
+      "source": "vit/configs/vit_b_32/8tasks/assisted_wudi.yaml",
+      "source_sha256": "1e187cddb5b8872fa6cfc7d8d9f43e163c7c06369505bd9f33d33fa3f317e6ca"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/8tasks/dataset_specs/README.md",
+      "packaged_sha256": "1e9163c2d277f7f0bd7c6b58efd960875cca925ff3a5d3b71f38970fbdc1b23f",
+      "source": "vit/configs/vit_b_32/8tasks/dataset_specs/README.md",
+      "source_sha256": "2e34dd7994b802ee711a4dec15fcc1f1613207d70b4fbab03ba490691a16342e"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/8tasks/dataset_specs/data_sources.json",
+      "packaged_sha256": "c7c685f672996eaa360508e04eb0ea8449a4dfa1396553d791d4d5fa53b768bb",
+      "source": "vit/configs/vit_b_32/8tasks/dataset_specs/data_sources.json",
+      "source_sha256": "c7c685f672996eaa360508e04eb0ea8449a4dfa1396553d791d4d5fa53b768bb"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/8tasks/dataset_specs/dataset_specs_manifest.json",
+      "packaged_sha256": "d9f01812c7fb9376672f2ffcf4b681bb8e06ea41014b66ad60ecbb875965feab",
+      "source": "vit/configs/vit_b_32/8tasks/dataset_specs/dataset_specs_manifest.json",
+      "source_sha256": "2402e8800502eaf2464941dd741ef67f14acd2ca6e97478c383a001c5b570321"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/8tasks/dataset_specs/eurosat_split.csv",
+      "packaged_sha256": "aa3c3c2450350c561deae675f82f919fc171e937c8cdc2cf6779d42a95590b39",
+      "source": "vit/configs/vit_b_32/8tasks/dataset_specs/eurosat_split.csv",
+      "source_sha256": "7031f062edb83a18c816e387632988d97a1b95eaedcf65abc9524dcc693813ad"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/8tasks/free_iso_cts.yaml",
+      "packaged_sha256": "944587bf16b47b77cadf9acea25e25f14fd8070026c9a82a0e8d64d6bb39ecbd",
+      "source": "vit/configs/vit_b_32/8tasks/free_iso_cts.yaml",
+      "source_sha256": "817931511a1b7529ccd881b1946bf8b3e7ef5ad8b508b55f2b61751fdc56a48b"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/8tasks/free_pretrained.yaml",
+      "packaged_sha256": "10240623abf29549648cf351fbf6478adee0b535e4d969a627f766c4ca2d7a2d",
+      "source": "vit/configs/vit_b_32/8tasks/free_pretrained.yaml",
+      "source_sha256": "1d2c5a5a622fa521c72732817611b016f67d088fc3445fb8bba5be825dba02c1"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/8tasks/free_regmean.yaml",
+      "packaged_sha256": "778956b3ea1ac2309bfbe47754d834d4ea4a45f4f97e550aabd119dec5811265",
+      "source": "vit/configs/vit_b_32/8tasks/free_regmean.yaml",
+      "source_sha256": "85b8222e17314172f99707c24ddcd1e5cce298b982362b60f08daff0cf0b8296"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/8tasks/free_ta.yaml",
+      "packaged_sha256": "5f77a3459f4ef8cc9e5aa528c5c2eb2101d418920bebe488514999e5e7e77bf8",
+      "source": "vit/configs/vit_b_32/8tasks/free_ta.yaml",
+      "source_sha256": "e3adceb0def0c80e9b4bbce03a81f243b8b46abee1c24c2e4feb4f9df13d6027"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/8tasks/free_ties.yaml",
+      "packaged_sha256": "0fe8c3983f9de949b0d8d9b9322969e6510e52144e48a23bb95fb304891543fd",
+      "source": "vit/configs/vit_b_32/8tasks/free_ties.yaml",
+      "source_sha256": "b914058d02f2c912d131c09e2358399682d4306872aad21816674e5353aa7a26"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/8tasks/free_tsv.yaml",
+      "packaged_sha256": "6ebfba3ff07a49b79a0c49f64321100e332babc73c403eb11b81090c9c783f14",
+      "source": "vit/configs/vit_b_32/8tasks/free_tsv.yaml",
+      "source_sha256": "926240f913a6816cf442ef6203597cffdd8efeb19a98076b664ab441952c3aa1"
+    },
+    {
+      "destination": "vit/configs/vit_b_32/8tasks/free_wudi.yaml",
+      "packaged_sha256": "2339f71f8938a544736e7ccfa88b187ea539a96176a7eb6727d874987f32344b",
+      "source": "vit/configs/vit_b_32/8tasks/free_wudi.yaml",
+      "source_sha256": "c6215889a980acad920c095bb048a9c83b99b51056fc093d4031097f3b0456d5"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/14tasks/assisted_iso_cts.yaml",
+      "packaged_sha256": "4c144809a8c93264b52453500a23a5708d245820095b5d5071dedebe178f1dc0",
+      "source": "vit/configs/vit_l_14/14tasks/assisted_iso_cts.yaml",
+      "source_sha256": "3b890320ec319427d5a16ffa61bf893be0498afbd427ba72478dbbd286129d61"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/14tasks/assisted_pretrained.yaml",
+      "packaged_sha256": "746e050b9dbcff4386e7088ae3fc5a93044d4aeebb5deb937debacc76c0dbf1d",
+      "source": "vit/configs/vit_l_14/14tasks/assisted_pretrained.yaml",
+      "source_sha256": "0d39b9336fb9af035840c827930fa9f7b09650abf4e1798306cb08d4c1a22caf"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/14tasks/assisted_regmean.yaml",
+      "packaged_sha256": "78a3a9de7ee49c9571bdeaa4309d40fedfe6b6f5332b12d720a583cc5387ae6c",
+      "source": "vit/configs/vit_l_14/14tasks/assisted_regmean.yaml",
+      "source_sha256": "55df25857e35e03ca73d414ed4baedfad3b827546a1f7502abac6b0bf959abed"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/14tasks/assisted_ta.yaml",
+      "packaged_sha256": "e579de02cb12429827039fc2bf77e4cd47742090cc017cfd706835a13515a4f1",
+      "source": "vit/configs/vit_l_14/14tasks/assisted_ta.yaml",
+      "source_sha256": "e6eda17983b71f5376aa6ab3c5b7d3725ef3804286284e5e7f42c90d1ab90588"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/14tasks/assisted_ties.yaml",
+      "packaged_sha256": "0ce29d20d10f9b01794b66efd89707b7556cd2a23447b9a0454dc720f2b11119",
+      "source": "vit/configs/vit_l_14/14tasks/assisted_ties.yaml",
+      "source_sha256": "d236c2417960f1dbb3b970d97626f89a873bb2f699e06afeaa643b5b07ebda54"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/14tasks/assisted_tsv.yaml",
+      "packaged_sha256": "2c6b63470f062d1909cd4df4a20b7c71210555a2a05e14c804c19d0a8943a924",
+      "source": "vit/configs/vit_l_14/14tasks/assisted_tsv.yaml",
+      "source_sha256": "7e45ef1e74b35cbeab1aedaa2ad1608ea0d8533c80d3ade8ed232d1f5495f119"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/14tasks/assisted_wudi.yaml",
+      "packaged_sha256": "935f369ef0e7131ae5affa4f60effbc199659d1e6c7c7be30f93ceead3a1b945",
+      "source": "vit/configs/vit_l_14/14tasks/assisted_wudi.yaml",
+      "source_sha256": "1060343469f99e3bc35f0c4267c06c5a7e71c1b03dd1a2dbd551b1003d2887d7"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/14tasks/free_iso_cts.yaml",
+      "packaged_sha256": "b55cf4d7c3dadbf184c3a65a22da47e851fe8667556ba67b5309429ee5e46683",
+      "source": "vit/configs/vit_l_14/14tasks/free_iso_cts.yaml",
+      "source_sha256": "cb6777faf52116e99bbd94ce314b146e88229a55a048877268a57b9e9c4ab79a"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/14tasks/free_pretrained.yaml",
+      "packaged_sha256": "5d6c1c1e26619045275f6f7efa17bb8eb4d39320af4b572f8132950ff60a109a",
+      "source": "vit/configs/vit_l_14/14tasks/free_pretrained.yaml",
+      "source_sha256": "dc34a320b803f0555bd100c386bf92731e701f0833d4b5d8bede47fba7c6a694"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/14tasks/free_regmean.yaml",
+      "packaged_sha256": "7d026699e78255338bc523c59db507b5694de79918b05999085757e6dc5aabf1",
+      "source": "vit/configs/vit_l_14/14tasks/free_regmean.yaml",
+      "source_sha256": "c93333dbfa364faf288b757651e84e3fccdfe9b92b12de54fe9a4472c7698a73"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/14tasks/free_ta.yaml",
+      "packaged_sha256": "67e34427cb73564ed20e5881860f131239392faf1534857a837e87ec91d9f3f1",
+      "source": "vit/configs/vit_l_14/14tasks/free_ta.yaml",
+      "source_sha256": "c52afc628882d2f32d4af2f3e15b36ac0219d1aebaf82bfa1a95ac5ceab29c28"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/14tasks/free_ties.yaml",
+      "packaged_sha256": "0daf5be849fefdbf5b99f586bb19b2733e53802f2ed6b177cd1b991441bce6d8",
+      "source": "vit/configs/vit_l_14/14tasks/free_ties.yaml",
+      "source_sha256": "d42e8f8ee133dd41315ed9c01266e389a16c0598651f23765cadf5cfdd091092"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/14tasks/free_tsv.yaml",
+      "packaged_sha256": "9b892812d1bf82123cb923cff014de6a7439e3b9f1820db5a155aaf5e176aac3",
+      "source": "vit/configs/vit_l_14/14tasks/free_tsv.yaml",
+      "source_sha256": "d0972b8edb82fe76da240f7e832c7edbb62dc17b083d1f2fc34c38acfc78fa73"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/14tasks/free_wudi.yaml",
+      "packaged_sha256": "2f97483e9d4f6f85a41238df387e3d362f749f711e92022efb5deae60ea39fb2",
+      "source": "vit/configs/vit_l_14/14tasks/free_wudi.yaml",
+      "source_sha256": "b34d09e912901f57b73a2ce2d6f156fa0725ee0f242a3f4947fcf767635b17e0"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/20tasks/assisted_iso_cts.yaml",
+      "packaged_sha256": "22800bf3c0f9baf8c0877bae65a20ae29d120faa36e2023b17bf041707003d2c",
+      "source": "vit/configs/vit_l_14/20tasks/assisted_iso_cts.yaml",
+      "source_sha256": "9a9c3156e50297f951a43fc49005c0a8aca1b8e2bb62770b2b91f8e93f02a68a"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/20tasks/assisted_pretrained.yaml",
+      "packaged_sha256": "b130557a9cbb572b04495a059c2ed7ba2ebff387cffba5605415f00da8f974bd",
+      "source": "vit/configs/vit_l_14/20tasks/assisted_pretrained.yaml",
+      "source_sha256": "b17526e29e9d0d8b89f2de9930c96be13a8332a265836b22233bae247a4603c0"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/20tasks/assisted_regmean.yaml",
+      "packaged_sha256": "b2f3e87d785ceca9ff7a808cb6bdb7185c067b2c97ab07f1d9a7d88c505b8a3a",
+      "source": "vit/configs/vit_l_14/20tasks/assisted_regmean.yaml",
+      "source_sha256": "b8854b4a9ba7d50657129fd9b7d5c8a7cd0f9b5ec34a8ecc587b2f58c035066b"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/20tasks/assisted_ta.yaml",
+      "packaged_sha256": "dd87e500a92ef5e848fae543e28f4aaee3494e5b6c35cda4dc9325a8323f4d1f",
+      "source": "vit/configs/vit_l_14/20tasks/assisted_ta.yaml",
+      "source_sha256": "59baec477362a2aa03d1098dd27b088106b7042ced3f12d5468b41d32e038553"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/20tasks/assisted_ties.yaml",
+      "packaged_sha256": "9fd342459f9b8e161d6f38bf5937fa9f7922ec46b0cff304a2b037373deb9fdc",
+      "source": "vit/configs/vit_l_14/20tasks/assisted_ties.yaml",
+      "source_sha256": "c1bb1c8b071a05cf564808b042fe0cfc3950c576afb5fbe3d97f22064356c1e7"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/20tasks/assisted_tsv.yaml",
+      "packaged_sha256": "6f6fed2c1182e12f61923855a4875a596fd1ed4e30e1c08b42cdfe90e3bd1ec7",
+      "source": "vit/configs/vit_l_14/20tasks/assisted_tsv.yaml",
+      "source_sha256": "b65981570010a763041346ddcf859eb9a02858e1a12e1673724b1efea8e36634"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/20tasks/assisted_wudi.yaml",
+      "packaged_sha256": "af5b5495f2394c34c350c751f1220c86e4a77fd3457a5436aada1033e6a32660",
+      "source": "vit/configs/vit_l_14/20tasks/assisted_wudi.yaml",
+      "source_sha256": "a5b7f9c92ee87dc442c15d12a0af4fef3fbbbb122138e8368e3e4218e30965bc"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/20tasks/free_iso_cts.yaml",
+      "packaged_sha256": "a81ae0828e381a08a652a20a8f92c49c492e8be682c8a770c5dfd17e159fedcf",
+      "source": "vit/configs/vit_l_14/20tasks/free_iso_cts.yaml",
+      "source_sha256": "43a50771c8ec3e34db3df89002bffafb5beadc1b4ea6ffa51ead2067f8704c98"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/20tasks/free_pretrained.yaml",
+      "packaged_sha256": "89dc427cde40a60b24e3b849d6829c6fc0fa1b8341047cc032160a0391096a2a",
+      "source": "vit/configs/vit_l_14/20tasks/free_pretrained.yaml",
+      "source_sha256": "3a4af3823933881f12a88864a4e8bdcaab2804c58df030f1e3ad546ece3e823a"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/20tasks/free_regmean.yaml",
+      "packaged_sha256": "0ec8e470f2dbf5d582a6a699241a6332a214199f42b5564a8e2836f1746edbb6",
+      "source": "vit/configs/vit_l_14/20tasks/free_regmean.yaml",
+      "source_sha256": "e64e6dd1ce073f9ad62a9864fef4173cc3cfc82e261d9c1ab73ffc826a8c1036"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/20tasks/free_ta.yaml",
+      "packaged_sha256": "f53bed64b19862c5bf2d75027a7b3c256c3bca5746e24ad897b59c788498a1c4",
+      "source": "vit/configs/vit_l_14/20tasks/free_ta.yaml",
+      "source_sha256": "0e661be78f047e13e375bc5f47393f12d9d73fb154763602d9b7c766570335c3"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/20tasks/free_ties.yaml",
+      "packaged_sha256": "486c9b63a4ac5e163582366305b2185583a5cf0d1027faa2c01c78bf13511486",
+      "source": "vit/configs/vit_l_14/20tasks/free_ties.yaml",
+      "source_sha256": "5241d63b4ae785404d4cdfacc17e70414a3acd3016d24105c2d175d4136264ca"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/20tasks/free_tsv.yaml",
+      "packaged_sha256": "f47d7aa78c4cfae672e7cedbfb510b1074a862c0dab86100969e5fa48f3c8f4b",
+      "source": "vit/configs/vit_l_14/20tasks/free_tsv.yaml",
+      "source_sha256": "16451d50998569e9e31ef59b0a35ebf426be7c6c998c81f251677b66d20a28fb"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/20tasks/free_wudi.yaml",
+      "packaged_sha256": "985510f922cc08af6a249b84cae009c922830c5405ea7a6d976f670f4014f8f3",
+      "source": "vit/configs/vit_l_14/20tasks/free_wudi.yaml",
+      "source_sha256": "b6764e8cd392b69a457793523c7527f5ef7d04cc27a7885a88fcd7472883d8ed"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/8tasks/assisted_iso_cts.yaml",
+      "packaged_sha256": "9fec64b8e4b91f2a061d1911aee5f453cc4b5fb5f9fede0365c17e79fffedc53",
+      "source": "vit/configs/vit_l_14/8tasks/assisted_iso_cts.yaml",
+      "source_sha256": "677636aab6274daf3386c4a749c8dac1a16884c5cf723b177d3406ee5b70aa50"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/8tasks/assisted_pretrained.yaml",
+      "packaged_sha256": "9eaf21372c113abfa070d538b3ad7ecb6f8d55ef2aad33676e2758c502200045",
+      "source": "vit/configs/vit_l_14/8tasks/assisted_pretrained.yaml",
+      "source_sha256": "69a75246fdf2d655817eba3b245249eb53712b48ae799184770e41c87d753a3a"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/8tasks/assisted_regmean.yaml",
+      "packaged_sha256": "6d89fdcd5d67690fbb2414d90a03eadfdf0904c74d4ec9ee393b6102e9c3163d",
+      "source": "vit/configs/vit_l_14/8tasks/assisted_regmean.yaml",
+      "source_sha256": "90cf2013f914bc50099a6f9de1030ac03ca4628ee53789bd7dc45aac233febca"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/8tasks/assisted_ta.yaml",
+      "packaged_sha256": "dec1a0345a1046e947783e99ed8bfa89f4ace570608078e0f9ec1dc880a813a1",
+      "source": "vit/configs/vit_l_14/8tasks/assisted_ta.yaml",
+      "source_sha256": "ef7f24f86db4f72f70ec5cf307fd4d00d664633bf0ab1f17bb5a52fb14d85674"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/8tasks/assisted_ties.yaml",
+      "packaged_sha256": "8a5f6a671556ebec37a47e3cb811f359183001c5f8dcb415184a3310de725070",
+      "source": "vit/configs/vit_l_14/8tasks/assisted_ties.yaml",
+      "source_sha256": "14106ee2b2b203da443ad8fd434f680a3cd6b09248635a96c0c78b2b64c7ae74"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/8tasks/assisted_tsv.yaml",
+      "packaged_sha256": "c362e4064b4096d478646820ca9cfb44c7e85a869263dd6f41d30222bc6225df",
+      "source": "vit/configs/vit_l_14/8tasks/assisted_tsv.yaml",
+      "source_sha256": "2ac54cbd2c3246eca7724ff77fe49162b058ef388f8e21908873af28a9da2ab4"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/8tasks/assisted_wudi.yaml",
+      "packaged_sha256": "e9e600daf4afb9792ac146f549dc298e0a43410b22da4a2be14868f34a7539d9",
+      "source": "vit/configs/vit_l_14/8tasks/assisted_wudi.yaml",
+      "source_sha256": "dbdf91a2da88ea6c8d1eccad9c7951bfa6bdce61487e3424015313fc0eaf5f80"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/8tasks/free_iso_cts.yaml",
+      "packaged_sha256": "3be8f59063edec676be02e541f6e31b2a50e69e0f2eeb2c0da34be32a6b714a0",
+      "source": "vit/configs/vit_l_14/8tasks/free_iso_cts.yaml",
+      "source_sha256": "5c3000d9b53d21a1eb69d73db150c67703d725c43fe82b892c75b77a972dc328"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/8tasks/free_pretrained.yaml",
+      "packaged_sha256": "5b2c4285dcbfc31f78cae61e4f30617041101c633b78baff89fe2ecde2cde691",
+      "source": "vit/configs/vit_l_14/8tasks/free_pretrained.yaml",
+      "source_sha256": "35beeea9baf64ba1fd22d945bec6088e8d45a429659e4c861eaf5e0eb270fb64"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/8tasks/free_regmean.yaml",
+      "packaged_sha256": "581d551489b789e77654693f560a2de1096fda97b86a4c9e5415d2cbf966a55b",
+      "source": "vit/configs/vit_l_14/8tasks/free_regmean.yaml",
+      "source_sha256": "d4dfac7fed2f4e374ba2dbbe87ec93f2d6c16e4a9d88abc145305fddf5bb593d"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/8tasks/free_ta.yaml",
+      "packaged_sha256": "0ca38ec62365bf70b9efb7c29dea7a5e266156d66bd7c565f5738df65e9df32e",
+      "source": "vit/configs/vit_l_14/8tasks/free_ta.yaml",
+      "source_sha256": "ca2345f5200153095ddbe170b0b7a7a487e6969e58a28384c3e5d67547eb14dc"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/8tasks/free_ties.yaml",
+      "packaged_sha256": "d15ecb17e8f6cd5cffaf23e867843657104e8f54008a4954d7efe7d1a66e0e24",
+      "source": "vit/configs/vit_l_14/8tasks/free_ties.yaml",
+      "source_sha256": "5e5c4caaa9b08d4931bd44faf92e35e07cd3e21857a4b23b3a48f8511294e643"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/8tasks/free_tsv.yaml",
+      "packaged_sha256": "1a9123a6bd73187cfe22e9f4ea27bf9ea0869336f65616bdd86a3f5e2a3cfbed",
+      "source": "vit/configs/vit_l_14/8tasks/free_tsv.yaml",
+      "source_sha256": "bec0faa87776cac2d183ef9515c4179304af0cef6fb74412963d7dc9ba408f7a"
+    },
+    {
+      "destination": "vit/configs/vit_l_14/8tasks/free_wudi.yaml",
+      "packaged_sha256": "a2bc33f2d3f09814b994e4e5f94d9b295f7b6c25384b9db27ffdd89a27482334",
+      "source": "vit/configs/vit_l_14/8tasks/free_wudi.yaml",
+      "source_sha256": "7f3c145b8348f4e2654a7d7e30602af6a7bcc33fbc577fd7d599d05a0af31665"
+    },
+    {
+      "destination": "vit/environment.yml",
+      "packaged_sha256": "d160d307ee4f497c22f748943191b03e48a5b266ba77f62afb5888ad5026d854",
+      "source": "vit/environment.yml",
+      "source_sha256": "642783b8527025b6d70f0f626329d9d8c64cc4c25e3e2f7e6cf5cf7ce8c377cb"
+    },
+    {
+      "destination": "vit/run.sh",
+      "packaged_sha256": "557bd83e7ac29cd060b7f3cdd07b53d884e91e2323cc9dde9bf802212314471b",
+      "source": "release-specific implementation"
+    },
+    {
+      "destination": "vit/scripts/bo/bo_optimize_iso_c_anchor_assisted.py",
+      "packaged_sha256": "edc7f41cb44cd7a033289e619ebf25b16b9e19ca15c66c06e5f37363325c1899",
+      "source": "vit/scripts/bo/bo_optimize_iso_c_anchor_assisted.py",
+      "source_sha256": "571a273184808f796108fa8f64c4ee9e7b2b8ffc0bdbe9eec873e0f97123b0ba"
+    },
+    {
+      "destination": "vit/scripts/bo/bo_optimize_iso_c_anchor_datafree.py",
+      "packaged_sha256": "10da3a1d43b00f341751e2ccdd715963f39b495b25b59bc44754a8b7d2de6316",
+      "source": "vit/scripts/bo/bo_optimize_iso_c_anchor_datafree.py",
+      "source_sha256": "10da3a1d43b00f341751e2ccdd715963f39b495b25b59bc44754a8b7d2de6316"
+    },
+    {
+      "destination": "vit/scripts/bo/val_subset_utils.py",
+      "packaged_sha256": "67c434d57604edb0f81bb74faf9190489c9cc22229260c1f49b7b2684b2de821",
+      "source": "vit/scripts/bo/val_subset_utils.py",
+      "source_sha256": "67c434d57604edb0f81bb74faf9190489c9cc22229260c1f49b7b2684b2de821"
+    },
+    {
+      "destination": "vit/scripts/setup/config_utils.py",
+      "packaged_sha256": "14195c8a978de4f62e978f806f6e6eb5837b444ad84f645cbcf7874caa4322fa",
+      "source": "vit/scripts/setup/config_utils.py",
+      "source_sha256": "5ccfca5274fbdb83eacb2026847354590e18d6f15d8857bbdb35ee4d8257a430"
+    },
+    {
+      "destination": "vit/scripts/setup/download_assets.sh",
+      "packaged_sha256": "8da53e1c6d0116c4377d571b333bf28f5abea5d1bd22a9bd0f573c073674d163",
+      "source": "vit/scripts/setup/download_assets.sh",
+      "source_sha256": "d27573bcd06a8d70b16d52a62e2b9e851b6a2f671711fc1f24d6d2741ad4bd6c"
+    },
+    {
+      "destination": "vit/scripts/setup/download_hf_assets.py",
+      "packaged_sha256": "81dd4e8beb848dee6a17b20af50809492fd4dbdbf53794a7189d3d4c445c99d6",
+      "source": "vit/scripts/setup/download_hf_assets.py",
+      "source_sha256": "c82be795ffd3255fcbe06f331263fe59a04f9a17aef0ee1da5faa51fc1fb0b3e"
+    },
+    {
+      "destination": "vit/scripts/setup/download_tsv_checkpoints.py",
+      "packaged_sha256": "2bd5b5bd3474e42b1606ce676b48e642d0383c8e0bd21b37056788003432627e",
+      "source": "vit/scripts/setup/download_tsv_checkpoints.py",
+      "source_sha256": "29acc2efbdad0432903f2d8aeb8fabbb68a92d17eb477500d0429a41c0032ca2"
+    },
+    {
+      "destination": "vit/scripts/setup/prepare_assisted_activations.py",
+      "packaged_sha256": "d2891fec49f27cb93f316d9fd15b8fc676bd327dde21d6e8ef9b85d39fa38a33",
+      "source": "vit/scripts/setup/prepare_assisted_activations.py",
+      "source_sha256": "6be78f817fb4fc04a43b5995c5b5193f6826ec98cc51af5bd6d21d8d2687f4f2"
+    },
+    {
+      "destination": "vit/scripts/setup/prepare_datasets.md",
+      "packaged_sha256": "d547514dd911215e01b356cdc9ee9a46c90ab31d31886d605c0ddcb99183ecc5",
+      "source": "vit/scripts/setup/prepare_datasets.md",
+      "source_sha256": "1c48d55cf4903542e43d4387478e186b278c7a9d9958762f8d42c70402233233"
+    },
+    {
+      "destination": "vit/scripts/setup/prepare_datasets.sh",
+      "packaged_sha256": "fdcc7be0c9186e73f1b19189f670306b0c3af7577ebeb100d8db0cc782396310",
+      "source": "vit/scripts/setup/prepare_datasets.sh",
+      "source_sha256": "9ecc435e22d3dffef67738864c72308330746686627bed534ddf0e6a916caea8"
+    },
+    {
+      "destination": "vit/scripts/setup/prepare_public_datasets.py",
+      "packaged_sha256": "1be1c8c0036ec1e4d6aa9f7ef27b4d0af8b3b08c204dc2add31c0c2f11b5a5ac",
+      "source": "vit/scripts/setup/prepare_public_datasets.py",
+      "source_sha256": "7972c1c3f28735e353ab7e69f5ba440cf537f9b3db5c5ca9b995e78dbb385e46"
+    },
+    {
+      "destination": "vit/scripts/setup/stage_assets.py",
+      "packaged_sha256": "b16257027550cf849474c850ecc26c7bd9e9bfbfe170cfa0ff39ccb2438355c0",
+      "source": "vit/scripts/setup/stage_assets.py",
+      "source_sha256": "dfbbedc39215cbdc3ebe08299b99a458d79da6563ef7492402a1b6fb98f17b5d"
+    },
+    {
+      "destination": "vit/scripts/setup/stage_datasets.py",
+      "packaged_sha256": "aba3a701f47a014cd111ba6567ca3dd8de6229affe491e00b785e4111e309b86",
+      "source": "vit/scripts/setup/stage_datasets.py",
+      "source_sha256": "128ff5cee1acfb48b48d688bccf9a3833634399c5f607aaa657a32e75709025e"
+    },
+    {
+      "destination": "vit/scripts/setup/verify_assets.py",
+      "packaged_sha256": "cdd96396beaad475636cfee5780dc056ca2ac3e317a4189e852717b7201cd955",
+      "source": "vit/scripts/setup/verify_assets.py",
+      "source_sha256": "5265970fcdbad17acd989b221d3cf6b16ae3217c8b76421e954e3b9e2578383d"
+    },
+    {
+      "destination": "vit/scripts/setup/verify_datasets.py",
+      "packaged_sha256": "6461b3f580b2e3bf58742947951c8e1c74df1286887de5ce4420c1995ceb7e0c",
+      "source": "vit/scripts/setup/verify_datasets.py",
+      "source_sha256": "9323bc3c33c90e705798ca88170cf75b36988396649683e0b30707aceaab964b"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/14tasks/mm_assisted_iso_cts.sh",
+      "packaged_sha256": "a45a973a5cb4336c0975cac24b21da3362cfe6a084ccc9107a09aaff0a28c8f2",
+      "source": "vit/scripts/vit_b_32/14tasks/mm_assisted_iso_cts.sh",
+      "source_sha256": "d0c7bf338936f1be22b6a0f3e927cb31b674965f593a30e6204fffbf392e94e0"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/14tasks/mm_assisted_pretrained.sh",
+      "packaged_sha256": "91be209a0cbc766e9f787d1f5208b54ff8e1e6e35a20c4ccc6ee20c70abb1e52",
+      "source": "vit/scripts/vit_b_32/14tasks/mm_assisted_pretrained.sh",
+      "source_sha256": "b528fd55d26fa9fbb6f25952f5032ca53c38cbd5d0dd1d14314a2c24ac828b45"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/14tasks/mm_assisted_regmean.sh",
+      "packaged_sha256": "e728f9f3ca3a809d1fecc0fadddc58f4ea868d187eb19f652181691f3bee5a3a",
+      "source": "vit/scripts/vit_b_32/14tasks/mm_assisted_regmean.sh",
+      "source_sha256": "305334882f60d3467b893da134644d702eee5eaf46bbfe6fb2bf9dd8b48446c3"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/14tasks/mm_assisted_ta.sh",
+      "packaged_sha256": "1a9ccbde2114d4b320ac611e9acbdf65ee5b2003ce0ce4e3a2ae92180751bc8f",
+      "source": "vit/scripts/vit_b_32/14tasks/mm_assisted_ta.sh",
+      "source_sha256": "23f2117983c08135e136b7deb7c5cd53e91e9dfe01a6d5acc0b7936b198f4137"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/14tasks/mm_assisted_ties.sh",
+      "packaged_sha256": "d34e7ed294c541fe533ec23f5a6ccf12c9cf2dc3f7a31f93ddd4feebc23141f7",
+      "source": "vit/scripts/vit_b_32/14tasks/mm_assisted_ties.sh",
+      "source_sha256": "d0c23a4665fc889724bcb640a9e45900ba3b96cadfb85897910df7e7d0a238c8"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/14tasks/mm_assisted_tsv.sh",
+      "packaged_sha256": "123613f2d051c17e7dc53306fe7398df1d9f0a7ba986ef2a3226615b108d1824",
+      "source": "vit/scripts/vit_b_32/14tasks/mm_assisted_tsv.sh",
+      "source_sha256": "bfea6dd2857b314f66270ba7cb9c0540fce11edd53c14074b6875133df22a97b"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/14tasks/mm_assisted_wudi.sh",
+      "packaged_sha256": "62202d05551c595f9643297e7728866929f7912cb8547d14c77553c6b22ef88b",
+      "source": "vit/scripts/vit_b_32/14tasks/mm_assisted_wudi.sh",
+      "source_sha256": "8bc8eb57c272a20bc4518d76fab820e0ddcbb99abfcca76034a5c003a9c015e9"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/14tasks/mm_free_iso_cts.sh",
+      "packaged_sha256": "881e8ad3b88fb7b77b7a13ed52d0c4c2776fe9abd89cbbd031edffc0e63a9ae3",
+      "source": "vit/scripts/vit_b_32/14tasks/mm_free_iso_cts.sh",
+      "source_sha256": "c33efa170fe9e6b8c7d9bb5e230daa7dccc55497879b54d7a2fe95ba7a20f655"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/14tasks/mm_free_pretrained.sh",
+      "packaged_sha256": "2173676d1c0435f0f8af29c6eecd0170ff0d6fa307699e0ca78708f7fa9e35eb",
+      "source": "vit/scripts/vit_b_32/14tasks/mm_free_pretrained.sh",
+      "source_sha256": "c4fd1b0a9c0dbd6dedd0422bf3f2f86009f5b203f2d4f949e4f08db470ea25a2"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/14tasks/mm_free_regmean.sh",
+      "packaged_sha256": "a94cc4f250971cdeb13f65b787cf50643198fb19d59762c193004ce5098c4e9a",
+      "source": "vit/scripts/vit_b_32/14tasks/mm_free_regmean.sh",
+      "source_sha256": "5ac34b43dc16d67ff2db2f9615f200e3b4f7b267fb7612bbefec2c47e11c192b"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/14tasks/mm_free_ta.sh",
+      "packaged_sha256": "7543721e3372078c9df17bf61ef60e3b2f0e3d2c3c2bea2edbe0a073b2b6ac49",
+      "source": "vit/scripts/vit_b_32/14tasks/mm_free_ta.sh",
+      "source_sha256": "f8ce9b4f129216adef26a4dd9524d8351d12513e5c8d269f5674acdaf0523285"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/14tasks/mm_free_ties.sh",
+      "packaged_sha256": "d30e0ed12dfffaa4ac2782e5b6d26f9ae1281d87d70ab9afdc9a4b8ed3a935ad",
+      "source": "vit/scripts/vit_b_32/14tasks/mm_free_ties.sh",
+      "source_sha256": "97857943b60826d921d4a1f57c86e4a87000fa6cec08dcd2972969e47db55bdb"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/14tasks/mm_free_tsv.sh",
+      "packaged_sha256": "5334bfa1c14df0ea584fc37ee910043088ecc325b1296e0627d53319bf7c4ab1",
+      "source": "vit/scripts/vit_b_32/14tasks/mm_free_tsv.sh",
+      "source_sha256": "15cb33401d4478911d2f755830eabd4d129965f5fd7bcf33ea9c2d0000314c98"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/14tasks/mm_free_wudi.sh",
+      "packaged_sha256": "6f3c6dff7fed7e53064c057d856a24dcde54c2d4d3ac51eb86e38839863a1177",
+      "source": "vit/scripts/vit_b_32/14tasks/mm_free_wudi.sh",
+      "source_sha256": "0b96a81c3e591f81bf2d4f6393dbe603e57c3f17db9677ff3def3bc7fa24d4a4"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/20tasks/mm_assisted_iso_cts.sh",
+      "packaged_sha256": "6a2e5697c861039b9ea1542b48e87d6c8c7ca9299846d3feedc2917e35d263d7",
+      "source": "vit/scripts/vit_b_32/20tasks/mm_assisted_iso_cts.sh",
+      "source_sha256": "2410f8e202f2d59e94ea9bdeb668aa369b33cd2ac2fafca63d048ddf22ef3bae"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/20tasks/mm_assisted_pretrained.sh",
+      "packaged_sha256": "ca4a1757d9edd2a4bd1ce9c77e58632eb30f2a4b42f9d7736bf2e37968f3e8bf",
+      "source": "vit/scripts/vit_b_32/20tasks/mm_assisted_pretrained.sh",
+      "source_sha256": "61f1be74217f05090508b1c97226411cd1373527ed02839509684745325f1136"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/20tasks/mm_assisted_regmean.sh",
+      "packaged_sha256": "f83b876e097c4ddab5fc6021da872631eb03fb45d623e106c7a919802d9c94b1",
+      "source": "vit/scripts/vit_b_32/20tasks/mm_assisted_regmean.sh",
+      "source_sha256": "eefaaceeadd5889f4e8f2e502f28d44cac7314fa5d52b91bcb48b22fc570df8a"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/20tasks/mm_assisted_ta.sh",
+      "packaged_sha256": "3d0c2c28a370cc284600c9268994eb84be48192bee00da97db6f148822d1888c",
+      "source": "vit/scripts/vit_b_32/20tasks/mm_assisted_ta.sh",
+      "source_sha256": "8959171ad29560f0670e137b3840d919f06c2b473602604c37b9a1b0e0586b38"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/20tasks/mm_assisted_ties.sh",
+      "packaged_sha256": "08edbf4473d87394d8cb993217bd4f218b864ea49c276410bed9bb9dd8c19698",
+      "source": "vit/scripts/vit_b_32/20tasks/mm_assisted_ties.sh",
+      "source_sha256": "cfd9917d18fedb0387821655d0bbddc10984e64db8b8db0705d3b87222f896de"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/20tasks/mm_assisted_tsv.sh",
+      "packaged_sha256": "b2d74f6ac34b130a84556f2cd1913c814a5d4a1a18c56cbd46c077b205db900e",
+      "source": "vit/scripts/vit_b_32/20tasks/mm_assisted_tsv.sh",
+      "source_sha256": "207549ed779f93e505c57f7e8a99b5b411a2184ee790dd9f7d65f804d1101e14"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/20tasks/mm_assisted_wudi.sh",
+      "packaged_sha256": "a4626ab0c674c152ea89930b4e3edc711df8fae6f03119ddfa81112be4a78fd2",
+      "source": "vit/scripts/vit_b_32/20tasks/mm_assisted_wudi.sh",
+      "source_sha256": "8906af5d5b80134e4685f29de724a80943e339b3a86bafc5bda2863163e45676"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/20tasks/mm_free_iso_cts.sh",
+      "packaged_sha256": "f0612b20cd9e9f0c3b720ae0befc9288532c8b78aae6bdd9219104eb5d9b4b22",
+      "source": "vit/scripts/vit_b_32/20tasks/mm_free_iso_cts.sh",
+      "source_sha256": "9f8fea040478e00388aa2bc0dcbf62fb4bacb19a900a36e0c06ea40e825893cc"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/20tasks/mm_free_pretrained.sh",
+      "packaged_sha256": "2d6aae497099de6f36ff98e71f9ff49af903ef7f018466532866ee11ce1777ae",
+      "source": "vit/scripts/vit_b_32/20tasks/mm_free_pretrained.sh",
+      "source_sha256": "7c9ac1bdd25573a8b2720183540e0aaa8cda000811acb1b6542923d320fcabb6"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/20tasks/mm_free_regmean.sh",
+      "packaged_sha256": "11748c04364c1585a8d344954f3f00e4f035abd9bb4bbb0d1f55c93dfe963417",
+      "source": "vit/scripts/vit_b_32/20tasks/mm_free_regmean.sh",
+      "source_sha256": "3ec54d32baa7434ca43c33b0b8f56b659316f1bab8ad131ce58cbcb1e6e6088b"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/20tasks/mm_free_ta.sh",
+      "packaged_sha256": "cc387632ea2c1b3b6d0326107bf0fb5105d5a55530c250c11d9e758adf0205e0",
+      "source": "vit/scripts/vit_b_32/20tasks/mm_free_ta.sh",
+      "source_sha256": "13c73bea5130bbe8b51105ef8880e4741d542943bc53ec561140d75333487eb0"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/20tasks/mm_free_ties.sh",
+      "packaged_sha256": "f2977355045ef6086eb0d19ef58ed8f27c70912fdd7345e24aef0a5be03953ea",
+      "source": "vit/scripts/vit_b_32/20tasks/mm_free_ties.sh",
+      "source_sha256": "d82e6080b6cc973612b43c44389a12a0ff89fba9820e3f06722ee312bd9bb690"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/20tasks/mm_free_tsv.sh",
+      "packaged_sha256": "688e47d7b5951d9642283b20d519692ffdd85b1565bf64d71ffdda48745b3184",
+      "source": "vit/scripts/vit_b_32/20tasks/mm_free_tsv.sh",
+      "source_sha256": "1b23de7343bdef646683633655434bf9a08de4d755899cb33f1848c0729fe221"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/20tasks/mm_free_wudi.sh",
+      "packaged_sha256": "07e42175ab102ca34879a43c61a103f6b63936637d1c806be4ad313d0f57a1c7",
+      "source": "vit/scripts/vit_b_32/20tasks/mm_free_wudi.sh",
+      "source_sha256": "baaf1950ad58900c558999a2cd5a9b245ff3d8293f4c89a4a6a01bd5966c9c56"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/8tasks/mm_assisted_iso_cts.sh",
+      "packaged_sha256": "0f0055bf73e9799140c7ad922352bab9db470a1b8d153c3fbeaf6c28e66256ba",
+      "source": "vit/scripts/vit_b_32/8tasks/mm_assisted_iso_cts.sh",
+      "source_sha256": "786699c1c7416405a4ff8254707a660a7b2d88a8b53880cef3fc306ebb22be06"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/8tasks/mm_assisted_pretrained.sh",
+      "packaged_sha256": "6f1468aaa885cb0488647295826c36c5b15d87ddc5e89fe65a0640625bc63edc",
+      "source": "vit/scripts/vit_b_32/8tasks/mm_assisted_pretrained.sh",
+      "source_sha256": "650458cc7d79241222af22148cf7d9b60d0ca73e2b8cf86513cb51a26837c2c4"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/8tasks/mm_assisted_regmean.sh",
+      "packaged_sha256": "e4d0bdcb9a86b37a3555e5b2a982b359e85e6ed1360603faebc3721ac2825cd3",
+      "source": "vit/scripts/vit_b_32/8tasks/mm_assisted_regmean.sh",
+      "source_sha256": "5e1db73dbfaba81ad40d043b3b322e9028cd33cb057d5977261ec8423295944c"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/8tasks/mm_assisted_ta.sh",
+      "packaged_sha256": "11bff772dbee575845e830e3c0ce99fcbd8f4ebbee194db3885a18b0d85682e1",
+      "source": "vit/scripts/vit_b_32/8tasks/mm_assisted_ta.sh",
+      "source_sha256": "6815f74d93329a394d78b42fd2b97b193a863b5744aa85b5cc04bafa299f19f8"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/8tasks/mm_assisted_ties.sh",
+      "packaged_sha256": "4cf61fe5512eba78a83f8d929a14ee2f838e73e1cefa0c46c0fb367a6a6a9892",
+      "source": "vit/scripts/vit_b_32/8tasks/mm_assisted_ties.sh",
+      "source_sha256": "e4e0c76d58eb411ae3fa4cb468c119cc9726f8f237943d1f6558a22a93bfff0f"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/8tasks/mm_assisted_tsv.sh",
+      "packaged_sha256": "545cb3e10b3a8fbdbc8d2dcfd8eb2fb197f74570a14bbbda61095800c82f9d1a",
+      "source": "vit/scripts/vit_b_32/8tasks/mm_assisted_tsv.sh",
+      "source_sha256": "80900167ba399d6eac315ccb71cc6df891d7c0fca54b53f542e521c285177453"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/8tasks/mm_assisted_wudi.sh",
+      "packaged_sha256": "ba46f6535ea9ffca84b8ed9e46a94b189d13adb592f83333bf2a5165019c60e1",
+      "source": "vit/scripts/vit_b_32/8tasks/mm_assisted_wudi.sh",
+      "source_sha256": "adc0def01941a2444e7d33c1dfaa698bae467bd7fcc0d4f4972895fd3c0c1992"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/8tasks/mm_free_iso_cts.sh",
+      "packaged_sha256": "dfb74308625f7f71c3f019971cf100d84ae45895039eff8076d3e8e0a5d6514f",
+      "source": "vit/scripts/vit_b_32/8tasks/mm_free_iso_cts.sh",
+      "source_sha256": "cbcac51f10e5e69106b18b069826be05fcd8d03a3fedd42ac5508f6d1e880e86"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/8tasks/mm_free_pretrained.sh",
+      "packaged_sha256": "9697438d75cc8eeeba5b41dde8f764908f55e8e5a1d1effef2a3afc92458d670",
+      "source": "vit/scripts/vit_b_32/8tasks/mm_free_pretrained.sh",
+      "source_sha256": "9af703e0a15131a99eef0e54f55b02d3eda098c3429a0140e4bea7b3730bc5de"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/8tasks/mm_free_regmean.sh",
+      "packaged_sha256": "81d16a5592c27f48210fe3990d4e86530c8d16dd54fce85e049fd9c71104d394",
+      "source": "vit/scripts/vit_b_32/8tasks/mm_free_regmean.sh",
+      "source_sha256": "562c8c570449afd901ee0f24bb6e6d02cdca20bad4d30aea2edbf26848eda987"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/8tasks/mm_free_ta.sh",
+      "packaged_sha256": "e7fa4eae3a816581b903655f0b82d5aa07b0a3554911e717af049e76c9a46195",
+      "source": "vit/scripts/vit_b_32/8tasks/mm_free_ta.sh",
+      "source_sha256": "cfe0ceca03a5bbb323c68459d4cd71682cd8afda75a2f41e5367145a96f08b93"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/8tasks/mm_free_ties.sh",
+      "packaged_sha256": "3a880e85ef7c04442f545c112ffa1f119428532ebfef4b6f3451c6f42bed8556",
+      "source": "vit/scripts/vit_b_32/8tasks/mm_free_ties.sh",
+      "source_sha256": "82b0de07ac18adb0f7a968421afc237e3708b8960159840d1b11267661cc4709"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/8tasks/mm_free_tsv.sh",
+      "packaged_sha256": "a6f2a39aa03eb45b3b99889ebb4aa273df4602034645043d4ab65ed1370598a1",
+      "source": "vit/scripts/vit_b_32/8tasks/mm_free_tsv.sh",
+      "source_sha256": "af8717de2946209f6316d61660f5f36a01f2617cfc7cb0f10bf0958491ad91e7"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/8tasks/mm_free_wudi.sh",
+      "packaged_sha256": "8d9dbf276cf2de547fd7db900ac933cf048a3240acbd4ec3d0630972ee953973",
+      "source": "vit/scripts/vit_b_32/8tasks/mm_free_wudi.sh",
+      "source_sha256": "592ac4b523c620c64b06768a97ec2ab2277aab1bfe3dc6113bc8367df9c0834d"
+    },
+    {
+      "destination": "vit/scripts/vit_b_32/run_reforge_anchor.sh",
+      "packaged_sha256": "c4e502563568ae70402849eda16f14aa22e0f0836172be3185a55bf39e4c5a57",
+      "source": "vit/scripts/vit_b_32/run_bmm_anchor.sh",
+      "source_sha256": "d82469959e1b130259f87f425e6819b02912c67e3cef65b671fc2fd98d28e0ef"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/14tasks/mm_assisted_iso_cts.sh",
+      "packaged_sha256": "801a8863af775702ce97f48894c339b0471908b1eeb91dee66f99acb673865d4",
+      "source": "vit/scripts/vit_l_14/14tasks/mm_assisted_iso_cts.sh",
+      "source_sha256": "bb6ec788c429a9a39aba0a4e9b6098e054b238b74a80b3c01b929d22ac66b7a0"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/14tasks/mm_assisted_pretrained.sh",
+      "packaged_sha256": "12ac532dd8531c88652a01629228d5b6bb5333209155c3a48ca3860da8292693",
+      "source": "vit/scripts/vit_l_14/14tasks/mm_assisted_pretrained.sh",
+      "source_sha256": "ec35a64eb8272dc46932e5ef8234bc6e8ca79e0409d038068a13965fd2011209"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/14tasks/mm_assisted_regmean.sh",
+      "packaged_sha256": "94e0210522ab79a4b653ed7a9658a76f7720a77dd6bd097602c9fd051c8dd424",
+      "source": "vit/scripts/vit_l_14/14tasks/mm_assisted_regmean.sh",
+      "source_sha256": "3a9943b66903725329c657cc224702512719319c2755ec691ad56b5d69ae86c0"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/14tasks/mm_assisted_ta.sh",
+      "packaged_sha256": "5482d0b54dee3189ef7c7a7df619f92bbed79d246949d8df409e52395556992d",
+      "source": "vit/scripts/vit_l_14/14tasks/mm_assisted_ta.sh",
+      "source_sha256": "583da9518fbcb8042b0321df7f6cbe9d8d4979e5c642e46cc8136fe65043204c"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/14tasks/mm_assisted_ties.sh",
+      "packaged_sha256": "e7229a40bbc53ebf75ece65b14dc94615b87e9dfc0130ceca45864552f3763ae",
+      "source": "vit/scripts/vit_l_14/14tasks/mm_assisted_ties.sh",
+      "source_sha256": "ca8a32c4f6781f89525212def6e3ac25e48a00f8c31bd52303ca84fbb465c747"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/14tasks/mm_assisted_tsv.sh",
+      "packaged_sha256": "0acf3c36f4db2b988625271fa2432e3fa55f8cf2c4198da1a30df120a723401f",
+      "source": "vit/scripts/vit_l_14/14tasks/mm_assisted_tsv.sh",
+      "source_sha256": "eac5336cc692435426def10511bd1ffb1f271e06233d0e69ba8c7f1e145f7e2f"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/14tasks/mm_assisted_wudi.sh",
+      "packaged_sha256": "a63127edc3db518d74a1a2fb82698656b12ed44ac90863951c8d43ad60a9d5d0",
+      "source": "vit/scripts/vit_l_14/14tasks/mm_assisted_wudi.sh",
+      "source_sha256": "d408f17ac31bbbc9df17b268637debd46936cb6f6e922171f55f1ad3bd8a2bb9"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/14tasks/mm_free_iso_cts.sh",
+      "packaged_sha256": "6361446b8f9fa6c7a6549dbd9f6c28be437148266ad3e4cceb937fe0e36520d4",
+      "source": "vit/scripts/vit_l_14/14tasks/mm_free_iso_cts.sh",
+      "source_sha256": "6a5f90e84973c0062c3f79cf815d2764544532e6e885f6489b47455e5e520c60"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/14tasks/mm_free_pretrained.sh",
+      "packaged_sha256": "98094407f28b156dd8a8223df9e34728b0694f2ac6ea9acc998f523f7dc0cf5f",
+      "source": "vit/scripts/vit_l_14/14tasks/mm_free_pretrained.sh",
+      "source_sha256": "f91bdcfea7b5c3d01dc44defd9d1e8fe604ebbcfbadc3445657c57e6c7645ff1"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/14tasks/mm_free_regmean.sh",
+      "packaged_sha256": "95ee79d622f8fff806e3c94e56d9aca33e08fdb5fd348c3869d3fe5c26e5dee7",
+      "source": "vit/scripts/vit_l_14/14tasks/mm_free_regmean.sh",
+      "source_sha256": "706d02033cd5312ae91c8e5d427d81bc9cf474e78a4305f0e613e56fca94f730"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/14tasks/mm_free_ta.sh",
+      "packaged_sha256": "6ad1f3dfbaf88c61626d89881d5cb0d3c25f9cf84c32f5a208d6f0c9fb832fbb",
+      "source": "vit/scripts/vit_l_14/14tasks/mm_free_ta.sh",
+      "source_sha256": "91b723ed06dc7d2e5b4d1bdfcf0723b420ec558eeb47e69e42f66e1185929f85"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/14tasks/mm_free_ties.sh",
+      "packaged_sha256": "ff453994e4eb6029ce3151dd89631f05199785356b65bb24956f3714677d79fb",
+      "source": "vit/scripts/vit_l_14/14tasks/mm_free_ties.sh",
+      "source_sha256": "67d42cd883aea9db6a988207780866ac6898d47ab50a178dbf9bed6d198f8b77"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/14tasks/mm_free_tsv.sh",
+      "packaged_sha256": "537ef3531885bf3799d25e7aa6f3bec61fbc53ebe810d37cd80a1aa45022ae43",
+      "source": "vit/scripts/vit_l_14/14tasks/mm_free_tsv.sh",
+      "source_sha256": "c255a60bcb0e9192d295233c51fbc7c5006828660e146d50e08d047911b61376"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/14tasks/mm_free_wudi.sh",
+      "packaged_sha256": "1225d3d016db1e255c8628a6303b38058bd62a1c09e94a9762389007eca6c133",
+      "source": "vit/scripts/vit_l_14/14tasks/mm_free_wudi.sh",
+      "source_sha256": "4f68b3173cae1d8014178a5afb6b88acd32178d163b55b432692490ae00d5dbe"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/20tasks/mm_assisted_iso_cts.sh",
+      "packaged_sha256": "0035ef40ddd13bf88fc1b21b612cfeada7f5096d3a7e09e1308ddea1f3cecfe8",
+      "source": "vit/scripts/vit_l_14/20tasks/mm_assisted_iso_cts.sh",
+      "source_sha256": "7d0f0f745ab619ca4b537b0926a55bd44edfe8c5d08046c21dca3767812c6173"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/20tasks/mm_assisted_pretrained.sh",
+      "packaged_sha256": "cecd9b7494c47afda59e8beb86a903f6ca0e45accd5c30140887944f409a319d",
+      "source": "vit/scripts/vit_l_14/20tasks/mm_assisted_pretrained.sh",
+      "source_sha256": "8b0e3b2d1ef5c6da49058b1d7739d6b93642f6a64eedf2fa010831ddfbf05475"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/20tasks/mm_assisted_regmean.sh",
+      "packaged_sha256": "c8adedcb0551d5f759bafa95112390b28f05e392fd56e988aa9a6ce862174440",
+      "source": "vit/scripts/vit_l_14/20tasks/mm_assisted_regmean.sh",
+      "source_sha256": "03f1fcba99a1ba85c2d3dcc447a85e9eb9e6106827dbe4c1729b8084cc8d1796"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/20tasks/mm_assisted_ta.sh",
+      "packaged_sha256": "ba165cea91f56d8973fee7c7266594efa8da832c48fa64b86c2c4db5fded7fa2",
+      "source": "vit/scripts/vit_l_14/20tasks/mm_assisted_ta.sh",
+      "source_sha256": "5e45ba55367f826f1ca5cbfa8a878c5fad15bfd8fc05129f6bd9af6a259360f5"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/20tasks/mm_assisted_ties.sh",
+      "packaged_sha256": "b074b4004d693e88ff62de8a2a71c15cd56565aa5cc12352707d03a23e803e92",
+      "source": "vit/scripts/vit_l_14/20tasks/mm_assisted_ties.sh",
+      "source_sha256": "6c82454a793ce1212b2800f7810be8187b860f7ca9edad3b19f38008e24a6872"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/20tasks/mm_assisted_tsv.sh",
+      "packaged_sha256": "0de5bb6be996f86a2322f1a65952bbef7412146fae638e5dfc85cc65a0b2fdce",
+      "source": "vit/scripts/vit_l_14/20tasks/mm_assisted_tsv.sh",
+      "source_sha256": "7253065ca6f0d2ec9b868002b2e3787851cf245fc7d4f8e9d05d6f688c8be8bf"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/20tasks/mm_assisted_wudi.sh",
+      "packaged_sha256": "3a6a8f5d883faf5efc6758835ce2500eda300f2084ea8796fe9894838851f227",
+      "source": "vit/scripts/vit_l_14/20tasks/mm_assisted_wudi.sh",
+      "source_sha256": "c0a30ba5f7b73247f57d677a0c4737e2b4593e7f0577cf74c2467be3fb16c560"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/20tasks/mm_free_iso_cts.sh",
+      "packaged_sha256": "8fbe181d7ae2728e591eb5729f4e41f729411a0a7ee92e7249cd881b8931043c",
+      "source": "vit/scripts/vit_l_14/20tasks/mm_free_iso_cts.sh",
+      "source_sha256": "9b449c4aa0b5e54d5bf4dd6b8753a4ccb9db34a89b7be74d7512b8deb0c197c8"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/20tasks/mm_free_pretrained.sh",
+      "packaged_sha256": "381f82fc6cb5999a215d703f8d212457e5f32ce51eb375142715c1f8a48c5777",
+      "source": "vit/scripts/vit_l_14/20tasks/mm_free_pretrained.sh",
+      "source_sha256": "b662f4ff344ca6081500c89e274109f2393923bda5711820e2bdf65d80cf217b"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/20tasks/mm_free_regmean.sh",
+      "packaged_sha256": "acee6af90b042483b1d455d91a754e91954176bb0194682c019955d211b47c3e",
+      "source": "vit/scripts/vit_l_14/20tasks/mm_free_regmean.sh",
+      "source_sha256": "a8d3537f6fc12f704430f94aa3185aa2b3264b3b07cc9370a648003080e650f4"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/20tasks/mm_free_ta.sh",
+      "packaged_sha256": "93c4c8b49e5460ef8032dcb0b37406bf0892782da680dee4d1c6c3a468ec87b2",
+      "source": "vit/scripts/vit_l_14/20tasks/mm_free_ta.sh",
+      "source_sha256": "057a602da395c3900777cbf127cd6451154a46658ff13e04073a2d2a55321056"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/20tasks/mm_free_ties.sh",
+      "packaged_sha256": "6b20bacd1cabd3888227514789f8bf1f102501b038e76cf05b51ff33c98a5e0a",
+      "source": "vit/scripts/vit_l_14/20tasks/mm_free_ties.sh",
+      "source_sha256": "3743af2174312ad449c0ca62ee1f643238043773ea3e33899852377888218b20"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/20tasks/mm_free_tsv.sh",
+      "packaged_sha256": "2a13d45f1bd886a982603fe4faea2a64522021af61357b01a3cc60ac5a633ac8",
+      "source": "vit/scripts/vit_l_14/20tasks/mm_free_tsv.sh",
+      "source_sha256": "d325c88ebbd84e94633fbd0a9e7be2e405ed6935e1c0274be0f77d0d7d764b81"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/20tasks/mm_free_wudi.sh",
+      "packaged_sha256": "fd4e1f1210dc271ae074efcd8542ab003fca2e7a416bdec036dc2f76921fce36",
+      "source": "vit/scripts/vit_l_14/20tasks/mm_free_wudi.sh",
+      "source_sha256": "b622f39ccb0e59ed3a7e595b6d34150342cbe03b721d893fb31d246222f2c808"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/8tasks/mm_assisted_iso_cts.sh",
+      "packaged_sha256": "c8a4d351137d1282139d6fe8f06516628a36e35dd0b557673c2b9d083a29818f",
+      "source": "vit/scripts/vit_l_14/8tasks/mm_assisted_iso_cts.sh",
+      "source_sha256": "2ee794918f1298e1465c9e7324144744a625fed0e63e21e3d7405388778b4801"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/8tasks/mm_assisted_pretrained.sh",
+      "packaged_sha256": "5bb2ea3985378e353695e417ba2e1dd7b6b3adcadde23dd630bdbe65ff48cfae",
+      "source": "vit/scripts/vit_l_14/8tasks/mm_assisted_pretrained.sh",
+      "source_sha256": "5b1ad84d61298a6ccbb79188c52e0f20d8e89e3327721ed6c7e4b4820b693c7c"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/8tasks/mm_assisted_regmean.sh",
+      "packaged_sha256": "3d1c77653d6db8a08de3c6ebb583be909d4edf5380c6ce7dac0106403b88f8cd",
+      "source": "vit/scripts/vit_l_14/8tasks/mm_assisted_regmean.sh",
+      "source_sha256": "b8227fb1bbfa79fd81813846794c586597cf91b17a381aa938ff406db904e1f4"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/8tasks/mm_assisted_ta.sh",
+      "packaged_sha256": "c1031a8dff1a393b36f7106ea453fb3913cf8e130680496a68ce2ceb0c344f55",
+      "source": "vit/scripts/vit_l_14/8tasks/mm_assisted_ta.sh",
+      "source_sha256": "25ea794fbc3872f54ef0841af2a8ac03647d643c72b588b756b843616eeb9d81"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/8tasks/mm_assisted_ties.sh",
+      "packaged_sha256": "c0db4d59ea826bbfc81fe27de354df2de76164f88a999b31195237c47d7c2eb4",
+      "source": "vit/scripts/vit_l_14/8tasks/mm_assisted_ties.sh",
+      "source_sha256": "3d46e5cd21762010d9426924ef2285b117818cb09ef1a657ef73a6e095e106a3"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/8tasks/mm_assisted_tsv.sh",
+      "packaged_sha256": "b12fd8f8184801ba765f9023836c2066cbcab88a12bba712527c626aa17de5fc",
+      "source": "vit/scripts/vit_l_14/8tasks/mm_assisted_tsv.sh",
+      "source_sha256": "63068397d452bfca3bede9fdd6c624890ad5e203733dd0edbed0086646a9d59f"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/8tasks/mm_assisted_wudi.sh",
+      "packaged_sha256": "0bb00925b0b33e18c9e7367eba70f3e1497e5782aba98145ee2e44221150f31c",
+      "source": "vit/scripts/vit_l_14/8tasks/mm_assisted_wudi.sh",
+      "source_sha256": "153372a801b1cac53d0b3fc1c183b728e74440e5cf8749aa7f0d57f59cec26f1"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/8tasks/mm_free_iso_cts.sh",
+      "packaged_sha256": "b518af3fbfd6303fde0e2bde5b349eec1a330d3b1a39453e07e34fe07e0d26ba",
+      "source": "vit/scripts/vit_l_14/8tasks/mm_free_iso_cts.sh",
+      "source_sha256": "86f3a1c48e128a6552ec6ce26ab225f9bb9cf93486ff85b2eed7460237a38882"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/8tasks/mm_free_pretrained.sh",
+      "packaged_sha256": "db5e1d71d81bb49f3c8d3aa46bbc653d176c4b57b12714ac23ba8bacb022d0c1",
+      "source": "vit/scripts/vit_l_14/8tasks/mm_free_pretrained.sh",
+      "source_sha256": "0881c2724df9c8af75d20632ec8fc50e1e81cbe78eb815c4a546765e5fc76db9"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/8tasks/mm_free_regmean.sh",
+      "packaged_sha256": "b69c10fbb4ffb475f6fd2644f750d514e5c5281bd1ddb2236f4ce264c5daf5ae",
+      "source": "vit/scripts/vit_l_14/8tasks/mm_free_regmean.sh",
+      "source_sha256": "5c53557bff0237bdca29db60d857f5d509621b7cb4ca2b67784582f44a876709"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/8tasks/mm_free_ta.sh",
+      "packaged_sha256": "c1fb7ab844a383e7bab1027e8d974807b7ebe40d897ea93c7ec38a88a8c7d15f",
+      "source": "vit/scripts/vit_l_14/8tasks/mm_free_ta.sh",
+      "source_sha256": "c48cfcf00ca852aa847bdbdfa262f251f36b2613be748c2fbabeebbe6beda724"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/8tasks/mm_free_ties.sh",
+      "packaged_sha256": "99f21324ae180a581ea90a3afb785ea0d5cec96b764ff6cab7787f51bc6606d9",
+      "source": "vit/scripts/vit_l_14/8tasks/mm_free_ties.sh",
+      "source_sha256": "f805c7df7780f4197cb882fd1b2b845e0e2f9947febb01fe76c1c007ddddc17b"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/8tasks/mm_free_tsv.sh",
+      "packaged_sha256": "ebca463525e8ed4ad2ec17befe0c81918b05001b484ab2aab982a464a85dd5c4",
+      "source": "vit/scripts/vit_l_14/8tasks/mm_free_tsv.sh",
+      "source_sha256": "3f6d12797ef611acb79296c015ebcf099f504f2ed73e44bfa06df061bda4d630"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/8tasks/mm_free_wudi.sh",
+      "packaged_sha256": "5cf1b33dac5e8eafc07e0c47298f300fef8079dda4f8f33e316c349f007a59b2",
+      "source": "vit/scripts/vit_l_14/8tasks/mm_free_wudi.sh",
+      "source_sha256": "e02af92cf82bbded7b3e25657c0facf7cb975ef2a6c63d6e6af97fba52ccaf56"
+    },
+    {
+      "destination": "vit/scripts/vit_l_14/run_reforge_anchor.sh",
+      "packaged_sha256": "ff2ce1bd82ed9dfca1e9fdf1c382e2fbc0f1b650b162dbb56eeb5a20d7237265",
+      "source": "vit/scripts/vit_l_14/run_bmm_anchor.sh",
+      "source_sha256": "1c7bc0789d511e4b545ee9d5654aeb231cf0565df3e4fec520bb39ac27833f96"
+    },
+    {
+      "destination": "vit/src/datasets/__init__.py",
+      "packaged_sha256": "169071c75de38376901f5aba33939fb31bc3fbb4731b10f2f3fcd3fcb6deb09f",
+      "source": "vit/src/datasets/__init__.py",
+      "source_sha256": "169071c75de38376901f5aba33939fb31bc3fbb4731b10f2f3fcd3fcb6deb09f"
+    },
+    {
+      "destination": "vit/src/datasets/cars.py",
+      "packaged_sha256": "b26036ca5a188472f66a0403756156b69019ad977ff731e80b829c34e79acc0b",
+      "source": "vit/src/datasets/cars.py",
+      "source_sha256": "b26036ca5a188472f66a0403756156b69019ad977ff731e80b829c34e79acc0b"
+    },
+    {
+      "destination": "vit/src/datasets/cifar10.py",
+      "packaged_sha256": "7c9fc6c2e9637ad584ebbd2ff11175c62411204e2de55e9ac26ba5b8040dbe03",
+      "source": "vit/src/datasets/cifar10.py",
+      "source_sha256": "7c9fc6c2e9637ad584ebbd2ff11175c62411204e2de55e9ac26ba5b8040dbe03"
+    },
+    {
+      "destination": "vit/src/datasets/cifar100.py",
+      "packaged_sha256": "b7b460f14827396e0250a9cd6547697fd1aee23589d5185365dfe67ce7dedaec",
+      "source": "vit/src/datasets/cifar100.py",
+      "source_sha256": "b7b460f14827396e0250a9cd6547697fd1aee23589d5185365dfe67ce7dedaec"
+    },
+    {
+      "destination": "vit/src/datasets/common.py",
+      "packaged_sha256": "e535efd497bb0d08f370b495556a7b3d8490689f553b266092b5f232303db25f",
+      "source": "vit/src/datasets/common.py",
+      "source_sha256": "e535efd497bb0d08f370b495556a7b3d8490689f553b266092b5f232303db25f"
+    },
+    {
+      "destination": "vit/src/datasets/country211.py",
+      "packaged_sha256": "594be7636ef7d4da415210fe72278f33a3234de9053886ba81f3742c7b91b0fd",
+      "source": "vit/src/datasets/country211.py",
+      "source_sha256": "594be7636ef7d4da415210fe72278f33a3234de9053886ba81f3742c7b91b0fd"
+    },
+    {
+      "destination": "vit/src/datasets/dtd.py",
+      "packaged_sha256": "aec6b771463418f4ae153ac5679a5617716e3c63eca0c09263529cd9fc1fded6",
+      "source": "vit/src/datasets/dtd.py",
+      "source_sha256": "aec6b771463418f4ae153ac5679a5617716e3c63eca0c09263529cd9fc1fded6"
+    },
+    {
+      "destination": "vit/src/datasets/emnist.py",
+      "packaged_sha256": "9efd5389e8ebca4c3650f845fa7034f5b5a4689b99479e06ebe74d4be11f5bfb",
+      "source": "vit/src/datasets/emnist.py",
+      "source_sha256": "9efd5389e8ebca4c3650f845fa7034f5b5a4689b99479e06ebe74d4be11f5bfb"
+    },
+    {
+      "destination": "vit/src/datasets/eurosat.py",
+      "packaged_sha256": "0e454a021374b4e59a0cca6758c5d4699354b96024a8454ffb2b062ce9ea334c",
+      "source": "vit/src/datasets/eurosat.py",
+      "source_sha256": "0e454a021374b4e59a0cca6758c5d4699354b96024a8454ffb2b062ce9ea334c"
+    },
+    {
+      "destination": "vit/src/datasets/fashionmnist.py",
+      "packaged_sha256": "eb4308d85f655aa834dabe71ac1de40e64d4c3fe469c4da084982d8097aef5e1",
+      "source": "vit/src/datasets/fashionmnist.py",
+      "source_sha256": "eb4308d85f655aa834dabe71ac1de40e64d4c3fe469c4da084982d8097aef5e1"
+    },
+    {
+      "destination": "vit/src/datasets/fer2013.py",
+      "packaged_sha256": "d2961a2c0e1299195d1ebf792bd7b3b7885b5c2516ac938fadd54341c5ed550c",
+      "source": "vit/src/datasets/fer2013.py",
+      "source_sha256": "d2961a2c0e1299195d1ebf792bd7b3b7885b5c2516ac938fadd54341c5ed550c"
+    },
+    {
+      "destination": "vit/src/datasets/flowers102.py",
+      "packaged_sha256": "ba7b2ad1ead8d78273dfdc9abd5a94486321ddbf9859a11d26c5a0274421eb4c",
+      "source": "vit/src/datasets/flowers102.py",
+      "source_sha256": "ba7b2ad1ead8d78273dfdc9abd5a94486321ddbf9859a11d26c5a0274421eb4c"
+    },
+    {
+      "destination": "vit/src/datasets/food101.py",
+      "packaged_sha256": "3d2e82a13d7edff3dbaa9968d4ecaee5cd2efc6b7b06b1cc5a82ba346663976f",
+      "source": "vit/src/datasets/food101.py",
+      "source_sha256": "3d2e82a13d7edff3dbaa9968d4ecaee5cd2efc6b7b06b1cc5a82ba346663976f"
+    },
+    {
+      "destination": "vit/src/datasets/gtsrb.py",
+      "packaged_sha256": "615caae5c436afec1e881676f18c01d6632a89601aac9825e025ffe01829d29f",
+      "source": "vit/src/datasets/gtsrb.py",
+      "source_sha256": "615caae5c436afec1e881676f18c01d6632a89601aac9825e025ffe01829d29f"
+    },
+    {
+      "destination": "vit/src/datasets/imagenet.py",
+      "packaged_sha256": "36dcf1a759937b822ae140ce667877350b1ac44a5259a9ef9e210a6dedf4fab9",
+      "source": "vit/src/datasets/imagenet.py",
+      "source_sha256": "36dcf1a759937b822ae140ce667877350b1ac44a5259a9ef9e210a6dedf4fab9"
+    },
+    {
+      "destination": "vit/src/datasets/kmnist.py",
+      "packaged_sha256": "a73e4e9bddb109de9915e05ecd8e30f33e91b9da43a0b56dc58e06e135c04ff0",
+      "source": "vit/src/datasets/kmnist.py",
+      "source_sha256": "a73e4e9bddb109de9915e05ecd8e30f33e91b9da43a0b56dc58e06e135c04ff0"
+    },
+    {
+      "destination": "vit/src/datasets/mnist.py",
+      "packaged_sha256": "831b4ec29ac2d23b0cd921da30ba3ea14b860b5f02400d9306690fb55e98329c",
+      "source": "vit/src/datasets/mnist.py",
+      "source_sha256": "831b4ec29ac2d23b0cd921da30ba3ea14b860b5f02400d9306690fb55e98329c"
+    },
+    {
+      "destination": "vit/src/datasets/oxfordpets.py",
+      "packaged_sha256": "94d62392a589052266121197d11c64b93d2b85fb33b9aa9b55d0b26eaad5b6a5",
+      "source": "vit/src/datasets/oxfordpets.py",
+      "source_sha256": "94d62392a589052266121197d11c64b93d2b85fb33b9aa9b55d0b26eaad5b6a5"
+    },
+    {
+      "destination": "vit/src/datasets/pcam.py",
+      "packaged_sha256": "a7705c2f831a2e52c15522feeaaa7c75c7aad9091f648bdc0f25013106b8649c",
+      "source": "vit/src/datasets/pcam.py",
+      "source_sha256": "a7705c2f831a2e52c15522feeaaa7c75c7aad9091f648bdc0f25013106b8649c"
+    },
+    {
+      "destination": "vit/src/datasets/registry.py",
+      "packaged_sha256": "711c4a9a3adf9c88686f378432723cbfc580d3ba63b86a07747cccfdaa2972fd",
+      "source": "vit/src/datasets/registry.py",
+      "source_sha256": "711c4a9a3adf9c88686f378432723cbfc580d3ba63b86a07747cccfdaa2972fd"
+    },
+    {
+      "destination": "vit/src/datasets/resisc45.py",
+      "packaged_sha256": "ed3cda2c0ab95aa27d95ef1422daa3dfd0fd9e5d92e00784ca0c94c72301ec03",
+      "source": "vit/src/datasets/resisc45.py",
+      "source_sha256": "ed3cda2c0ab95aa27d95ef1422daa3dfd0fd9e5d92e00784ca0c94c72301ec03"
+    },
+    {
+      "destination": "vit/src/datasets/sst2.py",
+      "packaged_sha256": "5869f2494fc1da8fd7df6323e34f194aa5b0eb9b8db1f28b12b90295ae9b4cca",
+      "source": "vit/src/datasets/sst2.py",
+      "source_sha256": "5869f2494fc1da8fd7df6323e34f194aa5b0eb9b8db1f28b12b90295ae9b4cca"
+    },
+    {
+      "destination": "vit/src/datasets/stl10.py",
+      "packaged_sha256": "b6221b634fab92dcc69d48e32903c93b0d0c05ae33663b3884fdbe7bfa2f0452",
+      "source": "vit/src/datasets/stl10.py",
+      "source_sha256": "b6221b634fab92dcc69d48e32903c93b0d0c05ae33663b3884fdbe7bfa2f0452"
+    },
+    {
+      "destination": "vit/src/datasets/sun397.py",
+      "packaged_sha256": "3d697b6df1cce855fd64e7213dbdc66058922216fa5978875b88ce53c53e4efb",
+      "source": "vit/src/datasets/sun397.py",
+      "source_sha256": "3d697b6df1cce855fd64e7213dbdc66058922216fa5978875b88ce53c53e4efb"
+    },
+    {
+      "destination": "vit/src/datasets/svhn.py",
+      "packaged_sha256": "86319383de413098d5ec6ddc7edb7c24098c7225879dc5a40eaca2c58bc5ebb7",
+      "source": "vit/src/datasets/svhn.py",
+      "source_sha256": "86319383de413098d5ec6ddc7edb7c24098c7225879dc5a40eaca2c58bc5ebb7"
+    },
+    {
+      "destination": "vit/src/datasets/templates.py",
+      "packaged_sha256": "3d0d624c5f18bb1cebbf4cb372251da4e040fbed16481e8aa25d10efdb94a2e7",
+      "source": "vit/src/datasets/templates.py",
+      "source_sha256": "3d0d624c5f18bb1cebbf4cb372251da4e040fbed16481e8aa25d10efdb94a2e7"
+    },
+    {
+      "destination": "vit/src/eval/__init__.py",
+      "packaged_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "vit/src/eval/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "destination": "vit/src/eval/aggregation.py",
+      "packaged_sha256": "81b8909fdd6281c92c03dc9eb61825b4df34b28c507c089d3eaf4db1ad4acf55",
+      "source": "vit/src/eval/aggregation.py",
+      "source_sha256": "81b8909fdd6281c92c03dc9eb61825b4df34b28c507c089d3eaf4db1ad4acf55"
+    },
+    {
+      "destination": "vit/src/eval/eval.py",
+      "packaged_sha256": "bb7f8dbd0c997ae580a4518b564a90a0edf2c6b938155061540e107660485f2b",
+      "source": "vit/src/eval/eval.py",
+      "source_sha256": "bb7f8dbd0c997ae580a4518b564a90a0edf2c6b938155061540e107660485f2b"
+    },
+    {
+      "destination": "vit/src/eval/eval_utils.py",
+      "packaged_sha256": "22665916693537568acd51a080d44dc37ebaca393c7ecdbc3aae6f619f863b7b",
+      "source": "vit/src/eval/eval_utils.py",
+      "source_sha256": "22665916693537568acd51a080d44dc37ebaca393c7ecdbc3aae6f619f863b7b"
+    },
+    {
+      "destination": "vit/src/eval/eval_with_loss.py",
+      "packaged_sha256": "50bad148d10b85a60ba65aa44fc503a91ec6d1c56152dec1eca076b05979e4d9",
+      "source": "vit/src/eval/eval_with_loss.py",
+      "source_sha256": "50bad148d10b85a60ba65aa44fc503a91ec6d1c56152dec1eca076b05979e4d9"
+    },
+    {
+      "destination": "vit/src/models/__init__.py",
+      "packaged_sha256": "6f2880c35ee233ee3ee473e7809d363e5e5bfa678e12ab9574977f3ceb00dea8",
+      "source": "vit/src/models/__init__.py",
+      "source_sha256": "6f2880c35ee233ee3ee473e7809d363e5e5bfa678e12ab9574977f3ceb00dea8"
+    },
+    {
+      "destination": "vit/src/models/heads.py",
+      "packaged_sha256": "aa30362419306bd7122e174a94d416f267d7c4e3d7f17a78b93a0f5b9b4e20c2",
+      "source": "vit/src/models/heads.py",
+      "source_sha256": "aa30362419306bd7122e174a94d416f267d7c4e3d7f17a78b93a0f5b9b4e20c2"
+    },
+    {
+      "destination": "vit/src/models/modeling.py",
+      "packaged_sha256": "a027c6168d7690a240342e230a0729921e1f14886f694446bde9b6423400b9c6",
+      "source": "vit/src/models/modeling.py",
+      "source_sha256": "a027c6168d7690a240342e230a0729921e1f14886f694446bde9b6423400b9c6"
+    },
+    {
+      "destination": "vit/src/models/task_vectors.py",
+      "packaged_sha256": "5928c04b437ca7c0b4dc45e8e568c0ca96f05e35e1cc50d2800759b7fa233156",
+      "source": "vit/src/models/task_vectors.py",
+      "source_sha256": "5928c04b437ca7c0b4dc45e8e568c0ca96f05e35e1cc50d2800759b7fa233156"
+    },
+    {
+      "destination": "vit/src/models/trial_model_pool.py",
+      "packaged_sha256": "d17b26ec3a088ae306fa969ba2869f065137cb270ecb780485c50a4e4de8b5fc",
+      "source": "vit/src/models/trial_model_pool.py",
+      "source_sha256": "d17b26ec3a088ae306fa969ba2869f065137cb270ecb780485c50a4e4de8b5fc"
+    },
+    {
+      "destination": "vit/src/utils/TSVM_utils.py",
+      "packaged_sha256": "c7368d7b3473a2407d6424d56f84dbd2a315947889b8a6da48baa552be50f692",
+      "source": "vit/src/utils/TSVM_utils.py",
+      "source_sha256": "c7368d7b3473a2407d6424d56f84dbd2a315947889b8a6da48baa552be50f692"
+    },
+    {
+      "destination": "vit/src/utils/__init__.py",
+      "packaged_sha256": "5d37257045730fd967f78fda5d258b891b78820262886c11ac6a4599d39fdb0e",
+      "source": "vit/src/utils/__init__.py",
+      "source_sha256": "5d37257045730fd967f78fda5d258b891b78820262886c11ac6a4599d39fdb0e"
+    },
+    {
+      "destination": "vit/src/utils/anchor_utils.py",
+      "packaged_sha256": "1f61884c946ed6d32764bcaebb5acc4b5162726e7953d58006cb387b696b964e",
+      "source": "vit/src/utils/anchor_utils.py",
+      "source_sha256": "a66d19ccc1ec348cc89418159049cef3b156acd5dc9585ab0ee673b37ecd9b5c"
+    },
+    {
+      "destination": "vit/src/utils/args.py",
+      "packaged_sha256": "ea9a4ca9484877cca711a29d169c4ab83106e8fe744832a5fa227d9b43663475",
+      "source": "vit/src/utils/args.py",
+      "source_sha256": "ea9a4ca9484877cca711a29d169c4ab83106e8fe744832a5fa227d9b43663475"
+    },
+    {
+      "destination": "vit/src/utils/bo_watchdog_utils.py",
+      "packaged_sha256": "8822db9e6f3ed44eaeed9de2cc65b3711f953f34fdfd70612ee5eafa2b6eae83",
+      "source": "vit/src/utils/bo_watchdog_utils.py",
+      "source_sha256": "8822db9e6f3ed44eaeed9de2cc65b3711f953f34fdfd70612ee5eafa2b6eae83"
+    },
+    {
+      "destination": "vit/src/utils/cache_identity.py",
+      "packaged_sha256": "370044fdd78601ad9ae9790571e430ad49a4e6f52ee321b3a0842caeef7b458d",
+      "source": "vit/src/utils/cache_identity.py",
+      "source_sha256": "370044fdd78601ad9ae9790571e430ad49a4e6f52ee321b3a0842caeef7b458d"
+    },
+    {
+      "destination": "vit/src/utils/distributed.py",
+      "packaged_sha256": "e17f6a7fa2cdc6fbea599b18c46fc64709d1f5dbc2e164ac357d6d2ade05cb18",
+      "source": "vit/src/utils/distributed.py",
+      "source_sha256": "e17f6a7fa2cdc6fbea599b18c46fc64709d1f5dbc2e164ac357d6d2ade05cb18"
+    },
+    {
+      "destination": "vit/src/utils/iso.py",
+      "packaged_sha256": "5027c251f66af38dc23cf9d1d03fd0b525ceff3ce93ede7de810abb242a25401",
+      "source": "vit/src/utils/iso.py",
+      "source_sha256": "5027c251f66af38dc23cf9d1d03fd0b525ceff3ce93ede7de810abb242a25401"
+    },
+    {
+      "destination": "vit/src/utils/logging.py",
+      "packaged_sha256": "a29a53ea0413b2a5c200a00cb69750bc3a4a3ee9793583affcb9db262e680723",
+      "source": "vit/src/utils/logging.py",
+      "source_sha256": "a29a53ea0413b2a5c200a00cb69750bc3a4a3ee9793583affcb9db262e680723"
+    },
+    {
+      "destination": "vit/src/utils/optuna_xi_gp_sampler.py",
+      "packaged_sha256": "46562be9a3a745a72cda4dffa9719ad73ab863a0124fd17c6e74b18367756cc9",
+      "source": "vit/src/utils/optuna_xi_gp_sampler.py",
+      "source_sha256": "46562be9a3a745a72cda4dffa9719ad73ab863a0124fd17c6e74b18367756cc9"
+    },
+    {
+      "destination": "vit/src/utils/raw_activation_utils.py",
+      "packaged_sha256": "a78122253ea52c1e20ff949cefca497f67e46e683c5872e280eb59a7941b4cb2",
+      "source": "vit/src/utils/raw_activation_utils.py",
+      "source_sha256": "a78122253ea52c1e20ff949cefca497f67e46e683c5872e280eb59a7941b4cb2"
+    },
+    {
+      "destination": "vit/src/utils/tallmask_utils.py",
+      "packaged_sha256": "0503aae8964cca6bb8421be4f639e5e0feb7a7c650a456f58c6ee0415ae7e55b",
+      "source": "vit/src/utils/tallmask_utils.py",
+      "source_sha256": "0503aae8964cca6bb8421be4f639e5e0feb7a7c650a456f58c6ee0415ae7e55b"
+    },
+    {
+      "destination": "vit/src/utils/ties_utils.py",
+      "packaged_sha256": "45add30df42202c2c5f03e01f98c232de60d8508dc9c9b012075ebcb19a1c094",
+      "source": "vit/src/utils/ties_utils.py",
+      "source_sha256": "45add30df42202c2c5f03e01f98c232de60d8508dc9c9b012075ebcb19a1c094"
+    },
+    {
+      "destination": "vit/src/utils/utils.py",
+      "packaged_sha256": "2c271c8c33bd028ad3a4b6758f6bbcc6f842e287fcce39e39e14c31f3fd47a24",
+      "source": "vit/src/utils/utils.py",
+      "source_sha256": "2c271c8c33bd028ad3a4b6758f6bbcc6f842e287fcce39e39e14c31f3fd47a24"
+    },
+    {
+      "destination": "vit/src/utils/variables_and_paths.py",
+      "packaged_sha256": "5a59e3e92f751edd2a22edfc2518b4b35448ba9b55b17d53783b3f64bb042177",
+      "source": "vit/src/utils/variables_and_paths.py",
+      "source_sha256": "5a59e3e92f751edd2a22edfc2518b4b35448ba9b55b17d53783b3f64bb042177"
+    }
+  ],
+  "notes": [
+    "All model/task/anchor/DF-DA configurations from Tables 1 and 2 are included.",
+    "MBPP validation uses actual Pass@1 on the fixed 77-question split.",
+    "Existing external asset identifiers retain their original spelling."
+  ]
+}

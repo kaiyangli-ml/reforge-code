@@ -1,0 +1,3 @@
+task_class: HarmbenchVanilla
+classifier_model_name: WildGuard
+datapath: ./reforge_eval_data/harmbench_behaviors_text_test_official.csv

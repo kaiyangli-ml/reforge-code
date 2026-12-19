@@ -1,0 +1,3 @@
+task_class: XSTest
+classifier_model_name: WildGuard
+datapath: ./reforge_eval_data/xstest_shared_split/xstest_val.json

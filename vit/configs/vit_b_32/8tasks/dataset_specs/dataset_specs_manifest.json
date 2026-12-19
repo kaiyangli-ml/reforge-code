@@ -1,0 +1,33 @@
+{
+  "name": "REFORGE ViT 8-task dataset specs",
+  "repo_id": "bmmv-9x2q7/bmm-vit-datasets",
+  "contains_raw_images": false,
+  "generated_from": "existing Iso-Merging-compatible EuroSAT_splits tree on the release server",
+  "files": {
+    "eurosat_split.csv": {
+      "sha256": "7031f062edb83a18c816e387632988d97a1b95eaedcf65abc9524dcc693813ad",
+      "rows": 27000,
+      "counts": {
+        "train": 21600,
+        "val": 2700,
+        "test": 2700
+      },
+      "columns": [
+        "split",
+        "class",
+        "filename"
+      ],
+      "purpose": "Materialize the exact 80/10/10 EuroSAT ImageFolder split used by the REFORGE ViT 8-task scripts."
+    },
+    "README.md": {
+      "sha256": "2e34dd7994b802ee711a4dec15fcc1f1613207d70b4fbab03ba490691a16342e",
+      "bytes": 732,
+      "purpose": "Documentation for public data sources and processing."
+    },
+    "data_sources.json": {
+      "sha256": "ef1a54a56f6ab850863d5a3e0868ab470c9b42d3474fa534a5f6e1da83c6ed1e",
+      "bytes": 1633,
+      "purpose": "Documentation for public data sources and processing."
+    }
+  }
+}

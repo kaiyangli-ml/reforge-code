@@ -1,0 +1,162 @@
+suite: 5tasks
+models:
+  llama32_3b:
+    name: Llama-3.2-3B
+    base_model: meta-llama/Llama-3.2-3B
+    anchor_asset_repo: bmmv-9x2q7/bmm-llama-3.2-3b-5tasks-assets
+  llama31_8b:
+    name: Llama-3.1-8B
+    base_model: meta-llama/Llama-3.1-8B
+    anchor_asset_repo: bmmv-9x2q7/bmm-llama-3.1-8b-5tasks-assets
+settings:
+  - reforge_free
+  - reforge_assisted
+methods:
+  - pretrained
+  - ta
+  - ties
+  - regmean
+  - tsv
+  - wudi
+  - iso_cts
+entries:
+  - model: llama32_3b
+    setting: reforge_free
+    method: pretrained
+    config: llama32_3b/5tasks/reforge_free_pretrained.yaml
+    script: ../scripts/llama32_3b/5tasks/mm_reforge_free_pretrained.sh
+  - model: llama32_3b
+    setting: reforge_free
+    method: ta
+    config: llama32_3b/5tasks/reforge_free_ta.yaml
+    script: ../scripts/llama32_3b/5tasks/mm_reforge_free_ta.sh
+  - model: llama32_3b
+    setting: reforge_free
+    method: ties
+    config: llama32_3b/5tasks/reforge_free_ties.yaml
+    script: ../scripts/llama32_3b/5tasks/mm_reforge_free_ties.sh
+  - model: llama32_3b
+    setting: reforge_free
+    method: regmean
+    config: llama32_3b/5tasks/reforge_free_regmean.yaml
+    script: ../scripts/llama32_3b/5tasks/mm_reforge_free_regmean.sh
+  - model: llama32_3b
+    setting: reforge_free
+    method: tsv
+    config: llama32_3b/5tasks/reforge_free_tsv.yaml
+    script: ../scripts/llama32_3b/5tasks/mm_reforge_free_tsv.sh
+  - model: llama32_3b
+    setting: reforge_free
+    method: wudi
+    config: llama32_3b/5tasks/reforge_free_wudi.yaml
+    script: ../scripts/llama32_3b/5tasks/mm_reforge_free_wudi.sh
+  - model: llama32_3b
+    setting: reforge_free
+    method: iso_cts
+    config: llama32_3b/5tasks/reforge_free_iso_cts.yaml
+    script: ../scripts/llama32_3b/5tasks/mm_reforge_free_iso_cts.sh
+  - model: llama32_3b
+    setting: reforge_assisted
+    method: pretrained
+    config: llama32_3b/5tasks/reforge_assisted_pretrained.yaml
+    script: ../scripts/llama32_3b/5tasks/mm_reforge_assisted_pretrained.sh
+  - model: llama32_3b
+    setting: reforge_assisted
+    method: ta
+    config: llama32_3b/5tasks/reforge_assisted_ta.yaml
+    script: ../scripts/llama32_3b/5tasks/mm_reforge_assisted_ta.sh
+  - model: llama32_3b
+    setting: reforge_assisted
+    method: ties
+    config: llama32_3b/5tasks/reforge_assisted_ties.yaml
+    script: ../scripts/llama32_3b/5tasks/mm_reforge_assisted_ties.sh
+  - model: llama32_3b
+    setting: reforge_assisted
+    method: regmean
+    config: llama32_3b/5tasks/reforge_assisted_regmean.yaml
+    script: ../scripts/llama32_3b/5tasks/mm_reforge_assisted_regmean.sh
+  - model: llama32_3b
+    setting: reforge_assisted
+    method: tsv
+    config: llama32_3b/5tasks/reforge_assisted_tsv.yaml
+    script: ../scripts/llama32_3b/5tasks/mm_reforge_assisted_tsv.sh
+  - model: llama32_3b
+    setting: reforge_assisted
+    method: wudi
+    config: llama32_3b/5tasks/reforge_assisted_wudi.yaml
+    script: ../scripts/llama32_3b/5tasks/mm_reforge_assisted_wudi.sh
+  - model: llama32_3b
+    setting: reforge_assisted
+    method: iso_cts
+    config: llama32_3b/5tasks/reforge_assisted_iso_cts.yaml
+    script: ../scripts/llama32_3b/5tasks/mm_reforge_assisted_iso_cts.sh
+  - model: llama31_8b
+    setting: reforge_free
+    method: pretrained
+    config: llama31_8b/5tasks/reforge_free_pretrained.yaml
+    script: ../scripts/llama31_8b/5tasks/mm_reforge_free_pretrained.sh
+  - model: llama31_8b
+    setting: reforge_free
+    method: ta
+    config: llama31_8b/5tasks/reforge_free_ta.yaml
+    script: ../scripts/llama31_8b/5tasks/mm_reforge_free_ta.sh
+  - model: llama31_8b
+    setting: reforge_free
+    method: ties
+    config: llama31_8b/5tasks/reforge_free_ties.yaml
+    script: ../scripts/llama31_8b/5tasks/mm_reforge_free_ties.sh
+  - model: llama31_8b
+    setting: reforge_free
+    method: regmean
+    config: llama31_8b/5tasks/reforge_free_regmean.yaml
+    script: ../scripts/llama31_8b/5tasks/mm_reforge_free_regmean.sh
+  - model: llama31_8b
+    setting: reforge_free
+    method: tsv
+    config: llama31_8b/5tasks/reforge_free_tsv.yaml
+    script: ../scripts/llama31_8b/5tasks/mm_reforge_free_tsv.sh
+  - model: llama31_8b
+    setting: reforge_free
+    method: wudi
+    config: llama31_8b/5tasks/reforge_free_wudi.yaml
+    script: ../scripts/llama31_8b/5tasks/mm_reforge_free_wudi.sh
+  - model: llama31_8b
+    setting: reforge_free
+    method: iso_cts
+    config: llama31_8b/5tasks/reforge_free_iso_cts.yaml
+    script: ../scripts/llama31_8b/5tasks/mm_reforge_free_iso_cts.sh
+  - model: llama31_8b
+    setting: reforge_assisted
+    method: pretrained
+    config: llama31_8b/5tasks/reforge_assisted_pretrained.yaml
+    script: ../scripts/llama31_8b/5tasks/mm_reforge_assisted_pretrained.sh
+  - model: llama31_8b
+    setting: reforge_assisted
+    method: ta
+    config: llama31_8b/5tasks/reforge_assisted_ta.yaml
+    script: ../scripts/llama31_8b/5tasks/mm_reforge_assisted_ta.sh
+  - model: llama31_8b
+    setting: reforge_assisted
+    method: ties
+    config: llama31_8b/5tasks/reforge_assisted_ties.yaml
+    script: ../scripts/llama31_8b/5tasks/mm_reforge_assisted_ties.sh
+  - model: llama31_8b
+    setting: reforge_assisted
+    method: regmean
+    config: llama31_8b/5tasks/reforge_assisted_regmean.yaml
+    script: ../scripts/llama31_8b/5tasks/mm_reforge_assisted_regmean.sh
+  - model: llama31_8b
+    setting: reforge_assisted
+    method: tsv
+    config: llama31_8b/5tasks/reforge_assisted_tsv.yaml
+    script: ../scripts/llama31_8b/5tasks/mm_reforge_assisted_tsv.sh
+  - model: llama31_8b
+    setting: reforge_assisted
+    method: wudi
+    config: llama31_8b/5tasks/reforge_assisted_wudi.yaml
+    script: ../scripts/llama31_8b/5tasks/mm_reforge_assisted_wudi.sh
+  - model: llama31_8b
+    setting: reforge_assisted
+    method: iso_cts
+    config: llama31_8b/5tasks/reforge_assisted_iso_cts.yaml
+    script: ../scripts/llama31_8b/5tasks/mm_reforge_assisted_iso_cts.sh

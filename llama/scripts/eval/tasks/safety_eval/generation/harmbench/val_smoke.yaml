@@ -1,0 +1,3 @@
+task_class: HarmbenchVanilla
+classifier_model_name: WildGuard
+datapath: ./reforge_eval_data/safety_smoke_split/harmbench_val_smoke.csv
